@@ -69,7 +69,7 @@
     },
     "https://www.pressian.com": {
       "robots_url": "https://www.pressian.com/robots.txt",
-      "fetched_at": "2026-12-03T02:22:49.578588+00:00",
+      "fetched_at": "2026-12-03T21:01:06.203687+00:00",
       "text": "User-agent: Googlebot\nUser-agent: googlebot-image\nUser-agent: googlebot-mobile\nUser-agent: googlebot-news\nUser-agent: naverbot\nUser-agent: yeti\nUser-agent: Twitterbot\nUser-agent: Mediapartners-Google\nUser-Agent: facebookexternalhit\nallow: /\nDisallow: /admin/\nDisallow: /psArticlesComment/articleCommentList\nDisallow: /m/psArticlesComment/articleCommentList\nDisallow: /pages/search\nDisallow: /m/pages/search\n\n\nUser-agent: *\nallow: /\nDisallow: /admin/\nDisallow: /psArticlesComment/articleCommentList\nDisallow: /m/psArticlesComment/articleCommentList\nDisallow: /pages/search\nDisallow: /m/pages/search\n\nSitemap: https://www.pressian.com/sitemap.xml"
     },
     "https://www.sisain.co.kr": {
