@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "report_date": "2026-12-04",
-  "checked_at": "2026-12-05T04:02:28.173370Z",
-  "status": "no_published_evidence",
+  "checked_at": "2026-12-05T04:22:03.719464Z",
+  "status": "no_overlap",
   "queue_id": "d72a3e009f374a5911bad20e4cdc4589a7a2bfebd2bd39b4049a939926e5c434",
   "would_exclude_count": 41,
-  "published_candidate_count": null,
-  "missing_from_evidence_count": null,
+  "published_candidate_count": 25,
+  "missing_from_evidence_count": 0,
   "overlap": []
 }
