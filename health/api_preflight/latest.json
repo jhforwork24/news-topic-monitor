@@ -1,16 +1,13 @@
 {
-  "report_date": "2026-12-05",
+  "report_date": "2026-12-04",
+  "naver_api_hub": {
+    "status": "complete",
+    "error": null
+  },
   "openai": {
     "status": "not_required",
     "error": null,
     "route": "connected_claude_automation"
   },
-  "naver_api_hub": {
-    "status": "complete",
-    "error": null,
-    "queries_attempted": 5,
-    "queries_completed": 5,
-    "potential_gap_count": 0
-  },
-  "checked_at": "2026-12-05T02:30:14.881054Z"
+  "checked_at": "2026-12-05T04:02:19.110051Z"
 }
