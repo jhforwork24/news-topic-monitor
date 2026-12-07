@@ -1,20 +1,11 @@
 {
   "schema_version": 1,
-  "report_date": "2026-12-04",
-  "checked_at": "2026-12-05T08:50:04.107662Z",
+  "report_date": "2026-12-08",
+  "checked_at": "2026-12-07T23:00:24.199335Z",
   "allowed": true,
   "fatal_errors": [],
-  "degraded_warnings": [
-    "pressian: 대기열 생성 때 응답 시간초과로 빠진 출처의 관련 기사 1건이 편집·감사를 거치지 않음 (예술은 시민 곁으로, 장애인체육은 더 넓은 무대로...김천시, 문화·체육 공동체 키운다)"
-  ],
+  "degraded_warnings": [],
   "validator_fatal_errors": 0,
   "unclassified_failures": 0,
-  "reporting_items": [
-    {
-      "cause": "pressian: 대기열 생성 때 응답 시간초과로 빠진 출처의 관련 기사 1건이 편집·감사를 거치지 않음 (예술은 시민 곁으로, 장애인체육은 더 넓은 무대로...김천시, 문화·체육 공동체 키운다)",
-      "fallback": "발행은 진행하되 해당 기사를 보고사항에 남김",
-      "result": "warning",
-      "next_action": "기사 원문을 확인해 필요하면 사후 보완하고 브리핑 정정 이력에 기록"
-    }
-  ]
+  "reporting_items": []
 }

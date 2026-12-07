@@ -2,13 +2,13 @@
   "version": 1,
   "sources": {
     "chosun": {
-      "last_run_at": "2026-12-07T22:43:36.044747Z",
+      "last_run_at": "2026-12-07T22:58:49.533778Z",
       "success": true,
-      "discovered": 1592,
+      "discovered": 1035,
       "errors": [],
-      "last_success_at": "2026-12-07T22:43:36.044747Z",
+      "last_success_at": "2026-12-07T22:58:49.533778Z",
       "discovery_status": "complete",
-      "last_complete_at": "2026-12-07T22:43:36.044747Z"
+      "last_complete_at": "2026-12-07T22:58:49.533778Z"
     },
     "joongang": {
       "last_run_at": "2026-12-07T22:40:19.212991Z",
@@ -20,31 +20,33 @@
       "last_complete_at": "2026-12-07T22:40:19.212991Z"
     },
     "donga": {
-      "last_run_at": "2026-12-07T22:40:15.060654Z",
+      "last_run_at": "2026-12-07T22:54:44.907119Z",
       "success": true,
-      "discovered": 516,
+      "discovered": 517,
       "errors": [],
-      "last_success_at": "2026-12-07T22:40:15.060654Z",
+      "last_success_at": "2026-12-07T22:54:44.907119Z",
       "discovery_status": "complete",
-      "last_complete_at": "2026-12-07T22:40:15.060654Z"
+      "last_complete_at": "2026-12-07T22:54:44.907119Z"
     },
     "hani": {
-      "last_run_at": "2026-12-07T22:40:58.909724Z",
-      "success": true,
-      "discovered": 344,
-      "errors": [],
+      "last_run_at": "2026-12-07T22:54:18.027722Z",
+      "success": false,
+      "discovered": 0,
+      "errors": [
+        "all discovery paths failed: https://www.hani.co.kr/rss/: robots.txt unavailable for www.hani.co.kr: GET failed: https://www.hani.co.kr/robots.txt: HTTP 403 [server=PWS/8.3.1.0.8; content-type=text/html; via=1.1 PShgseSEL4rs79_2 _W__ 1.1 PShgseSEL4]; https://www.hani.co.kr/arti?page=1: robots.txt unavailable for www.hani.co.kr: GET failed: https://www.hani.co.kr/robots.txt: HTTP 403 [server=PWS/8.3.1.0.8; content-type=text/html; via=1.1 PShgseSEL4rs79_2 _W__ 1.1 PShgseSEL4]; https://www.hani.co.k"
+      ],
       "last_success_at": "2026-12-07T22:40:58.909724Z",
-      "discovery_status": "complete",
+      "discovery_status": "unavailable",
       "last_complete_at": "2026-12-07T22:40:58.909724Z"
     },
     "khan": {
-      "last_run_at": "2026-12-07T22:42:50.890256Z",
+      "last_run_at": "2026-12-07T22:55:01.637592Z",
       "success": true,
       "discovered": 250,
       "errors": [],
-      "last_success_at": "2026-12-07T22:42:50.890256Z",
+      "last_success_at": "2026-12-07T22:55:01.637592Z",
       "discovery_status": "complete",
-      "last_complete_at": "2026-12-07T22:42:50.890256Z"
+      "last_complete_at": "2026-12-07T22:55:01.637592Z"
     },
     "ohmynews": {
       "last_run_at": "2026-12-07T22:43:03.683449Z",
@@ -74,31 +76,31 @@
       "last_complete_at": "2026-12-07T22:43:34.721257Z"
     },
     "labortoday": {
-      "last_run_at": "2026-12-07T22:43:57.063876Z",
+      "last_run_at": "2026-12-07T22:55:07.530132Z",
       "success": true,
       "discovered": 100,
       "errors": [],
-      "last_success_at": "2026-12-07T22:43:57.063876Z",
+      "last_success_at": "2026-12-07T22:55:07.530132Z",
       "discovery_status": "complete",
-      "last_complete_at": "2026-12-07T22:43:57.063876Z"
+      "last_complete_at": "2026-12-07T22:55:07.530132Z"
     },
     "beminor": {
-      "last_run_at": "2026-12-07T22:43:53.475420Z",
+      "last_run_at": "2026-12-07T22:54:47.505352Z",
       "success": true,
       "discovered": 100,
       "errors": [],
-      "last_success_at": "2026-12-07T22:43:53.475420Z",
+      "last_success_at": "2026-12-07T22:54:47.505352Z",
       "discovery_status": "complete",
-      "last_complete_at": "2026-12-07T22:43:53.475420Z"
+      "last_complete_at": "2026-12-07T22:54:47.505352Z"
     },
     "ablenews": {
-      "last_run_at": "2026-12-07T22:44:29.420756Z",
+      "last_run_at": "2026-12-07T22:54:51.896453Z",
       "success": true,
       "discovered": 100,
       "errors": [],
-      "last_success_at": "2026-12-07T22:44:29.420756Z",
+      "last_success_at": "2026-12-07T22:54:51.896453Z",
       "discovery_status": "complete",
-      "last_complete_at": "2026-12-07T22:44:29.420756Z"
+      "last_complete_at": "2026-12-07T22:54:51.896453Z"
     },
     "theindigo": {
       "last_run_at": "2026-12-07T22:44:01.802527Z",
