@@ -1,11 +1,20 @@
 {
   "schema_version": 1,
-  "report_date": "2026-12-09",
-  "checked_at": "2026-12-08T22:56:14.096270Z",
-  "allowed": true,
-  "fatal_errors": [],
+  "report_date": "2026-12-10",
+  "checked_at": "2026-12-10T00:19:47.910457Z",
+  "allowed": false,
+  "fatal_errors": [
+    "초안 작성 뒤 최종상태 변경이 발견되어 재편집이 필요함"
+  ],
   "degraded_warnings": [],
   "validator_fatal_errors": 0,
   "unclassified_failures": 0,
-  "reporting_items": []
+  "reporting_items": [
+    {
+      "cause": "철도 노사 9일 밤 핵심 쟁점 합의…10일 총파업 유보, 열차 정상 운행: 초안·감사 뒤 공식 재수집에서 최종상태 후속보도가 발견됨",
+      "fallback": "새 후속보도 URL을 evidence에 남기고 기존 초안 발행을 중단",
+      "result": "changed_after_draft",
+      "next_action": "후속보도를 초안에 반영하고 편집·감사·gate를 처음부터 재실행"
+    }
+  ]
 }
