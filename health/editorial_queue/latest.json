@@ -1,11 +1,11 @@
 {
-  "report_date": "2026-12-12",
-  "checked_at": "2026-12-12T10:35:57.845603Z",
-  "status": "already_built",
-  "candidate_count": null,
-  "part_count": null,
-  "queue_id": null,
-  "gap_detection_status": null,
-  "gap_potential_count": null,
+  "report_date": "2026-12-15",
+  "checked_at": "2026-12-14T22:46:00.187196Z",
+  "status": "ready",
+  "candidate_count": 360,
+  "part_count": 18,
+  "queue_id": "58438a2f0c1149e08c7fc094d72affd0f31156b42b003f78e720a0a84cd8d3af",
+  "gap_detection_status": "complete",
+  "gap_potential_count": 1,
   "error": null
 }
