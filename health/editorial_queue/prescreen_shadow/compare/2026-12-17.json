@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "report_date": "2026-12-17",
+  "checked_at": "2026-12-16T23:05:57.434191Z",
+  "status": "recall_miss",
+  "queue_id": "15f5a9ba809f408e4053660a9478282ade511d9cd1e5b7433f8bc405b49c1449",
+  "would_exclude_count": 47,
+  "published_candidate_count": 22,
+  "missing_from_evidence_count": 0,
+  "overlap": [
+    {
+      "candidate_id": "eb2c5013d8c7a2d52352f43610fbe4d697fb17bdbafc0905ce7ef2a42e1138a7",
+      "source": "khan",
+      "issue_id": "2026-12-17-issue-14",
+      "title": "2040년까지 석탄발전 60기 폐지…LNG 발전소 등 대체"
+    }
+  ]
+}

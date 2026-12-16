@@ -1,24 +1,23 @@
 {
   "prompt_version": 1,
-  "report_date": "2026-12-16",
-  "status": "completed",
+  "report_date": "2026-12-17",
+  "status": "blocked_by_publish_gate",
   "model": "connected_claude_editor",
   "auditor_model": "connected_claude_independent_auditor",
   "candidate_count": 180,
   "included_after_first_pass": 0,
-  "published_issue_count": 12,
+  "published_issue_count": 15,
   "validator_fatal_errors": 0,
   "phase_durations_seconds": {
-    "api_preflight": 1.255,
-    "assurance": 0.002,
-    "bridge_import_validation": 5.529,
-    "census_retry": 0.0,
-    "final_state_recrawl": 63.425,
-    "gap_reverse_search": 98.305,
+    "api_preflight": 2.958,
+    "assurance": 0.003,
+    "bridge_import_validation": 5.526,
+    "census_retry": 136.839,
+    "final_state_recrawl": 106.797,
+    "gap_reverse_search": 257.07,
     "late_recovered_sources": 0.0,
-    "render_briefing": 18.766,
-    "total": 207.185
+    "total": 535.682
   },
-  "error": null,
-  "completed_at": "2026-12-15T22:57:07.357913Z"
+  "error": "publish gate blocked publication: 장애언론 census COMPLETE 조건을 충족하지 못함",
+  "completed_at": "2026-12-16T23:05:56.501243Z"
 }
