@@ -9,15 +9,15 @@
   "published_issue_count": 15,
   "validator_fatal_errors": 0,
   "phase_durations_seconds": {
-    "api_preflight": 1.683,
+    "api_preflight": 1.487,
     "assurance": 0.002,
-    "bridge_import_validation": 5.601,
-    "census_retry": 20.931,
-    "final_state_recrawl": 127.026,
-    "gap_reverse_search": 122.386,
+    "bridge_import_validation": 5.94,
+    "census_retry": 6.648,
+    "final_state_recrawl": 134.89,
+    "gap_reverse_search": 127.483,
     "late_recovered_sources": 0.0,
-    "total": 296.045
+    "total": 295.147
   },
-  "error": "publish gate blocked publication: final-state revalidation이 COMPLETE가 아님",
-  "completed_at": "2026-12-17T00:53:54.534475Z"
+  "error": "publish gate blocked publication: 장애언론 census COMPLETE 조건을 충족하지 못함",
+  "completed_at": "2026-12-17T01:00:45.129024Z"
 }
