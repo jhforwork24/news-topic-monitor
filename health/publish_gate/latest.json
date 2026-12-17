@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
   "report_date": "2026-12-17",
-  "checked_at": "2026-12-16T23:13:48.049653Z",
+  "checked_at": "2026-12-17T00:37:47.686936Z",
   "allowed": false,
   "fatal_errors": [
-    "장애언론 census COMPLETE 조건을 충족하지 못함"
+    "초안 작성 뒤 최종상태 변경이 발견되어 재편집이 필요함"
   ],
   "degraded_warnings": [],
   "validator_fatal_errors": 0,
   "unclassified_failures": 0,
   "reporting_items": [
     {
-      "cause": "theindigo: 공식 목록 수집 실패: unavailable",
-      "fallback": "등록된 공식 목록 경로와 Naver gap detector를 분리 실행",
-      "result": "failed",
-      "next_action": "공식 목록 경계를 재확인하고 COMPLETE 전에는 발행하지 않음"
+      "cause": "청담르엘 배달 오토바이 출입 제한 논란…라이더유니온 인권위 진정, 아파트는 집회 제한 요청: 초안·감사 뒤 공식 재수집에서 최종상태 후속보도가 발견됨",
+      "fallback": "새 후속보도 URL을 evidence에 남기고 기존 초안 발행을 중단",
+      "result": "changed_after_draft",
+      "next_action": "후속보도를 초안에 반영하고 편집·감사·gate를 처음부터 재실행"
     }
   ]
 }

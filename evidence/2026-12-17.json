@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "report_date": "2026-12-17",
-  "generated_at": "2026-12-16T23:13:53.446455Z",
+  "generated_at": "2026-12-17T00:37:52.871957Z",
   "articles": [
     {
       "candidate_id": "5a9fca6f24a35852ae430de3d70fa2555411999507e25bc565fa22763a7b41d0",
@@ -3382,10 +3382,11 @@
       "published_at": "2026-12-15T22:04:00Z",
       "modified_at": "2026-12-15T23:15:56Z",
       "discovered_at": "2026-12-16T08:37:10.823003Z",
-      "last_checked_at": "2026-12-16T09:19:55.889871Z",
+      "last_checked_at": "2026-12-17T00:37:34.824112Z",
       "discovery_route": [
         "official:https://theindigo.co.kr/wp-json/wp/v2/posts?per_page=100&after=2026-12-15T21%3A54%3A40Z&before=2026-12-16T08%3A36%3A25Z&orderby=date&order=desc&_fields=id%2Cdate_gmt%2Cmodified_gmt%2Clink%2Ctitle%2Cexcerpt%2Ccategories",
-        "official:https://theindigo.co.kr/wp-json/wp/v2/posts?per_page=100&after=2026-12-14T09%3A18%3A30Z&before=2026-12-16T09%3A18%3A30Z&orderby=date&order=desc&_fields=id%2Cdate_gmt%2Cmodified_gmt%2Clink%2Ctitle%2Cexcerpt%2Ccategories"
+        "official:https://theindigo.co.kr/wp-json/wp/v2/posts?per_page=100&after=2026-12-14T09%3A18%3A30Z&before=2026-12-16T09%3A18%3A30Z&orderby=date&order=desc&_fields=id%2Cdate_gmt%2Cmodified_gmt%2Clink%2Ctitle%2Cexcerpt%2Ccategories",
+        "official:https://theindigo.co.kr/wp-json/wp/v2/posts?per_page=100&after=2026-12-14T20%3A00%3A00Z&before=2026-12-16T20%3A00%3A00Z&orderby=date&order=desc&_fields=id%2Cdate_gmt%2Cmodified_gmt%2Clink%2Ctitle%2Cexcerpt%2Ccategories"
       ],
       "full_body_status": "fetched",
       "body_hash": "ce01ff515ef76762d65fe72405fb9a87ab29e6d926bca91e43cc6c6d8a4fb4d0",
@@ -7567,10 +7568,11 @@
       "published_at": "2026-12-16T00:51:00Z",
       "modified_at": "2026-12-15T13:00:53Z",
       "discovered_at": "2026-12-16T08:37:08.821748Z",
-      "last_checked_at": "2026-12-16T09:19:54.043333Z",
+      "last_checked_at": "2026-12-17T00:37:32.966704Z",
       "discovery_route": [
         "official:https://theindigo.co.kr/wp-json/wp/v2/posts?per_page=100&after=2026-12-15T21%3A54%3A40Z&before=2026-12-16T08%3A36%3A25Z&orderby=date&order=desc&_fields=id%2Cdate_gmt%2Cmodified_gmt%2Clink%2Ctitle%2Cexcerpt%2Ccategories",
-        "official:https://theindigo.co.kr/wp-json/wp/v2/posts?per_page=100&after=2026-12-14T09%3A18%3A30Z&before=2026-12-16T09%3A18%3A30Z&orderby=date&order=desc&_fields=id%2Cdate_gmt%2Cmodified_gmt%2Clink%2Ctitle%2Cexcerpt%2Ccategories"
+        "official:https://theindigo.co.kr/wp-json/wp/v2/posts?per_page=100&after=2026-12-14T09%3A18%3A30Z&before=2026-12-16T09%3A18%3A30Z&orderby=date&order=desc&_fields=id%2Cdate_gmt%2Cmodified_gmt%2Clink%2Ctitle%2Cexcerpt%2Ccategories",
+        "official:https://theindigo.co.kr/wp-json/wp/v2/posts?per_page=100&after=2026-12-14T20%3A00%3A00Z&before=2026-12-16T20%3A00%3A00Z&orderby=date&order=desc&_fields=id%2Cdate_gmt%2Cmodified_gmt%2Clink%2Ctitle%2Cexcerpt%2Ccategories"
       ],
       "full_body_status": "fetched",
       "body_hash": "313c88b9a51072ef97222f64c0f96880a8f34bf15f12f9f5de29a4da33a7ca8b",
@@ -42454,9 +42456,10 @@
       "published_at": "2026-12-16T11:20:17Z",
       "modified_at": "2026-12-16T11:20:53Z",
       "discovered_at": "2026-12-16T19:29:17.424446Z",
-      "last_checked_at": "2026-12-16T19:29:17.424446Z",
+      "last_checked_at": "2026-12-17T00:37:31.548403Z",
       "discovery_route": [
-        "official:https://theindigo.co.kr/wp-json/wp/v2/posts?per_page=100&after=2026-12-16T08%3A20%3A14Z&before=2026-12-16T19%3A28%3A36Z&orderby=date&order=desc&_fields=id%2Cdate_gmt%2Cmodified_gmt%2Clink%2Ctitle%2Cexcerpt%2Ccategories"
+        "official:https://theindigo.co.kr/wp-json/wp/v2/posts?per_page=100&after=2026-12-16T08%3A20%3A14Z&before=2026-12-16T19%3A28%3A36Z&orderby=date&order=desc&_fields=id%2Cdate_gmt%2Cmodified_gmt%2Clink%2Ctitle%2Cexcerpt%2Ccategories",
+        "official:https://theindigo.co.kr/wp-json/wp/v2/posts?per_page=100&after=2026-12-14T20%3A00%3A00Z&before=2026-12-16T20%3A00%3A00Z&orderby=date&order=desc&_fields=id%2Cdate_gmt%2Cmodified_gmt%2Clink%2Ctitle%2Cexcerpt%2Ccategories"
       ],
       "full_body_status": "fetched",
       "body_hash": "09c750ed100b40864033a65ee76366a05a9d46b9e5efd4f4b11f90c0b888c5b5",
@@ -55393,10 +55396,11 @@
       "published_at": "2026-12-16T20:00:00Z",
       "modified_at": "2026-12-16T22:41:00Z",
       "discovered_at": "2026-12-16T22:57:44.898777Z",
-      "last_checked_at": "2026-12-16T23:08:03.950017Z",
+      "last_checked_at": "2026-12-17T00:34:06.770202Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
-        "official:https://www.hani.co.kr/arti?page=1"
+        "official:https://www.hani.co.kr/arti?page=1",
+        "official:https://www.hani.co.kr/arti?page=2"
       ],
       "full_body_status": "fetched",
       "body_hash": "cc922ea71afcd6ec9e8f7d0e267f77ada2df328f80b1062ad95fa847324589fc",
@@ -55413,10 +55417,11 @@
       "published_at": "2026-12-16T20:00:00Z",
       "modified_at": "2026-12-16T21:36:00Z",
       "discovered_at": "2026-12-16T22:57:52.789088Z",
-      "last_checked_at": "2026-12-16T23:08:11.885297Z",
+      "last_checked_at": "2026-12-17T00:34:14.534100Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
-        "official:https://www.hani.co.kr/arti?page=1"
+        "official:https://www.hani.co.kr/arti?page=1",
+        "official:https://www.hani.co.kr/arti?page=2"
       ],
       "full_body_status": "fetched",
       "body_hash": "d04df2e222f3bb4b4a1e69fbace66ab300620292f1acf83a66ea308234ba32a4",
@@ -55433,10 +55438,11 @@
       "published_at": "2026-12-16T20:00:00Z",
       "modified_at": "2026-12-16T21:39:00Z",
       "discovered_at": "2026-12-16T22:57:48.813899Z",
-      "last_checked_at": "2026-12-16T23:08:07.723670Z",
+      "last_checked_at": "2026-12-17T00:34:10.667745Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
-        "official:https://www.hani.co.kr/arti?page=1"
+        "official:https://www.hani.co.kr/arti?page=1",
+        "official:https://www.hani.co.kr/arti?page=2"
       ],
       "full_body_status": "fetched",
       "body_hash": "3ee0668614f80120f7bfd09405fa1093ab23247018b5a2e2de7f212d537d1342",
@@ -55453,10 +55459,11 @@
       "published_at": "2026-12-16T20:00:00Z",
       "modified_at": "2026-12-16T21:34:00Z",
       "discovered_at": "2026-12-16T22:57:46.794531Z",
-      "last_checked_at": "2026-12-16T23:08:05.725418Z",
+      "last_checked_at": "2026-12-17T00:34:08.880339Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
-        "official:https://www.hani.co.kr/arti?page=1"
+        "official:https://www.hani.co.kr/arti?page=1",
+        "official:https://www.hani.co.kr/arti?page=2"
       ],
       "full_body_status": "fetched",
       "body_hash": "d89f7a5253053da66e12bf1f167debb99c6ffa629bba1d5df25817fd7b51d4b0",
@@ -55473,7 +55480,7 @@
       "published_at": "2026-12-16T20:00:00Z",
       "modified_at": "2026-12-16T22:10:00Z",
       "discovered_at": "2026-12-16T22:57:54.893285Z",
-      "last_checked_at": "2026-12-16T23:08:13.965212Z",
+      "last_checked_at": "2026-12-17T00:34:16.742828Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=1",
@@ -55494,10 +55501,11 @@
       "published_at": "2026-12-16T20:00:00Z",
       "modified_at": "2026-12-16T22:13:00Z",
       "discovered_at": "2026-12-16T22:57:42.658739Z",
-      "last_checked_at": "2026-12-16T23:08:01.723033Z",
+      "last_checked_at": "2026-12-17T00:34:04.672683Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
-        "official:https://www.hani.co.kr/arti?page=1"
+        "official:https://www.hani.co.kr/arti?page=1",
+        "official:https://www.hani.co.kr/arti?page=2"
       ],
       "full_body_status": "fetched",
       "body_hash": "3ef37283e92bb469c554811b46d49f77ef813d62c3c16d6b91517fa6b5a8f513",
@@ -55512,15 +55520,16 @@
       "outlet": "hani",
       "reporter": "김채운",
       "published_at": "2026-12-16T20:00:00Z",
-      "modified_at": "2026-12-16T21:42:00Z",
+      "modified_at": "2026-12-17T00:08:00Z",
       "discovered_at": "2026-12-16T22:57:50.657674Z",
-      "last_checked_at": "2026-12-16T23:08:09.933914Z",
+      "last_checked_at": "2026-12-17T00:34:12.739258Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
-        "official:https://www.hani.co.kr/arti?page=1"
+        "official:https://www.hani.co.kr/arti?page=1",
+        "official:https://www.hani.co.kr/arti?page=2"
       ],
       "full_body_status": "fetched",
-      "body_hash": "4629d3eb0074e040184d06f0fd62ebffa6aae22d54ccd30cbae61083d35ef9dc",
+      "body_hash": "52efff757581ecdfdc59d9227a47c3de7356c4f244c66092eb028c5c00326aa8",
       "verification_grade": "A",
       "issue_id": null,
       "primary_source_validation": "pending"
@@ -55534,7 +55543,7 @@
       "published_at": "2026-12-16T20:00:00Z",
       "modified_at": "2026-12-16T20:00:00Z",
       "discovered_at": "2026-12-16T22:58:37.098371Z",
-      "last_checked_at": "2026-12-16T23:08:54.172223Z",
+      "last_checked_at": "2026-12-17T00:34:52.954176Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -55554,7 +55563,7 @@
       "published_at": "2026-12-16T20:00:00Z",
       "modified_at": "2026-12-16T20:00:00Z",
       "discovered_at": "2026-12-16T22:58:35.137813Z",
-      "last_checked_at": "2026-12-16T23:08:52.149195Z",
+      "last_checked_at": "2026-12-17T00:34:50.968145Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -55574,7 +55583,7 @@
       "published_at": "2026-12-16T20:00:00Z",
       "modified_at": "2026-12-16T20:00:00Z",
       "discovered_at": "2026-12-16T22:58:33.103515Z",
-      "last_checked_at": "2026-12-16T23:08:50.150777Z",
+      "last_checked_at": "2026-12-17T00:34:49.001192Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -55594,7 +55603,7 @@
       "published_at": "2026-12-16T20:00:00Z",
       "modified_at": "2026-12-16T20:00:00Z",
       "discovered_at": "2026-12-16T22:58:31.148251Z",
-      "last_checked_at": "2026-12-16T23:08:48.099949Z",
+      "last_checked_at": "2026-12-17T00:34:47.710144Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -55614,7 +55623,7 @@
       "published_at": "2026-12-16T20:00:00Z",
       "modified_at": "2026-12-16T20:00:00Z",
       "discovered_at": "2026-12-16T22:58:45.113399Z",
-      "last_checked_at": "2026-12-16T23:09:02.158649Z",
+      "last_checked_at": "2026-12-17T00:35:00.909154Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -55634,7 +55643,7 @@
       "published_at": "2026-12-16T20:00:00Z",
       "modified_at": "2026-12-16T23:04:08Z",
       "discovered_at": "2026-12-16T22:58:43.103945Z",
-      "last_checked_at": "2026-12-16T23:09:00.161500Z",
+      "last_checked_at": "2026-12-17T00:34:58.901642Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -55654,7 +55663,7 @@
       "published_at": "2026-12-16T20:00:00Z",
       "modified_at": "2026-12-16T20:00:00Z",
       "discovered_at": "2026-12-16T22:58:41.123999Z",
-      "last_checked_at": "2026-12-16T23:08:58.148722Z",
+      "last_checked_at": "2026-12-17T00:34:56.949120Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -55674,7 +55683,7 @@
       "published_at": "2026-12-16T20:00:00Z",
       "modified_at": "2026-12-16T20:00:00Z",
       "discovered_at": "2026-12-16T22:58:39.100290Z",
-      "last_checked_at": "2026-12-16T23:08:56.158720Z",
+      "last_checked_at": "2026-12-17T00:34:54.954314Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -55692,9 +55701,9 @@
       "outlet": "joongang",
       "reporter": "최충일",
       "published_at": "2026-12-16T20:00:01Z",
-      "modified_at": "2026-12-16T20:00:01Z",
+      "modified_at": "2026-12-16T23:57:54Z",
       "discovered_at": "2026-12-16T22:58:29.117584Z",
-      "last_checked_at": "2026-12-16T23:08:46.173021Z",
+      "last_checked_at": "2026-12-17T00:34:44.965214Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -55714,7 +55723,7 @@
       "published_at": "2026-12-16T20:00:01Z",
       "modified_at": "2026-12-16T20:00:01Z",
       "discovered_at": "2026-12-16T22:58:27.057788Z",
-      "last_checked_at": "2026-12-16T23:08:44.108644Z",
+      "last_checked_at": "2026-12-17T00:34:42.916534Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -55734,7 +55743,7 @@
       "published_at": "2026-12-16T20:00:01Z",
       "modified_at": "2026-12-16T20:00:01Z",
       "discovered_at": "2026-12-16T22:58:25.046039Z",
-      "last_checked_at": "2026-12-16T23:08:42.167302Z",
+      "last_checked_at": "2026-12-17T00:34:40.981990Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -55754,7 +55763,7 @@
       "published_at": "2026-12-16T20:00:01Z",
       "modified_at": "2026-12-16T20:00:01Z",
       "discovered_at": "2026-12-16T22:58:23.107125Z",
-      "last_checked_at": "2026-12-16T23:08:40.095360Z",
+      "last_checked_at": "2026-12-17T00:34:38.903392Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -55772,15 +55781,15 @@
       "outlet": "joongang",
       "reporter": "여성국, 박준규",
       "published_at": "2026-12-16T20:00:01Z",
-      "modified_at": "2026-12-16T20:00:01Z",
+      "modified_at": "2026-12-17T00:33:36Z",
       "discovered_at": "2026-12-16T22:58:21.144449Z",
-      "last_checked_at": "2026-12-16T23:08:38.184374Z",
+      "last_checked_at": "2026-12-17T00:34:36.958308Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
       ],
       "full_body_status": "fetched",
-      "body_hash": "f13efa10e1c16b3c236f85a9993db2785570de7164f46c857a3c33fbef6d6217",
+      "body_hash": "88daaebcb064ab046b3929dbb2daf0ba684a9f4772d9fe0e77be84c5d704fe13",
       "verification_grade": "A",
       "issue_id": null,
       "primary_source_validation": "pending"
@@ -55794,7 +55803,7 @@
       "published_at": "2026-12-16T20:00:02Z",
       "modified_at": "2026-12-16T20:00:02Z",
       "discovered_at": "2026-12-16T22:58:19.120085Z",
-      "last_checked_at": "2026-12-16T23:08:36.166362Z",
+      "last_checked_at": "2026-12-17T00:34:34.953673Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -55814,7 +55823,7 @@
       "published_at": "2026-12-16T20:00:02Z",
       "modified_at": "2026-12-16T20:00:02Z",
       "discovered_at": "2026-12-16T22:58:17.048796Z",
-      "last_checked_at": "2026-12-16T23:08:34.150548Z",
+      "last_checked_at": "2026-12-17T00:34:32.954459Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -55834,7 +55843,7 @@
       "published_at": "2026-12-16T20:00:03Z",
       "modified_at": "2026-12-16T20:00:03Z",
       "discovered_at": "2026-12-16T22:58:15.106535Z",
-      "last_checked_at": "2026-12-16T23:08:32.144292Z",
+      "last_checked_at": "2026-12-17T00:34:30.959055Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -55854,7 +55863,7 @@
       "published_at": "2026-12-16T20:00:03Z",
       "modified_at": "2026-12-16T20:00:03Z",
       "discovered_at": "2026-12-16T22:58:13.104679Z",
-      "last_checked_at": "2026-12-16T23:08:30.156207Z",
+      "last_checked_at": "2026-12-17T00:34:29.653331Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -55874,7 +55883,7 @@
       "published_at": "2026-12-16T20:00:03Z",
       "modified_at": "2026-12-16T20:00:03Z",
       "discovered_at": "2026-12-16T22:58:11.045311Z",
-      "last_checked_at": "2026-12-16T23:08:28.177629Z",
+      "last_checked_at": "2026-12-17T00:34:26.905727Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -55894,7 +55903,7 @@
       "published_at": "2026-12-16T20:00:03Z",
       "modified_at": "2026-12-16T20:00:03Z",
       "discovered_at": "2026-12-16T22:58:09.088448Z",
-      "last_checked_at": "2026-12-16T23:08:27.197885Z",
+      "last_checked_at": "2026-12-17T00:34:24.982134Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -55914,7 +55923,7 @@
       "published_at": "2026-12-16T20:07:00Z",
       "modified_at": "2026-12-16T20:07:00Z",
       "discovered_at": "2026-12-16T22:57:55.287201Z",
-      "last_checked_at": "2026-12-16T23:08:12.333239Z",
+      "last_checked_at": "2026-12-17T00:34:37.892748Z",
       "discovery_route": [
         "official:https://www.pressian.com/api/v3/site/rss/news",
         "official:https://www.pressian.com/sitemap/news.xml"
@@ -55934,10 +55943,11 @@
       "published_at": "2026-12-16T20:12:00Z",
       "modified_at": "2026-12-16T21:57:00Z",
       "discovered_at": "2026-12-16T22:57:40.657889Z",
-      "last_checked_at": "2026-12-16T23:07:59.723521Z",
+      "last_checked_at": "2026-12-17T00:34:02.533140Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
-        "official:https://www.hani.co.kr/arti?page=1"
+        "official:https://www.hani.co.kr/arti?page=1",
+        "official:https://www.hani.co.kr/arti?page=2"
       ],
       "full_body_status": "fetched",
       "body_hash": "c51f33f2250f1b30e8de478ebf10726cdae6188e5c745777d5d76da57528db8f",
@@ -55954,7 +55964,7 @@
       "published_at": "2026-12-16T20:21:30Z",
       "modified_at": "2026-12-16T20:22:19Z",
       "discovered_at": "2026-12-16T22:58:07.119046Z",
-      "last_checked_at": "2026-12-16T23:08:24.096431Z",
+      "last_checked_at": "2026-12-17T00:34:22.954333Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -55974,7 +55984,7 @@
       "published_at": "2026-12-16T20:30:00Z",
       "modified_at": "2026-12-16T20:30:00Z",
       "discovered_at": "2026-12-16T22:58:05.131695Z",
-      "last_checked_at": "2026-12-16T23:08:22.183608Z",
+      "last_checked_at": "2026-12-17T00:34:20.980171Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -55994,7 +56004,7 @@
       "published_at": "2026-12-16T20:30:00Z",
       "modified_at": "2026-12-16T20:30:00Z",
       "discovered_at": "2026-12-16T22:58:03.125854Z",
-      "last_checked_at": "2026-12-16T23:08:20.159451Z",
+      "last_checked_at": "2026-12-17T00:34:18.957115Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -56014,7 +56024,7 @@
       "published_at": "2026-12-16T20:30:00Z",
       "modified_at": "2026-12-16T20:30:00Z",
       "discovered_at": "2026-12-16T22:58:02.003935Z",
-      "last_checked_at": "2026-12-16T23:08:18.181980Z",
+      "last_checked_at": "2026-12-17T00:34:16.953601Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -56034,7 +56044,7 @@
       "published_at": "2026-12-16T20:30:00Z",
       "modified_at": "2026-12-16T20:30:00Z",
       "discovered_at": "2026-12-16T22:57:59.124025Z",
-      "last_checked_at": "2026-12-16T23:08:16.188082Z",
+      "last_checked_at": "2026-12-17T00:34:14.951564Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -56054,7 +56064,7 @@
       "published_at": "2026-12-16T20:30:00Z",
       "modified_at": "2026-12-16T20:30:00Z",
       "discovered_at": "2026-12-16T22:57:57.145009Z",
-      "last_checked_at": "2026-12-16T23:08:14.141486Z",
+      "last_checked_at": "2026-12-17T00:34:12.962196Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -56074,7 +56084,7 @@
       "published_at": "2026-12-16T20:30:00Z",
       "modified_at": "2026-12-16T20:30:00Z",
       "discovered_at": "2026-12-16T22:57:55.043317Z",
-      "last_checked_at": "2026-12-16T23:08:12.085972Z",
+      "last_checked_at": "2026-12-17T00:34:10.948090Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -56094,7 +56104,7 @@
       "published_at": "2026-12-16T20:30:00Z",
       "modified_at": "2026-12-16T20:30:00Z",
       "discovered_at": "2026-12-16T22:57:53.088040Z",
-      "last_checked_at": "2026-12-16T23:08:10.153925Z",
+      "last_checked_at": "2026-12-17T00:34:08.951752Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -56108,19 +56118,19 @@
     {
       "candidate_id": "df6a17e93ac5769aba473e89658ed937cb1dd25ce7197b0a3caca212fd8111c8",
       "canonical_url": "https://www.joongang.co.kr/article/25488340",
-      "title": "“토할 것 같다”며 헛구역질…日 사찰 음식 조롱한 女선수, 결국",
+      "title": "“토할 것 같다” 헛구역질…日사찰 음식 조롱한 女선수 결국",
       "outlet": "joongang",
       "reporter": "신혜연",
       "published_at": "2026-12-16T20:33:22Z",
-      "modified_at": "2026-12-16T20:46:00Z",
+      "modified_at": "2026-12-17T00:24:41Z",
       "discovered_at": "2026-12-16T22:57:51.037800Z",
-      "last_checked_at": "2026-12-16T23:08:08.147857Z",
+      "last_checked_at": "2026-12-17T00:34:07.016143Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
       ],
       "full_body_status": "fetched",
-      "body_hash": "c3b47d4c4be7fa6448fe04d253f4eabef3bfb92cecafb70abd2d9fa1e3c960ed",
+      "body_hash": "745c74318e8cd0bb2a0ce4a42698597dbfb88815965d3ff8e88e29ee35f47df3",
       "verification_grade": "A",
       "issue_id": null,
       "primary_source_validation": "not_required"
@@ -56132,15 +56142,15 @@
       "outlet": "joongang",
       "reporter": "박종서",
       "published_at": "2026-12-16T20:55:39Z",
-      "modified_at": "2026-12-16T21:16:53Z",
+      "modified_at": "2026-12-17T00:11:39Z",
       "discovered_at": "2026-12-16T22:57:49.088056Z",
-      "last_checked_at": "2026-12-16T23:08:06.137735Z",
+      "last_checked_at": "2026-12-17T00:34:04.971430Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
       ],
       "full_body_status": "fetched",
-      "body_hash": "cf77d664c8dc24a6943f921e1cf6bb727accb3ef1aec2b88149f724ab84ccc4b",
+      "body_hash": "5d22a726b0999c120f0d96f6bda855e2bc31f40c42bc01c9fbfe251d3cfa290c",
       "verification_grade": "A",
       "issue_id": null,
       "primary_source_validation": "pending"
@@ -56154,7 +56164,7 @@
       "published_at": "2026-12-16T20:59:56Z",
       "modified_at": "2026-12-16T21:11:03Z",
       "discovered_at": "2026-12-16T22:57:47.069904Z",
-      "last_checked_at": "2026-12-16T23:08:04.149685Z",
+      "last_checked_at": "2026-12-17T00:34:02.960976Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -56174,10 +56184,11 @@
       "published_at": "2026-12-16T21:00:00Z",
       "modified_at": "2026-12-16T22:33:00Z",
       "discovered_at": "2026-12-16T22:57:38.793183Z",
-      "last_checked_at": "2026-12-16T23:07:57.888354Z",
+      "last_checked_at": "2026-12-17T00:34:00.740584Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
-        "official:https://www.hani.co.kr/arti?page=1"
+        "official:https://www.hani.co.kr/arti?page=1",
+        "official:https://www.hani.co.kr/arti?page=2"
       ],
       "full_body_status": "fetched",
       "body_hash": "9bca1ae09bd1ea5908c4ec055c78aa18bdadc4cc9c69559c2378d224797cb1a7",
@@ -56194,10 +56205,11 @@
       "published_at": "2026-12-16T21:00:00Z",
       "modified_at": "2026-12-16T22:40:00Z",
       "discovered_at": "2026-12-16T22:57:36.870399Z",
-      "last_checked_at": "2026-12-16T23:07:55.972280Z",
+      "last_checked_at": "2026-12-17T00:33:58.769163Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
-        "official:https://www.hani.co.kr/arti?page=1"
+        "official:https://www.hani.co.kr/arti?page=1",
+        "official:https://www.hani.co.kr/arti?page=2"
       ],
       "full_body_status": "fetched",
       "body_hash": "64049e73b820aae07afb1675ba5005e618bc680986d53886481cfdbeded7dd07",
@@ -56214,7 +56226,7 @@
       "published_at": "2026-12-16T21:00:00Z",
       "modified_at": "2026-12-16T21:00:00Z",
       "discovered_at": "2026-12-16T22:57:45.114449Z",
-      "last_checked_at": "2026-12-16T23:08:03.220419Z",
+      "last_checked_at": "2026-12-17T00:34:00.988315Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -56234,7 +56246,7 @@
       "published_at": "2026-12-16T21:00:00Z",
       "modified_at": "2026-12-16T21:00:00Z",
       "discovered_at": "2026-12-16T22:57:43.258953Z",
-      "last_checked_at": "2026-12-16T23:08:00.166111Z",
+      "last_checked_at": "2026-12-17T00:33:58.957421Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -56254,7 +56266,7 @@
       "published_at": "2026-12-16T21:00:00Z",
       "modified_at": "2026-12-16T21:00:00Z",
       "discovered_at": "2026-12-16T22:57:41.227049Z",
-      "last_checked_at": "2026-12-16T23:07:58.161257Z",
+      "last_checked_at": "2026-12-17T00:33:57.054261Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -56274,7 +56286,7 @@
       "published_at": "2026-12-16T21:00:00Z",
       "modified_at": "2026-12-16T21:00:00Z",
       "discovered_at": "2026-12-16T22:57:40.042253Z",
-      "last_checked_at": "2026-12-16T23:07:56.160951Z",
+      "last_checked_at": "2026-12-17T00:33:55.136541Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -56294,7 +56306,7 @@
       "published_at": "2026-12-16T21:00:00Z",
       "modified_at": "2026-12-16T21:00:00Z",
       "discovered_at": "2026-12-16T22:57:37.231470Z",
-      "last_checked_at": "2026-12-16T23:07:54.342278Z",
+      "last_checked_at": "2026-12-17T00:33:53.165731Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -56314,7 +56326,7 @@
       "published_at": "2026-12-16T21:00:00Z",
       "modified_at": "2026-12-16T21:00:00Z",
       "discovered_at": "2026-12-16T22:57:35.165957Z",
-      "last_checked_at": "2026-12-16T23:07:52.159090Z",
+      "last_checked_at": "2026-12-17T00:33:51.091766Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -56334,12 +56346,12 @@
       "published_at": "2026-12-16T21:00:00Z",
       "modified_at": "2026-12-16T21:32:00Z",
       "discovered_at": "2026-12-16T22:57:57.746232Z",
-      "last_checked_at": "2026-12-16T23:08:12.931698Z",
+      "last_checked_at": "2026-12-17T00:34:15.587268Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
       "full_body_status": "fetched",
-      "body_hash": "0d974654fa9a7320ce92c24563849216e9af85e8ea2743514c3a0e260f525618",
+      "body_hash": "559403c72910a6c3007ba2da31e8ba012cf759d8587a5ece63f3bd986e508d77",
       "verification_grade": "A",
       "issue_id": null,
       "primary_source_validation": "pending"
@@ -56353,12 +56365,12 @@
       "published_at": "2026-12-16T21:00:00Z",
       "modified_at": "2026-12-16T21:01:00Z",
       "discovered_at": "2026-12-16T22:57:55.546773Z",
-      "last_checked_at": "2026-12-16T23:08:10.803889Z",
+      "last_checked_at": "2026-12-17T00:34:12.626484Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
       "full_body_status": "fetched",
-      "body_hash": "4f27558aeeb3241315c81df826a9765a6cea6287cb3cc8a71738f4d42c8cffee",
+      "body_hash": "700a32749ead45c9d56b3a5c9e5073de9ca845c631bbd5b525926934e1ce4cb0",
       "verification_grade": "A",
       "issue_id": null,
       "primary_source_validation": "not_required"
@@ -56372,12 +56384,12 @@
       "published_at": "2026-12-16T21:00:00Z",
       "modified_at": "2026-12-16T21:57:00Z",
       "discovered_at": "2026-12-16T22:57:53.612072Z",
-      "last_checked_at": "2026-12-16T23:08:08.851627Z",
+      "last_checked_at": "2026-12-17T00:34:10.631141Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
       "full_body_status": "fetched",
-      "body_hash": "bde0f342b9737f6e4ac47fbeae4d6857bb8e99042d97c8ba59418b47a22c0fc7",
+      "body_hash": "ed83dcd2bbe72a34576baa1e107a8bbe07e801217b4303e5a842198a30e26d82",
       "verification_grade": "A",
       "issue_id": null,
       "primary_source_validation": "pending"
@@ -56385,18 +56397,18 @@
     {
       "candidate_id": "c33abc3387d3c083abe70acab1e6b86b248f8472446a713ad975bd14279aa908",
       "canonical_url": "https://www.khan.co.kr/article/202612170600031",
-      "title": "항공기 230대 ‘통합 대한항공’ 출범···아시아나 38년 비행 마침표",
+      "title": "굿바이 아시아나, 38년 ‘색동 날개’ 역사 속으로···항공기 230대 ‘통합 대한항공’ 뜬다",
       "outlet": "khan",
       "reporter": "정대연",
       "published_at": "2026-12-16T21:00:00Z",
-      "modified_at": "2026-12-16T21:02:00Z",
+      "modified_at": "2026-12-16T23:19:00Z",
       "discovered_at": "2026-12-16T22:57:51.531273Z",
-      "last_checked_at": "2026-12-16T23:08:06.949549Z",
+      "last_checked_at": "2026-12-17T00:34:09.586797Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
       "full_body_status": "fetched",
-      "body_hash": "d15884d724e73ff83277e5ca455c989eded503a7fbb727974c3ae106b8f320b5",
+      "body_hash": "66aeb320d2869ada7f0f434682a527caf5678b9f744e4e0f62bcdadf677c3d7c",
       "verification_grade": "A",
       "issue_id": null,
       "primary_source_validation": "pending"
@@ -56404,18 +56416,18 @@
     {
       "candidate_id": "4184c579b895827902a1d6408bd93e80396d2f378b45ed3c18e3cfbc16a8d75c",
       "canonical_url": "https://www.khan.co.kr/article/202612170600041",
-      "title": "[반도 앨리스] 국민의힘의 고위 공직 후보자 ‘중풍’ 공세",
+      "title": "[반도 앨리스] 한한령 해제 온기 도는데 ‘중풍’ 공세···공직 후보자에 프레임 씌우는 국힘",
       "outlet": "khan",
       "reporter": "최민지",
       "published_at": "2026-12-16T21:00:00Z",
-      "modified_at": "2026-12-16T21:02:00Z",
+      "modified_at": "2026-12-17T00:04:00Z",
       "discovered_at": "2026-12-16T22:57:49.540914Z",
-      "last_checked_at": "2026-12-16T23:08:04.786671Z",
+      "last_checked_at": "2026-12-17T00:34:07.874190Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
       "full_body_status": "fetched",
-      "body_hash": "2a10f0a35fd6964583f514ece7a0d935fc5298a9598cd1892cd64e328e565983",
+      "body_hash": "77723e3e999ef909809714a748b26bfd713381ef1de360108d95d48471281630",
       "verification_grade": "A",
       "issue_id": null,
       "primary_source_validation": "pending"
@@ -56429,12 +56441,12 @@
       "published_at": "2026-12-16T21:00:00Z",
       "modified_at": "2026-12-16T21:03:00Z",
       "discovered_at": "2026-12-16T22:57:47.545952Z",
-      "last_checked_at": "2026-12-16T23:08:03.283373Z",
+      "last_checked_at": "2026-12-17T00:34:06.293304Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
       "full_body_status": "fetched",
-      "body_hash": "cc711feb301fd2f6f3c067e3e065170faded18c8106a12dd19915280f38e48d5",
+      "body_hash": "f8ae8029e19c7b20d03c21560bd2bf94ba222b6c72771514371f52888d5f0cb0",
       "verification_grade": "A",
       "issue_id": null,
       "primary_source_validation": "pending"
@@ -56442,18 +56454,18 @@
     {
       "candidate_id": "27f8651c414a7a00c23c40ae19b76c6e35520ac886ee4cc7c49332743dca0bea",
       "canonical_url": "https://www.khan.co.kr/article/202612170600061",
-      "title": "떠난 ‘푸루후’에 상실감 호소하는 시민들 “판다 외교 그만”…정부는 새 판다 임대 추진",
+      "title": "떠난 ‘푸루후’에 상실감…“판다 외교, 이제 그만”",
       "outlet": "khan",
       "reporter": "반기웅",
       "published_at": "2026-12-16T21:00:00Z",
-      "modified_at": "2026-12-16T21:03:00Z",
+      "modified_at": "2026-12-17T00:21:00Z",
       "discovered_at": "2026-12-16T22:57:45.567223Z",
-      "last_checked_at": "2026-12-16T23:08:00.855409Z",
+      "last_checked_at": "2026-12-17T00:34:03.722543Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
       "full_body_status": "fetched",
-      "body_hash": "2997101be7a5ef88946ea319fce06d11ac7b147fbb529ee584ee8b81d7246c3f",
+      "body_hash": "831a230ea181d19510eeda1b3a6701d40b46663c8649f3b29e19a8b1b6a87ed7",
       "verification_grade": "A",
       "issue_id": null,
       "primary_source_validation": "pending"
@@ -56467,7 +56479,7 @@
       "published_at": "2026-12-16T21:00:00Z",
       "modified_at": "2026-12-16T21:04:00Z",
       "discovered_at": "2026-12-16T22:57:43.528979Z",
-      "last_checked_at": "2026-12-16T23:07:58.979775Z",
+      "last_checked_at": "2026-12-17T00:34:01.376577Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
@@ -56486,7 +56498,7 @@
       "published_at": "2026-12-16T21:00:00Z",
       "modified_at": "2026-12-16T21:05:00Z",
       "discovered_at": "2026-12-16T22:57:41.605493Z",
-      "last_checked_at": "2026-12-16T23:07:56.885856Z",
+      "last_checked_at": "2026-12-17T00:33:59.710479Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
@@ -56505,7 +56517,7 @@
       "published_at": "2026-12-16T21:00:00Z",
       "modified_at": "2026-12-16T21:05:00Z",
       "discovered_at": "2026-12-16T22:57:40.161961Z",
-      "last_checked_at": "2026-12-16T23:07:54.892198Z",
+      "last_checked_at": "2026-12-17T00:33:57.526957Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
@@ -56524,7 +56536,7 @@
       "published_at": "2026-12-16T21:01:00Z",
       "modified_at": "2026-12-16T21:01:00Z",
       "discovered_at": "2026-12-16T22:57:53.279807Z",
-      "last_checked_at": "2026-12-16T23:08:10.306906Z",
+      "last_checked_at": "2026-12-17T00:34:35.868309Z",
       "discovery_route": [
         "official:https://www.pressian.com/api/v3/site/rss/news",
         "official:https://www.pressian.com/sitemap/news.xml"
@@ -56544,7 +56556,7 @@
       "published_at": "2026-12-16T21:09:00Z",
       "modified_at": "2026-12-16T21:19:00Z",
       "discovered_at": "2026-12-16T22:57:37.575283Z",
-      "last_checked_at": "2026-12-16T23:07:52.967507Z",
+      "last_checked_at": "2026-12-17T00:33:55.446524Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
@@ -56563,10 +56575,11 @@
       "published_at": "2026-12-16T21:13:00Z",
       "modified_at": "2026-12-16T22:29:00Z",
       "discovered_at": "2026-12-16T22:57:34.660094Z",
-      "last_checked_at": "2026-12-16T23:07:53.991922Z",
+      "last_checked_at": "2026-12-17T00:33:56.675034Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
-        "official:https://www.hani.co.kr/arti?page=1"
+        "official:https://www.hani.co.kr/arti?page=1",
+        "official:https://www.hani.co.kr/arti?page=2"
       ],
       "full_body_status": "fetched",
       "body_hash": "52b26b81e00338bcdbfcc9094e1ace13d7b386d5c9fa6b08f9e2b56831aec626",
@@ -56581,15 +56594,15 @@
       "outlet": "joongang",
       "reporter": "신혜연",
       "published_at": "2026-12-16T21:21:40Z",
-      "modified_at": "2026-12-16T21:30:25Z",
+      "modified_at": "2026-12-17T00:07:07Z",
       "discovered_at": "2026-12-16T22:57:33.166411Z",
-      "last_checked_at": "2026-12-16T23:07:50.163671Z",
+      "last_checked_at": "2026-12-17T00:33:49.191615Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
       ],
       "full_body_status": "fetched",
-      "body_hash": "04fc82bbedbd2160c9efd2c9234e72489978d3075aeeb612e945fba5d4a5d2f6",
+      "body_hash": "9f30cf8665665acd3ac63f9476e4b36be758acf3d410a4f74e0a49a8ec9ace51",
       "verification_grade": "A",
       "issue_id": null,
       "primary_source_validation": "pending"
@@ -56603,7 +56616,7 @@
       "published_at": "2026-12-16T21:27:00Z",
       "modified_at": "2026-12-16T22:26:00Z",
       "discovered_at": "2026-12-16T22:57:32.789745Z",
-      "last_checked_at": "2026-12-16T23:07:51.723749Z",
+      "last_checked_at": "2026-12-17T00:33:54.664768Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=1"
@@ -56623,14 +56636,14 @@
       "published_at": "2026-12-16T21:28:00Z",
       "modified_at": "2026-12-16T22:07:00Z",
       "discovered_at": "2026-12-16T22:57:30.662529Z",
-      "last_checked_at": "2026-12-16T23:07:49.722374Z",
+      "last_checked_at": "2026-12-17T00:33:52.667579Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=1"
       ],
-      "full_body_status": "fetched",
-      "body_hash": "62c1f6a66dbd3251fad2581c84ec72426a1cc21e3ad2020c5db68b5b91988417",
-      "verification_grade": "A",
+      "full_body_status": "http_error",
+      "body_hash": null,
+      "verification_grade": "D",
       "issue_id": null,
       "primary_source_validation": "pending"
     },
@@ -56643,7 +56656,7 @@
       "published_at": "2026-12-16T21:30:03Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:53.526068Z",
-      "last_checked_at": "2026-12-16T23:09:10.199194Z",
+      "last_checked_at": "2026-12-17T00:35:13.531556Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -56662,7 +56675,7 @@
       "published_at": "2026-12-16T21:30:03Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:51.761048Z",
-      "last_checked_at": "2026-12-16T23:09:08.333517Z",
+      "last_checked_at": "2026-12-17T00:35:11.362548Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -56681,7 +56694,7 @@
       "published_at": "2026-12-16T21:30:03Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:49.651872Z",
-      "last_checked_at": "2026-12-16T23:09:06.457027Z",
+      "last_checked_at": "2026-12-17T00:35:09.389621Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -56700,7 +56713,7 @@
       "published_at": "2026-12-16T21:30:03Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:47.751405Z",
-      "last_checked_at": "2026-12-16T23:09:04.344810Z",
+      "last_checked_at": "2026-12-17T00:35:07.352966Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -56719,7 +56732,7 @@
       "published_at": "2026-12-16T21:30:03Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:45.635007Z",
-      "last_checked_at": "2026-12-16T23:09:02.452130Z",
+      "last_checked_at": "2026-12-17T00:35:05.366640Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -56738,7 +56751,7 @@
       "published_at": "2026-12-16T21:30:03Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:43.715935Z",
-      "last_checked_at": "2026-12-16T23:09:00.351125Z",
+      "last_checked_at": "2026-12-17T00:35:04.216414Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -56757,7 +56770,7 @@
       "published_at": "2026-12-16T21:30:04Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:41.775934Z",
-      "last_checked_at": "2026-12-16T23:08:58.251825Z",
+      "last_checked_at": "2026-12-17T00:35:01.371996Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -56776,7 +56789,7 @@
       "published_at": "2026-12-16T21:30:04Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:39.718166Z",
-      "last_checked_at": "2026-12-16T23:08:56.429045Z",
+      "last_checked_at": "2026-12-17T00:34:59.349058Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -56795,7 +56808,7 @@
       "published_at": "2026-12-16T21:30:04Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:37.786571Z",
-      "last_checked_at": "2026-12-16T23:08:54.452606Z",
+      "last_checked_at": "2026-12-17T00:34:57.344034Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -56814,7 +56827,7 @@
       "published_at": "2026-12-16T21:30:04Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:35.530588Z",
-      "last_checked_at": "2026-12-16T23:08:53.333872Z",
+      "last_checked_at": "2026-12-17T00:34:55.347608Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -56833,7 +56846,7 @@
       "published_at": "2026-12-16T21:30:04Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:33.617654Z",
-      "last_checked_at": "2026-12-16T23:08:50.195361Z",
+      "last_checked_at": "2026-12-17T00:34:53.337662Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -56852,7 +56865,7 @@
       "published_at": "2026-12-16T21:30:04Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:31.639597Z",
-      "last_checked_at": "2026-12-16T23:08:48.170348Z",
+      "last_checked_at": "2026-12-17T00:34:51.285068Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -56871,7 +56884,7 @@
       "published_at": "2026-12-16T21:30:04Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:29.703884Z",
-      "last_checked_at": "2026-12-16T23:08:46.023041Z",
+      "last_checked_at": "2026-12-17T00:34:49.366591Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -56890,7 +56903,7 @@
       "published_at": "2026-12-16T21:30:04Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:28.651428Z",
-      "last_checked_at": "2026-12-16T23:08:44.029414Z",
+      "last_checked_at": "2026-12-17T00:34:48.114790Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -56909,7 +56922,7 @@
       "published_at": "2026-12-16T21:30:04Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:25.531848Z",
-      "last_checked_at": "2026-12-16T23:08:42.211736Z",
+      "last_checked_at": "2026-12-17T00:34:45.375242Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -56928,7 +56941,7 @@
       "published_at": "2026-12-16T21:30:04Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:23.658796Z",
-      "last_checked_at": "2026-12-16T23:08:40.207864Z",
+      "last_checked_at": "2026-12-17T00:34:43.248400Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -56947,7 +56960,7 @@
       "published_at": "2026-12-16T21:30:04Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:21.500793Z",
-      "last_checked_at": "2026-12-16T23:08:38.375256Z",
+      "last_checked_at": "2026-12-17T00:34:41.366350Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -56966,7 +56979,7 @@
       "published_at": "2026-12-16T21:30:05Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:19.729803Z",
-      "last_checked_at": "2026-12-16T23:08:36.029068Z",
+      "last_checked_at": "2026-12-17T00:34:39.338085Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -56985,7 +56998,7 @@
       "published_at": "2026-12-16T21:30:05Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:17.516724Z",
-      "last_checked_at": "2026-12-16T23:08:34.194470Z",
+      "last_checked_at": "2026-12-17T00:34:37.329991Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -57004,7 +57017,7 @@
       "published_at": "2026-12-16T21:30:05Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:15.702743Z",
-      "last_checked_at": "2026-12-16T23:08:32.272389Z",
+      "last_checked_at": "2026-12-17T00:34:35.301603Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -57023,7 +57036,7 @@
       "published_at": "2026-12-16T21:30:05Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:13.600532Z",
-      "last_checked_at": "2026-12-16T23:08:30.369890Z",
+      "last_checked_at": "2026-12-17T00:34:33.295946Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -57042,7 +57055,7 @@
       "published_at": "2026-12-16T21:30:05Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:11.524109Z",
-      "last_checked_at": "2026-12-16T23:08:28.470477Z",
+      "last_checked_at": "2026-12-17T00:34:31.393761Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -57061,7 +57074,7 @@
       "published_at": "2026-12-16T21:30:05Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:09.712311Z",
-      "last_checked_at": "2026-12-16T23:08:25.868650Z",
+      "last_checked_at": "2026-12-17T00:34:29.942498Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -57080,7 +57093,7 @@
       "published_at": "2026-12-16T21:30:05Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:07.509774Z",
-      "last_checked_at": "2026-12-16T23:08:24.177541Z",
+      "last_checked_at": "2026-12-17T00:34:27.340704Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -57099,7 +57112,7 @@
       "published_at": "2026-12-16T21:30:05Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:05.610319Z",
-      "last_checked_at": "2026-12-16T23:08:22.095738Z",
+      "last_checked_at": "2026-12-17T00:34:25.391514Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -57118,7 +57131,7 @@
       "published_at": "2026-12-16T21:30:05Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:04.694909Z",
-      "last_checked_at": "2026-12-16T23:08:20.246561Z",
+      "last_checked_at": "2026-12-17T00:34:23.326741Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -57137,7 +57150,7 @@
       "published_at": "2026-12-16T21:30:05Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:57:59.830184Z",
-      "last_checked_at": "2026-12-16T23:08:17.624546Z",
+      "last_checked_at": "2026-12-17T00:34:21.183540Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -57156,7 +57169,7 @@
       "published_at": "2026-12-16T21:38:00Z",
       "modified_at": "2026-12-16T21:40:00Z",
       "discovered_at": "2026-12-16T22:57:35.873671Z",
-      "last_checked_at": "2026-12-16T23:07:50.961960Z",
+      "last_checked_at": "2026-12-17T00:33:53.686079Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
@@ -57169,18 +57182,18 @@
     {
       "candidate_id": "8c7623db0cf08f89f19c3042d41ed3f09bfbbac2166c20cb505b10cccdd81579",
       "canonical_url": "https://www.khan.co.kr/article/202612170700001",
-      "title": "이 대통령, 임웅순 외교부 장관 임명안 초고속 재가···“한·미 정상회담 참석 위해”",
+      "title": "이 대통령, 임웅순 외교장관 임명안 초고속 재가···“한·미 정상회담 참석 위해”",
       "outlet": "khan",
       "reporter": "김윤나영",
       "published_at": "2026-12-16T22:00:00Z",
-      "modified_at": "2026-12-16T22:48:00Z",
+      "modified_at": "2026-12-16T23:07:00Z",
       "discovered_at": "2026-12-16T22:57:33.546954Z",
-      "last_checked_at": "2026-12-16T23:07:48.979688Z",
+      "last_checked_at": "2026-12-17T00:33:51.473496Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
       "full_body_status": "fetched",
-      "body_hash": "0a8a617e795ba1f1e8074ee706c91b4612bc0594668fc4927b51ff1448c99203",
+      "body_hash": "9167b1dc834d8adfc3a3c442e9fd612145bfbaee82e2f8c997a8fece8b05c4b9",
       "verification_grade": "A",
       "issue_id": null,
       "primary_source_validation": "pending"
@@ -57194,7 +57207,7 @@
       "published_at": "2026-12-16T22:02:52Z",
       "modified_at": "2026-12-16T22:08:07Z",
       "discovered_at": "2026-12-16T22:57:31.178216Z",
-      "last_checked_at": "2026-12-16T23:07:48.296449Z",
+      "last_checked_at": "2026-12-17T00:33:47.089576Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -57214,7 +57227,7 @@
       "published_at": "2026-12-16T22:06:08Z",
       "modified_at": "2026-12-16T22:06:08Z",
       "discovered_at": "2026-12-16T22:57:51.354953Z",
-      "last_checked_at": "2026-12-16T23:08:08.318116Z",
+      "last_checked_at": "2026-12-17T00:34:33.867994Z",
       "discovery_route": [
         "official:https://www.pressian.com/api/v3/site/rss/news",
         "official:https://www.pressian.com/sitemap/news.xml"
@@ -57232,9 +57245,9 @@
       "outlet": "joongang",
       "reporter": "박종서",
       "published_at": "2026-12-16T22:10:15Z",
-      "modified_at": "2026-12-16T22:10:15Z",
+      "modified_at": "2026-12-17T00:01:57Z",
       "discovered_at": "2026-12-16T22:57:29.170714Z",
-      "last_checked_at": "2026-12-16T23:07:46.525692Z",
+      "last_checked_at": "2026-12-17T00:33:45.832987Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -57248,19 +57261,19 @@
     {
       "candidate_id": "701f857eeaab8195bf9f6f6f56cc6721e2d7e0686b9f436d87b9bbdfed824a33",
       "canonical_url": "https://www.hani.co.kr/arti/politics/politics_general/1292381.html",
-      "title": "[속보] 이 대통령, 임웅순 외교부 장관 임명안 재가",
+      "title": "이 대통령, 임웅순 임명안 재가…청 “한-미 회담에 외교장관 필요”",
       "outlet": "hani",
       "reporter": "조희연",
       "published_at": "2026-12-16T22:13:00Z",
-      "modified_at": "2026-12-16T22:15:00Z",
+      "modified_at": "2026-12-16T23:53:00Z",
       "discovered_at": "2026-12-16T22:57:28.659004Z",
-      "last_checked_at": "2026-12-16T23:07:47.885892Z",
+      "last_checked_at": "2026-12-17T00:33:50.758571Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=1"
       ],
       "full_body_status": "fetched",
-      "body_hash": "a12d2c5e4308108dd63204da5ad6d0fd4d75e639109471a36e65255c166fb876",
+      "body_hash": "c8b68b16b5fba6df63d4e29934d1e6f2bcbeb9fdf884da2dff11be6945a31ec6",
       "verification_grade": "A",
       "issue_id": null,
       "primary_source_validation": "not_required"
@@ -57274,7 +57287,7 @@
       "published_at": "2026-12-16T22:13:00Z",
       "modified_at": "2026-12-16T22:14:00Z",
       "discovered_at": "2026-12-16T22:57:42.903477Z",
-      "last_checked_at": "2026-12-16T23:07:58.009131Z",
+      "last_checked_at": "2026-12-17T00:33:53.181755Z",
       "discovery_route": [
         "official:https://www.ohmynews.com/NWS_Web/View/latestnews.aspx"
       ],
@@ -57293,12 +57306,12 @@
       "published_at": "2026-12-16T22:20:00Z",
       "modified_at": "2026-12-16T22:35:00Z",
       "discovered_at": "2026-12-16T22:57:31.553095Z",
-      "last_checked_at": "2026-12-16T23:07:45.916347Z",
+      "last_checked_at": "2026-12-17T00:33:49.448529Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
       "full_body_status": "fetched",
-      "body_hash": "3f40120a6d20425728ddef0597078723197144ce28bf48e59e2ecd9eb3d1d3cb",
+      "body_hash": "d3951d59090a842d3417d7f018ea731c573f7838a6deabf94055e6a7cb03530b",
       "verification_grade": "A",
       "issue_id": null,
       "primary_source_validation": "pending"
@@ -57312,12 +57325,12 @@
       "published_at": "2026-12-16T22:27:00Z",
       "modified_at": "2026-12-16T22:41:00Z",
       "discovered_at": "2026-12-16T22:57:30.040170Z",
-      "last_checked_at": "2026-12-16T23:07:45.156111Z",
+      "last_checked_at": "2026-12-17T00:33:47.587821Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
       "full_body_status": "fetched",
-      "body_hash": "09add4037a19c004757c03b873f04771cb5984566e27b546600b6ffa7e4993b4",
+      "body_hash": "0ebe050dc29785ff7d121f849054e4c04f8afc1b25e06ace6a53bae5f31fc33d",
       "verification_grade": "A",
       "issue_id": null,
       "primary_source_validation": "pending"
@@ -57331,12 +57344,12 @@
       "published_at": "2026-12-16T22:28:00Z",
       "modified_at": "2026-12-16T22:28:00Z",
       "discovered_at": "2026-12-16T22:57:27.745994Z",
-      "last_checked_at": "2026-12-16T23:07:43.003408Z",
+      "last_checked_at": "2026-12-17T00:33:45.940082Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
       "full_body_status": "fetched",
-      "body_hash": "9a4aba25cad9acddd080036d3341b9497e1219172d87068e219ed373c5ea52f6",
+      "body_hash": "51a5818613b1fe2ee5e2d55c9e52ac5d0816f7dac4291aca9a5b605969dd3bfb",
       "verification_grade": "A",
       "issue_id": null,
       "primary_source_validation": "not_required"
@@ -57350,7 +57363,7 @@
       "published_at": "2026-12-16T22:34:00Z",
       "modified_at": "2026-12-16T22:34:00Z",
       "discovered_at": "2026-12-16T22:57:38.960313Z",
-      "last_checked_at": "2026-12-16T23:07:53.985061Z",
+      "last_checked_at": "2026-12-17T00:33:49.316112Z",
       "discovery_route": [
         "official:https://www.ohmynews.com/NWS_Web/View/latestnews.aspx"
       ],
@@ -57369,7 +57382,7 @@
       "published_at": "2026-12-16T22:35:00Z",
       "modified_at": "2026-12-16T22:36:00Z",
       "discovered_at": "2026-12-16T22:57:34.928851Z",
-      "last_checked_at": "2026-12-16T23:07:49.978753Z",
+      "last_checked_at": "2026-12-17T00:33:45.871333Z",
       "discovery_route": [
         "official:https://www.ohmynews.com/NWS_Web/View/latestnews.aspx"
       ],
@@ -57382,13 +57395,13 @@
     {
       "candidate_id": "7ff0325c2b9a6a7d805fc189cb9b73d7f365d7b904c07dcdbc5bcce28050686f",
       "canonical_url": "https://www.joongang.co.kr/article/25488352",
-      "title": "90대에 56세 연하 아내와 아들 얻은 호주 의사…“둘째 고민 중”",
+      "title": "94세 의사 남편·38세 아내, 둘째 계획에…“잔인하다” 발칵 왜",
       "outlet": "joongang",
       "reporter": "신혜연",
       "published_at": "2026-12-16T22:35:13Z",
-      "modified_at": "2026-12-16T22:35:13Z",
+      "modified_at": "2026-12-16T23:52:35Z",
       "discovered_at": "2026-12-16T22:57:28.085517Z",
-      "last_checked_at": "2026-12-16T23:07:44.465331Z",
+      "last_checked_at": "2026-12-17T00:33:43.102254Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -57408,7 +57421,7 @@
       "published_at": "2026-12-16T22:37:26Z",
       "modified_at": "2026-12-16T22:37:26Z",
       "discovered_at": "2026-12-16T22:57:26.629393Z",
-      "last_checked_at": "2026-12-16T23:07:43.118303Z",
+      "last_checked_at": "2026-12-17T00:33:41.111274Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -57428,7 +57441,7 @@
       "published_at": "2026-12-16T22:38:00Z",
       "modified_at": "2026-12-16T22:38:00Z",
       "discovered_at": "2026-12-16T22:57:31.060502Z",
-      "last_checked_at": "2026-12-16T23:07:46.355698Z",
+      "last_checked_at": "2026-12-17T00:33:41.635301Z",
       "discovery_route": [
         "official:https://www.ohmynews.com/NWS_Web/View/latestnews.aspx"
       ],
@@ -57447,7 +57460,7 @@
       "published_at": "2026-12-16T22:43:00Z",
       "modified_at": "2026-12-16T22:43:00Z",
       "discovered_at": "2026-12-16T22:57:27.374986Z",
-      "last_checked_at": "2026-12-16T23:07:42.578828Z",
+      "last_checked_at": "2026-12-17T00:33:37.570619Z",
       "discovery_route": [
         "official:https://www.ohmynews.com/NWS_Web/View/latestnews.aspx"
       ],
@@ -57466,7 +57479,7 @@
       "published_at": "2026-12-16T22:43:00Z",
       "modified_at": "2026-12-16T22:43:00Z",
       "discovered_at": "2026-12-16T22:57:26.623016Z",
-      "last_checked_at": "2026-12-16T23:07:41.688551Z",
+      "last_checked_at": "2026-12-17T00:33:35.017341Z",
       "discovery_route": [
         "official:https://www.ohmynews.com/NWS_Web/View/latestnews.aspx"
       ],
@@ -57483,18 +57496,18 @@
       "outlet": "joongang",
       "reporter": "신혜연",
       "published_at": "2026-12-16T22:43:07Z",
-      "modified_at": "2026-12-16T22:43:07Z",
+      "modified_at": "2026-12-16T23:53:05Z",
       "discovered_at": "2026-12-16T22:57:13.039539Z",
-      "last_checked_at": "2026-12-16T23:07:41.691579Z",
+      "last_checked_at": "2026-12-17T00:33:39.052709Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
       ],
       "full_body_status": "fetched",
-      "body_hash": "61a6a62eecfabfcf9d8dbe2a14f666781af99b290a563df2e56d917d8d2b4eb2",
+      "body_hash": "af25013c00c737ce6fd93804741ba426c200b7e79ff61cc5d9207a91b73081d3",
       "verification_grade": "A",
       "issue_id": null,
-      "primary_source_validation": "not_required"
+      "primary_source_validation": "pending"
     },
     {
       "candidate_id": "36f97cb67c69edec5246e4f4fb611f5f9091a9a974f7e2f358a3587d9925b991",
@@ -57505,12 +57518,12 @@
       "published_at": "2026-12-16T22:46:00Z",
       "modified_at": "2026-12-16T22:46:00Z",
       "discovered_at": "2026-12-16T22:57:26.627572Z",
-      "last_checked_at": "2026-12-16T23:07:41.685813Z",
+      "last_checked_at": "2026-12-17T00:33:43.416007Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
       "full_body_status": "fetched",
-      "body_hash": "2ee6017d9adf1f96a50ab74b23882e5d1fb2adaa39ccf07b3ad6a0def52a8632",
+      "body_hash": "509468382cb13c74e89526255579ac3249834c213ac2bdd82ba56ccbc814da94",
       "verification_grade": "A",
       "issue_id": null,
       "primary_source_validation": "pending"
@@ -57524,12 +57537,12 @@
       "published_at": "2026-12-16T22:47:00Z",
       "modified_at": "2026-12-16T22:47:00Z",
       "discovered_at": "2026-12-16T22:57:11.316649Z",
-      "last_checked_at": "2026-12-16T23:07:30.600062Z",
+      "last_checked_at": "2026-12-17T00:33:41.588815Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
       "full_body_status": "fetched",
-      "body_hash": "32dce4b3984963900d21c83f9d14f599203b4a9ae457f5b1810ebece90e4fb54",
+      "body_hash": "f0ab50db1d4f6598b3b5187ff71417fc7267411d2345f3b4543016e8371eb101",
       "verification_grade": "A",
       "issue_id": null,
       "primary_source_validation": "pending"
@@ -57543,7 +57556,7 @@
       "published_at": "2026-12-16T22:48:00Z",
       "modified_at": "2026-12-16T22:55:00Z",
       "discovered_at": "2026-12-16T22:57:26.874562Z",
-      "last_checked_at": "2026-12-16T23:07:45.816716Z",
+      "last_checked_at": "2026-12-17T00:33:48.711217Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=1"
@@ -57563,7 +57576,7 @@
       "published_at": "2026-12-16T22:50:00Z",
       "modified_at": "2026-12-16T22:50:00Z",
       "discovered_at": "2026-12-16T22:57:11.090794Z",
-      "last_checked_at": "2026-12-16T23:07:30.249904Z",
+      "last_checked_at": "2026-12-17T00:33:33.019061Z",
       "discovery_route": [
         "official:https://www.ohmynews.com/NWS_Web/View/latestnews.aspx"
       ],
@@ -57576,19 +57589,19 @@
     {
       "candidate_id": "a58ab95afdc9898de3f2115c1e837faa6153056f528d0d442b4eb56e36d8bd65",
       "canonical_url": "https://www.hani.co.kr/arti/international/international_general/1292384.html",
-      "title": "유엔, 북한인권결의안 22년 연속 채택…미국은 기권에 표결까지 요구",
+      "title": "유엔, 북한인권결의안 22년 연속 채택…미국은 기권에 표결도 요구",
       "outlet": "hani",
       "reporter": "이우연",
       "published_at": "2026-12-16T23:01:00Z",
-      "modified_at": "2026-12-16T23:06:00Z",
+      "modified_at": "2026-12-16T23:12:00Z",
       "discovered_at": "2026-12-16T23:07:43.939887Z",
-      "last_checked_at": "2026-12-16T23:07:43.939887Z",
+      "last_checked_at": "2026-12-17T00:33:46.668643Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=1"
       ],
       "full_body_status": "fetched",
-      "body_hash": "46321d733dbd0bea0793341d0b74280e2c6e21411d76c0eceb39f4a6061f855d",
+      "body_hash": "c5780def223e757945d4d7790fa55a64a9837213ba377a05b3b93b42d8479712",
       "verification_grade": "A",
       "issue_id": null,
       "primary_source_validation": "not_required"
@@ -57596,18 +57609,1193 @@
     {
       "candidate_id": "4be62744379c91d49a14d61cb95fe0b1d9065cfdcc31af4e9beb691d3cd29724",
       "canonical_url": "https://www.pressian.com/pages/articles/2026121707570242890",
-      "title": "[속보] 트럼프 \"시 주석과 북한 문제 매우 짧게 대화…최첨단 반도체 아니면 기꺼이 中에 판매\"",
+      "title": "트럼프 \"시 주석과 북한 문제 매우 짧게 대화…최첨단 반도체 아니면 기꺼이 中에 판매\"",
       "outlet": "pressian",
       "reporter": "이재호 기자",
       "published_at": "2026-12-16T23:05:29Z",
-      "modified_at": "2026-12-16T23:05:29Z",
+      "modified_at": "2026-12-17T00:33:16Z",
       "discovered_at": "2026-12-16T23:08:06.417174Z",
-      "last_checked_at": "2026-12-16T23:08:06.417174Z",
+      "last_checked_at": "2026-12-17T00:34:31.869914Z",
       "discovery_route": [
-        "official:https://www.pressian.com/api/v3/site/rss/news"
+        "official:https://www.pressian.com/api/v3/site/rss/news",
+        "official:https://www.pressian.com/sitemap/news.xml"
       ],
       "full_body_status": "fetched",
-      "body_hash": "40950661fb9092cdab2ef0584b9808f3d11666320df26585f668fb5b837301c6",
+      "body_hash": "82dbeea910db12274bbfe38389bafca16845f4058366b052246d205aa39a92af",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "3f2b53eed2f578ec3ba1471f356cb7d8b031c4eb9c43540f067d80152bc46143",
+      "canonical_url": "https://www.khan.co.kr/article/202612170809001",
+      "title": "“청년들, 워라밸 보장되면 중소기업 취업 의향 높아져”",
+      "outlet": "khan",
+      "reporter": "서대웅",
+      "published_at": "2026-12-16T23:09:00Z",
+      "modified_at": "2026-12-16T23:09:00Z",
+      "discovered_at": "2026-12-17T00:33:39.365745Z",
+      "last_checked_at": "2026-12-17T00:33:39.365745Z",
+      "discovery_route": [
+        "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "bcf5b2fcb82db79af2b74d04382e7f3ba9891f17031262c810b3a63712763899",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "cba70460586974adb53e694e959916ee4fda66a9bc5e4ada64a97c94ad37e0f5",
+      "canonical_url": "https://www.joongang.co.kr/article/25488356",
+      "title": "세계적 셰프의 초콜릿 전문점 성수에…타로카드 담은 파이도 출시 [쿠킹]",
+      "outlet": "joongang",
+      "reporter": "송정",
+      "published_at": "2026-12-16T23:11:00Z",
+      "modified_at": "2026-12-16T23:11:00Z",
+      "discovered_at": "2026-12-17T00:33:37.098540Z",
+      "last_checked_at": "2026-12-17T00:33:37.098540Z",
+      "discovery_route": [
+        "official:https://www.joongang.co.kr/sitemap/latest-articles",
+        "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "6096957dde2a39742008d107a3b926936c162228f7c49eea5ac612a2b4071819",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "ad230f39a6ef46ef1f15273f75bcd07252812d7ccd806636b7c9ec89eb7c601a",
+      "canonical_url": "https://www.joongang.co.kr/article/25488357",
+      "title": "‘배달 갑질 논란’ 청담 아파트…“단지 앞 집회 제한” 경찰에 공문",
+      "outlet": "joongang",
+      "reporter": "박종서",
+      "published_at": "2026-12-16T23:12:42Z",
+      "modified_at": "2026-12-17T00:07:48Z",
+      "discovered_at": "2026-12-17T00:33:35.073470Z",
+      "last_checked_at": "2026-12-17T00:33:35.073470Z",
+      "discovery_route": [
+        "official:https://www.joongang.co.kr/sitemap/latest-articles",
+        "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "13084b865673c9f859d61ceec5c1e154fd8963f81ecc81d277bf54016f96bf6a",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "5d4dabdec500a7412d633f491a8924e3ef284a991fa5c69c0a0c74315669b0de",
+      "canonical_url": "https://www.hani.co.kr/arti/international/america/1292385.html",
+      "title": "트럼프 “시진핑과 북한 문제 아주 짧게 논의…주요 의제 아니었다”",
+      "outlet": "hani",
+      "reporter": "김원철",
+      "published_at": "2026-12-16T23:17:00Z",
+      "modified_at": "2026-12-16T23:27:00Z",
+      "discovered_at": "2026-12-17T00:33:44.704976Z",
+      "last_checked_at": "2026-12-17T00:33:44.704976Z",
+      "discovery_route": [
+        "official:https://www.hani.co.kr/rss/",
+        "official:https://www.hani.co.kr/arti?page=1"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "ae733229a3d2c546ea1b1c223514a1c89ae5040d95ffeb45cb81edb66bbb74d5",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "8d5df2a23c526ab298bcd507f44477d8ae123afd9f9479763743ed7f5c448f0c",
+      "canonical_url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295091",
+      "title": "정청래 발언 논란 다음 날, 김민석 \"다들 긴장의 끈 높여야\"",
+      "outlet": "ohmynews",
+      "reporter": "이주영",
+      "published_at": "2026-12-16T23:17:00Z",
+      "modified_at": "2026-12-16T23:17:00Z",
+      "discovered_at": "2026-12-17T00:33:31.147606Z",
+      "last_checked_at": "2026-12-17T00:33:31.147606Z",
+      "discovery_route": [
+        "official:https://www.ohmynews.com/NWS_Web/View/latestnews.aspx"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "5a04e3645ec824ce3df43b63879a1fb73b93b622eddbf4e1dd48bd9bd739f07f",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "1bf573ad4d7adffc115776d03c0b31af3ce0fd9193252a4a07bcde11ce700525",
+      "canonical_url": "https://www.khan.co.kr/article/202612170818001",
+      "title": "헌재, 조희대 대법원장 탄핵심판 첫 평의···심리 일정·쟁점 논의",
+      "outlet": "khan",
+      "reporter": "김찬호",
+      "published_at": "2026-12-16T23:18:00Z",
+      "modified_at": "2026-12-16T23:18:00Z",
+      "discovered_at": "2026-12-17T00:33:37.717932Z",
+      "last_checked_at": "2026-12-17T00:33:37.717932Z",
+      "discovery_route": [
+        "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "5c2b1cd79ce926bb78665d8e3fed1c40c16e09870ddb7b2700e898dbf4782e7e",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "a1b0b2c6ae891b8577c6d136acf49fb6cf838b4f3aede82733e591b273dabf34",
+      "canonical_url": "https://www.pressian.com/pages/articles/2026121617282570010",
+      "title": "曺탄핵 이유가?…정청래 \"당내 통합, 민주개혁진영 희망 위해 욕 먹어도 계속 주장\"",
+      "outlet": "pressian",
+      "reporter": "박세열 기자",
+      "published_at": "2026-12-16T23:33:29Z",
+      "modified_at": "2026-12-16T23:33:29Z",
+      "discovered_at": "2026-12-17T00:34:29.888211Z",
+      "last_checked_at": "2026-12-17T00:34:29.888211Z",
+      "discovery_route": [
+        "official:https://www.pressian.com/api/v3/site/rss/news",
+        "official:https://www.pressian.com/sitemap/news.xml"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "31530e4d7c86927c9498e9ec49367e836fdc16e5269aac49f2852f3b8f105d79",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "3ab7a2a9f2c9906a7fc15e27cb621734f0f0de2d2c7da83c906a636988e88ad2",
+      "canonical_url": "https://www.hani.co.kr/arti/politics/bluehouse/1292386.html",
+      "title": "이 대통령, 페루서 동포들 만나 “다음 선거까지는 재외선거제도 개선”",
+      "outlet": "hani",
+      "reporter": "서영지",
+      "published_at": "2026-12-16T23:38:00Z",
+      "modified_at": "2026-12-16T23:45:00Z",
+      "discovered_at": "2026-12-17T00:33:42.686408Z",
+      "last_checked_at": "2026-12-17T00:33:42.686408Z",
+      "discovery_route": [
+        "official:https://www.hani.co.kr/rss/",
+        "official:https://www.hani.co.kr/arti?page=1"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "3ff185f75268cb137a083ca176f1322e59c2e9be0cbf9784cee9b636f4e035c8",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "not_required"
+    },
+    {
+      "candidate_id": "33d92a3bb387246d72a86d3c19e68c1d228188efc0e8e24c67fc296259260d5d",
+      "canonical_url": "https://www.khan.co.kr/article/202612170843001",
+      "title": "신규채용 일자리 3년 새 70만개 줄었다…3년 연속 감소",
+      "outlet": "khan",
+      "reporter": "서대웅",
+      "published_at": "2026-12-16T23:43:00Z",
+      "modified_at": "2026-12-16T23:43:00Z",
+      "discovered_at": "2026-12-17T00:33:35.391436Z",
+      "last_checked_at": "2026-12-17T00:33:35.391436Z",
+      "discovery_route": [
+        "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "21a53620fd8008296df73ab22ac1ebb5718aea258a4f4b65076826b926897cae",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "6391f12c06ea73b262eee6b44346ecd59d6cb8c15c484684a0d5ecf48615874b",
+      "canonical_url": "https://www.hani.co.kr/arti/area/capital/1292387.html",
+      "title": "서울시, 내년 예산 55조8492억 확정…서울런·손목닥터 삭감분 ‘복원’",
+      "outlet": "hani",
+      "reporter": "신형철",
+      "published_at": "2026-12-16T23:44:00Z",
+      "modified_at": "2026-12-16T23:51:00Z",
+      "discovered_at": "2026-12-17T00:33:40.665350Z",
+      "last_checked_at": "2026-12-17T00:33:40.665350Z",
+      "discovery_route": [
+        "official:https://www.hani.co.kr/rss/",
+        "official:https://www.hani.co.kr/arti?page=1"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "2564850cc2c009ae5490659749b588f5ce501e105e9b3ec414b9656b34698b7a",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "c5491e824ee86707f309b138d9bcdbc999f9d87e22d7b05181571ac68c42ee87",
+      "canonical_url": "https://www.pressian.com/pages/articles/2026121708482429463",
+      "title": "광양서 주택 화재로 20대 여성 숨져…전기 장판 발화 추정",
+      "outlet": "pressian",
+      "reporter": "지정운 기자(=광양)",
+      "published_at": "2026-12-16T23:48:48Z",
+      "modified_at": "2026-12-16T23:48:48Z",
+      "discovered_at": "2026-12-17T00:34:27.420920Z",
+      "last_checked_at": "2026-12-17T00:34:27.420920Z",
+      "discovery_route": [
+        "official:https://www.pressian.com/api/v3/site/rss/news",
+        "official:https://www.pressian.com/sitemap/news.xml"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "7bb434ae0f93aed20f7e352865954f2767c64faf3fe6ac515a6e4048b57d5069",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "7e90325715bcea2c68db9ffe399e554d3d824b48e778adfe057995f2708eece5",
+      "canonical_url": "https://www.khan.co.kr/article/202612170849001",
+      "title": "트럼프 “시진핑과 북핵 ‘짧게’ 논의…주요 의제 아니었다”",
+      "outlet": "khan",
+      "reporter": "유정인",
+      "published_at": "2026-12-16T23:49:00Z",
+      "modified_at": "2026-12-16T23:49:00Z",
+      "discovered_at": "2026-12-17T00:33:33.398421Z",
+      "last_checked_at": "2026-12-17T00:33:33.398421Z",
+      "discovery_route": [
+        "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "ae356d6bd7d3df9390e5ed812240c65e124c596fbe3e98fe1e9301179926dfeb",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "894a98d791a900350d99082a89addd5b0051910abe3fe473282b2da7962eb099",
+      "canonical_url": "https://www.pressian.com/pages/articles/2026121708475728889",
+      "title": "\"김해 금관가야 국명보다는, 가락국 표기가 좋을 듯\"",
+      "outlet": "pressian",
+      "reporter": "조민규 기자(=김해)",
+      "published_at": "2026-12-16T23:49:23Z",
+      "modified_at": "2026-12-16T23:49:23Z",
+      "discovered_at": "2026-12-17T00:34:25.427836Z",
+      "last_checked_at": "2026-12-17T00:34:25.427836Z",
+      "discovery_route": [
+        "official:https://www.pressian.com/api/v3/site/rss/news",
+        "official:https://www.pressian.com/sitemap/news.xml"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "8c72f2aba9e2925900258a0cfa5f0fee961f09f15f036906975410e733aad18a",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "75df3fcacb47a2c2c41ed554c8dfa0b6b8716e346367c410853ce89f14b4e2d3",
+      "canonical_url": "https://www.pressian.com/pages/articles/2026121622183218072",
+      "title": "밀양시, 삼랑진 근현대문화유산지구 지정 '시동'",
+      "outlet": "pressian",
+      "reporter": "임성현 기자(=밀양)",
+      "published_at": "2026-12-16T23:50:56Z",
+      "modified_at": "2026-12-16T23:50:56Z",
+      "discovered_at": "2026-12-17T00:34:23.412845Z",
+      "last_checked_at": "2026-12-17T00:34:23.412845Z",
+      "discovery_route": [
+        "official:https://www.pressian.com/api/v3/site/rss/news",
+        "official:https://www.pressian.com/sitemap/news.xml"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "f8d892ee2bb75bde5a1bfada82ec3c888f82627208e449c12810c03fbce3896f",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "6af9cb148b998c2027ac676d639fcc080aacb9a44b2b75c48c26c90e51e956c6",
+      "canonical_url": "https://www.khan.co.kr/article/202612170852001",
+      "title": "김영진, 최저 국정 지지율에 “민심과 맞서 싸워 성공한 정권 없어…엄중히 받아들이고 반성해야”",
+      "outlet": "khan",
+      "reporter": "김한솔",
+      "published_at": "2026-12-16T23:52:00Z",
+      "modified_at": "2026-12-16T23:52:00Z",
+      "discovered_at": "2026-12-17T00:33:31.405590Z",
+      "last_checked_at": "2026-12-17T00:33:31.405590Z",
+      "discovery_route": [
+        "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "60e546b000488e7232ef02a0b8ad4db73797d36a3585641f90807323be52095d",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "279bcad6b19b7bad805d471f0b7505eb87a36d4ad338e2fb3c47e12322885075",
+      "canonical_url": "https://www.pressian.com/pages/articles/2026121616372158273",
+      "title": "'의령 숙원사업'...\"남북6축 고속도로 의령 연장사업 되나\"",
+      "outlet": "pressian",
+      "reporter": "임성현 기자(=의령)",
+      "published_at": "2026-12-16T23:53:38Z",
+      "modified_at": "2026-12-16T23:53:38Z",
+      "discovered_at": "2026-12-17T00:34:21.412321Z",
+      "last_checked_at": "2026-12-17T00:34:21.412321Z",
+      "discovery_route": [
+        "official:https://www.pressian.com/api/v3/site/rss/news",
+        "official:https://www.pressian.com/sitemap/news.xml"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "5111627a8f5fd54e5122c74a98db1869be77afe6c728d0d227b738a53c95c01f",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "48ad9a3af16e7a358d9fc4fed73dab391efb6f702188078e5b9a164e6d917a3c",
+      "canonical_url": "https://www.pressian.com/pages/articles/2026121616274549080",
+      "title": "함안군, 2027년도 예산 7783억 원 확정",
+      "outlet": "pressian",
+      "reporter": "임성현 기자(=함안)",
+      "published_at": "2026-12-16T23:54:34Z",
+      "modified_at": "2026-12-16T23:54:34Z",
+      "discovered_at": "2026-12-17T00:34:19.431741Z",
+      "last_checked_at": "2026-12-17T00:34:19.431741Z",
+      "discovery_route": [
+        "official:https://www.pressian.com/api/v3/site/rss/news",
+        "official:https://www.pressian.com/sitemap/news.xml"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "39d0ff246c0fc7b0d259b7e31dfe338bb0bd148589779ac230c54855680b518b",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "not_required"
+    },
+    {
+      "candidate_id": "9beb804aa05ed1455ed9c52e9ee2c3f526d0eb66bf5d1479f4571cc5b24482a5",
+      "canonical_url": "https://www.ablenews.co.kr/news/articleView.html?idxno=235350",
+      "title": "오세훈 거부했던 '서울시 중증장애인 권리중심일자리 제도화' 조례안 재통과",
+      "outlet": "ablenews",
+      "reporter": null,
+      "published_at": "2026-12-16T23:55:00Z",
+      "modified_at": null,
+      "discovered_at": "2026-12-17T00:34:32.798468Z",
+      "last_checked_at": "2026-12-17T00:34:32.798468Z",
+      "discovery_route": [
+        "official:https://www.ablenews.co.kr/sitemap.xml",
+        "official:https://www.ablenews.co.kr/news/articleList.html?view_type=sm"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "630c66a2768fc1410eb68f887559c26d38d32a0fad3f91043ece195188127409",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "9e9f5540dcadf472b2304daf198942b2d2492955b10996298df564f76f439f76",
+      "canonical_url": "https://www.pressian.com/pages/articles/2026121708573762865",
+      "title": "경기도, 내년 (예비)마을기업 모집…23일까지 신청 접수",
+      "outlet": "pressian",
+      "reporter": "김재구 기자",
+      "published_at": "2026-12-16T23:58:27Z",
+      "modified_at": "2026-12-16T23:58:27Z",
+      "discovered_at": "2026-12-17T00:34:17.444125Z",
+      "last_checked_at": "2026-12-17T00:34:17.444125Z",
+      "discovery_route": [
+        "official:https://www.pressian.com/api/v3/site/rss/news",
+        "official:https://www.pressian.com/sitemap/news.xml"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "3d16ce83e7b2b6cec1587f523b753d2bf281f9d67d2b298aba10c55e73814e41",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "db96f9d47e3fa6fb363e28eb9123b3e530f52b6bedd9bdae0e57bec09c60d126",
+      "canonical_url": "https://www.khan.co.kr/article/202612170859001",
+      "title": "아틀라스, 부품 작업 98% 해냈지만…20분에 한 번은 ‘사람 도움’",
+      "outlet": "khan",
+      "reporter": "박홍두",
+      "published_at": "2026-12-16T23:59:00Z",
+      "modified_at": "2026-12-16T23:59:00Z",
+      "discovered_at": "2026-12-17T00:33:29.406966Z",
+      "last_checked_at": "2026-12-17T00:33:29.406966Z",
+      "discovery_route": [
+        "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "ee5a6fa6275b6bc5ced500c6a447a52b3370ad04dc21786e19c486ba6df91361",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "806165c3d347e8fd6cc2409fb4bcbfd9572487add569d7f70ffdd3f7c0165bb5",
+      "canonical_url": "https://www.joongang.co.kr/article/25488360",
+      "title": "이혜영 “미안하단 말 듣고 싶었던 것”…이상민과 40억 빚 공방 종결",
+      "outlet": "joongang",
+      "reporter": "신혜연",
+      "published_at": "2026-12-16T23:59:12Z",
+      "modified_at": "2026-12-17T00:09:29Z",
+      "discovered_at": "2026-12-17T00:33:33.095267Z",
+      "last_checked_at": "2026-12-17T00:33:33.095267Z",
+      "discovery_route": [
+        "official:https://www.joongang.co.kr/sitemap/latest-articles",
+        "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "cb1b824f93006b9dd4fcfd8cd41e5a9a3d893e3c0cba51b3b4d49f8536c750a7",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "9410a153714f261ee2ccaa877e5af9b21defe4b09ba00cf6c6a39b390c7f3b60",
+      "canonical_url": "https://www.ablenews.co.kr/news/articleView.html?idxno=235351",
+      "title": "발달장애인 단원 7명이 함께 만든 인형극, ‘나, 인형 배우다!’ 23일 공연",
+      "outlet": "ablenews",
+      "reporter": null,
+      "published_at": "2026-12-17T00:00:00Z",
+      "modified_at": null,
+      "discovered_at": "2026-12-17T00:34:52.591032Z",
+      "last_checked_at": "2026-12-17T00:34:52.591032Z",
+      "discovery_route": [
+        "official:https://www.ablenews.co.kr/news/articleList.html?view_type=sm"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "96a03614a433c79a15f66334db2916f8847c6fcf5a95b51a59e62f2d97bfd904",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "557d38ebdc3e4b125ed1aabb24945f51d02eb8ab54d154620cbe0aa3d5669529",
+      "canonical_url": "https://www.ablenews.co.kr/news/articleView.html?idxno=235354",
+      "title": "브릿지온 앙상블 플루티스트 최의택, 분중문화상 상금 500만원 기부",
+      "outlet": "ablenews",
+      "reporter": null,
+      "published_at": "2026-12-17T00:00:00Z",
+      "modified_at": null,
+      "discovered_at": "2026-12-17T00:34:50.588273Z",
+      "last_checked_at": "2026-12-17T00:34:50.588273Z",
+      "discovery_route": [
+        "official:https://www.ablenews.co.kr/news/articleList.html?view_type=sm"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "d77cac74ee58c4cf38c489256dff1eb3b77c379967e72b9c6dde7ea0684cf4d6",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "not_required"
+    },
+    {
+      "candidate_id": "40271f6a574ce89aaff7db7fa25d77588d3fe95de6a6d9b9a96ae085db34d8c8",
+      "canonical_url": "https://www.ablenews.co.kr/news/articleView.html?idxno=235355",
+      "title": "개발원 충북센터, 발달장애 자녀의 성인기 전환 돕는 부모교육 마무리",
+      "outlet": "ablenews",
+      "reporter": null,
+      "published_at": "2026-12-17T00:00:00Z",
+      "modified_at": null,
+      "discovered_at": "2026-12-17T00:34:48.602762Z",
+      "last_checked_at": "2026-12-17T00:34:48.602762Z",
+      "discovery_route": [
+        "official:https://www.ablenews.co.kr/news/articleList.html?view_type=sm"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "44ae336974c98ab370fd4a5c49a446957cabdb5f962269efb7b9dab50072d469",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "75366608b94964eb2984d439bc14ba3220c68f2be70e05ec9efac69fc1bfd0ef",
+      "canonical_url": "https://www.ablenews.co.kr/news/articleView.html?idxno=235357",
+      "title": "KPX문화재단, 청각장애인 학생 장학금 지원",
+      "outlet": "ablenews",
+      "reporter": null,
+      "published_at": "2026-12-17T00:00:00Z",
+      "modified_at": null,
+      "discovered_at": "2026-12-17T00:34:46.591422Z",
+      "last_checked_at": "2026-12-17T00:34:46.591422Z",
+      "discovery_route": [
+        "official:https://www.ablenews.co.kr/news/articleList.html?view_type=sm"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "da8e0ad3574497c10ad41458e88a0c3170cb2645ccc617fb19df4e80f1540d66",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "63b823cb59c44d47d2be2bcbf0270a203e23abadad772bdef1dbf4fc1da6bfe3",
+      "canonical_url": "https://www.hani.co.kr/arti/politics/politics_general/1292388.html",
+      "title": "박지원 “김어준, 이삭 알바 폄훼 옳지 않아…박수 쳐야”",
+      "outlet": "hani",
+      "reporter": "송경화",
+      "published_at": "2026-12-17T00:00:00Z",
+      "modified_at": "2026-12-17T00:14:00Z",
+      "discovered_at": "2026-12-17T00:33:38.666883Z",
+      "last_checked_at": "2026-12-17T00:33:38.666883Z",
+      "discovery_route": [
+        "official:https://www.hani.co.kr/rss/",
+        "official:https://www.hani.co.kr/arti?page=1"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "656bbac6ac22eb19d554f02e12b4587549594849ec19b0c66d5958820e96828e",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "5b26e8504305304f6e44f20067fbb975c9fcc25a9c8b939507445eaf5a1dbdc6",
+      "canonical_url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292245",
+      "title": "울지 마라 슬픔들아",
+      "outlet": "ohmynews",
+      "reporter": "우은주",
+      "published_at": "2026-12-17T00:00:00Z",
+      "modified_at": "2026-12-17T00:00:00Z",
+      "discovered_at": "2026-12-17T00:33:30.274001Z",
+      "last_checked_at": "2026-12-17T00:33:30.274001Z",
+      "discovery_route": [
+        "official:https://www.ohmynews.com/NWS_Web/View/latestnews.aspx"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "ab722c138591f091af07236c5db3355a3599de5366969af6be5c52a0c16ea317",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "46f5dbefb451df32ecb5063e713fda99f54ae51c5694b2c5bdf147046a177afb",
+      "canonical_url": "https://www.ohmynews.com/NWS_Web/Series/series_premium_pg.aspx?CNTN_CD=A0003294349",
+      "title": "대통령 시간의 1/3은 외교안보의 몫이다",
+      "outlet": "ohmynews",
+      "reporter": "정한범",
+      "published_at": "2026-12-17T00:02:00Z",
+      "modified_at": "2026-12-17T00:02:00Z",
+      "discovered_at": "2026-12-17T00:33:25.206869Z",
+      "last_checked_at": "2026-12-17T00:33:25.206869Z",
+      "discovery_route": [
+        "official:https://www.ohmynews.com/NWS_Web/View/latestnews.aspx"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "ff1def813313caf9ff621a2b52c0009c30a3a4437a032cfb97fb038c955fa612",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "d4dd94d8fe195becf5dd812681b4095cbca0fc683f4db64e6ece4859cbf53c3a",
+      "canonical_url": "https://www.hani.co.kr/arti/international/america/1292389.html",
+      "title": "미국 4개 주, ‘고위험 AI’ 개발 중단 첫 소송…“주민 생명 건 러시안룰렛”",
+      "outlet": "hani",
+      "reporter": "이우연",
+      "published_at": "2026-12-17T00:03:00Z",
+      "modified_at": "2026-12-17T00:14:00Z",
+      "discovered_at": "2026-12-17T00:33:36.829853Z",
+      "last_checked_at": "2026-12-17T00:33:36.829853Z",
+      "discovery_route": [
+        "official:https://www.hani.co.kr/rss/",
+        "official:https://www.hani.co.kr/arti?page=1"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "8bdebee6a84cb7e51f8cf8b17a50f07c91b262af3a56ddc1c2013a57f9ce234f",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "9bd34593b04472d4f400546967a15c0c4b028e841709ed9a5b7760188ea07dba",
+      "canonical_url": "https://www.joongang.co.kr/article/25488361",
+      "title": "정청래 “당 분위기 일신” 발언 뒤…김민석 “던져보듯 하는 결정 없을 것”",
+      "outlet": "joongang",
+      "reporter": "박종서",
+      "published_at": "2026-12-17T00:04:38Z",
+      "modified_at": "2026-12-17T00:08:18Z",
+      "discovered_at": "2026-12-17T00:33:31.095297Z",
+      "last_checked_at": "2026-12-17T00:33:31.095297Z",
+      "discovery_route": [
+        "official:https://www.joongang.co.kr/sitemap/latest-articles",
+        "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "7f1cfc7968498a414e4378bf1de300d45f9d7249bafdb350717dd739ff8693e4",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "01f966824d22c31a91a0d9dfed138f4466b4dab42bbab8ca112859623ccb76b8",
+      "canonical_url": "https://www.ablenews.co.kr/news/articleView.html?idxno=235248",
+      "title": "‘제12회 일상 속의 장애인-스토리텔링 공모전’ 수상작 소개-6",
+      "outlet": "ablenews",
+      "reporter": null,
+      "published_at": "2026-12-17T00:05:00Z",
+      "modified_at": null,
+      "discovered_at": "2026-12-17T00:34:44.567758Z",
+      "last_checked_at": "2026-12-17T00:34:44.567758Z",
+      "discovery_route": [
+        "official:https://www.ablenews.co.kr/news/articleList.html?view_type=sm"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "945ae465df30ce6a9c0f033fc0cbb74e65f6008ec43b4d6d845246225cd9c09b",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "cd0780290009d9406426bfb6563a20542c0e905e8c00f4405b5cb689c584928e",
+      "canonical_url": "https://www.ablenews.co.kr/news/articleView.html?idxno=235353",
+      "title": "경기도, 31개 시군 전역에 장애인 등 취약계층 지원 주거복지센터 개소",
+      "outlet": "ablenews",
+      "reporter": null,
+      "published_at": "2026-12-17T00:05:00Z",
+      "modified_at": null,
+      "discovered_at": "2026-12-17T00:34:42.587816Z",
+      "last_checked_at": "2026-12-17T00:34:42.587816Z",
+      "discovery_route": [
+        "official:https://www.ablenews.co.kr/news/articleList.html?view_type=sm"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "2d8858e2a4da8ea83d1b06236e5b084d5406aa9ddfbe1db542f6254ff907c832",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "7fe3ab1c4e9b2056a4848a7251d4c5ee522ebab3526cc4e7c3b25f32a87b2258",
+      "canonical_url": "https://www.ablenews.co.kr/news/articleView.html?idxno=235085",
+      "title": "[알기 쉬운 안전이야기19] 함께 만드는 안전한 직장",
+      "outlet": "ablenews",
+      "reporter": null,
+      "published_at": "2026-12-17T00:06:00Z",
+      "modified_at": null,
+      "discovered_at": "2026-12-17T00:34:40.569026Z",
+      "last_checked_at": "2026-12-17T00:34:40.569026Z",
+      "discovery_route": [
+        "official:https://www.ablenews.co.kr/news/articleList.html?view_type=sm"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "8161aaa0cd92c561059c411ef403d0f026bb545db07d131bc31e4b22134c7084",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "09858538626c09c5f335e8ad5237892130cfc29513dfa7ea243c2ec3f23939bf",
+      "canonical_url": "https://www.pressian.com/pages/articles/2026121709063136990",
+      "title": "경기도, 미회수 소송비용 채권 1억6500만원 회수",
+      "outlet": "pressian",
+      "reporter": "전승표 기자",
+      "published_at": "2026-12-17T00:06:46Z",
+      "modified_at": "2026-12-17T00:06:46Z",
+      "discovered_at": "2026-12-17T00:34:15.433941Z",
+      "last_checked_at": "2026-12-17T00:34:15.433941Z",
+      "discovery_route": [
+        "official:https://www.pressian.com/api/v3/site/rss/news",
+        "official:https://www.pressian.com/sitemap/news.xml"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "6fc1a14f1796d7c10ccef5d7ce2d8c570fb9c8a5d235423f40138616cf1a5bb1",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "c48abd2aaee137462b0cf6baaecc9d9d94c94bdaa1d48ce6bf8f7bb4c43070eb",
+      "canonical_url": "https://www.pressian.com/pages/articles/2026121615362309305",
+      "title": "'청년은 왜 극우화되었는가' 질문에 앞서 청년과 직접 대화해 보라",
+      "outlet": "pressian",
+      "reporter": "박준규 한반도청년미래포럼 창립자",
+      "published_at": "2026-12-17T00:08:16Z",
+      "modified_at": "2026-12-17T00:08:16Z",
+      "discovered_at": "2026-12-17T00:34:13.427523Z",
+      "last_checked_at": "2026-12-17T00:34:13.427523Z",
+      "discovery_route": [
+        "official:https://www.pressian.com/api/v3/site/rss/news",
+        "official:https://www.pressian.com/sitemap/news.xml"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "e3c824e1a364c10212ba0aab618b1b6bf5790524f76b7f634e7735cbf2572b4c",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "4cc0d7cc8fbf0413aa7ddb10dbfbae591b7bbcb77466d0283019a9a2a2434b65",
+      "canonical_url": "https://www.pressian.com/pages/articles/2026121708171864918",
+      "title": "“기술은 준비됐다, 이제 투자로 날개 단다”...DGIST, 딥테크 창업기업 투자유치 지원사격",
+      "outlet": "pressian",
+      "reporter": "박용 기자(=대구)",
+      "published_at": "2026-12-17T00:08:27Z",
+      "modified_at": "2026-12-17T00:08:27Z",
+      "discovered_at": "2026-12-17T00:34:11.441588Z",
+      "last_checked_at": "2026-12-17T00:34:11.441588Z",
+      "discovery_route": [
+        "official:https://www.pressian.com/api/v3/site/rss/news",
+        "official:https://www.pressian.com/sitemap/news.xml"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "201a2daacc08c3968933ddc159ef2afeff3d61805295fd520f16c09952990a4a",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "c7d6f12d0a97484c609dde676646fd1ed65fe33d78d34e802a4d0d4544a21efb",
+      "canonical_url": "https://www.joongang.co.kr/article/25488362",
+      "title": "[속보] ‘지방 이전 반대’ 한은 노조 “파업 찬반 총투표 추진”",
+      "outlet": "joongang",
+      "reporter": "박종서",
+      "published_at": "2026-12-17T00:08:43Z",
+      "modified_at": "2026-12-17T00:08:43Z",
+      "discovered_at": "2026-12-17T00:33:29.105860Z",
+      "last_checked_at": "2026-12-17T00:33:29.105860Z",
+      "discovery_route": [
+        "official:https://www.joongang.co.kr/sitemap/latest-articles",
+        "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "aebea236a4300c5711edb98b914227bdded6797e093dfb2c3df9e69c3187dd4d",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "not_required"
+    },
+    {
+      "candidate_id": "4a687be982a6fddf7aeed94c52998e7e03160983f82e7db3fb7453a2a3dc94e2",
+      "canonical_url": "https://www.joongang.co.kr/article/25488363",
+      "title": "李대통령·민주당 ‘20%대 동반폭락’[코리아정보리서치]",
+      "outlet": "joongang",
+      "reporter": "조문규",
+      "published_at": "2026-12-17T00:08:43Z",
+      "modified_at": "2026-12-17T00:08:43Z",
+      "discovered_at": "2026-12-17T00:33:27.048465Z",
+      "last_checked_at": "2026-12-17T00:33:27.048465Z",
+      "discovery_route": [
+        "official:https://www.joongang.co.kr/sitemap/latest-articles",
+        "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "2444614d789afa29dd4a5bb89323b65798015ab18fd58158b5b1f358bd5891d5",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "0400303fba8dfb81515598274df7b731b121057b786a6f8eb89596479e5eefc4",
+      "canonical_url": "https://www.ablenews.co.kr/news/articleView.html?idxno=235352",
+      "title": "경기도 특사경, 보조금으로 전자제품 구입·불법 운영 장애인시설 등 적발",
+      "outlet": "ablenews",
+      "reporter": null,
+      "published_at": "2026-12-17T00:09:00Z",
+      "modified_at": null,
+      "discovered_at": "2026-12-17T00:34:38.586719Z",
+      "last_checked_at": "2026-12-17T00:34:38.586719Z",
+      "discovery_route": [
+        "official:https://www.ablenews.co.kr/news/articleList.html?view_type=sm"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "e56fe5846e6d38261e6ca7b898d67905df7231ee6b67d569c1c1101e255e3efd",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "c3724b1deeaaebabc19b0b6656ac618e54e4112eb9f767c0670db52ce0ffd4ae",
+      "canonical_url": "https://www.pressian.com/pages/articles/2026121708444745219",
+      "title": "지역 청년예술단체 '어마무시', 기업과 손잡고 창작 날개...대형 뮤지컬 무대까지 도전",
+      "outlet": "pressian",
+      "reporter": "박용 기자(=대구)",
+      "published_at": "2026-12-17T00:09:27Z",
+      "modified_at": "2026-12-17T00:09:27Z",
+      "discovered_at": "2026-12-17T00:34:09.408847Z",
+      "last_checked_at": "2026-12-17T00:34:09.408847Z",
+      "discovery_route": [
+        "official:https://www.pressian.com/api/v3/site/rss/news",
+        "official:https://www.pressian.com/sitemap/news.xml"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "707e3a55123ce828a8affd334b44fa092b45658a98d70be7ec1c474c860ba0fc",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "cf0326f6ba219c71383dcea8c60995f1c1e62a670d848171ae2350eb618742e4",
+      "canonical_url": "https://www.pressian.com/pages/articles/2026121708300888509",
+      "title": "다문화가정 청소년 10명에 희망 선물...대구경찰청, 꿈을 향한 든든한 응원",
+      "outlet": "pressian",
+      "reporter": "박용 기자(=대구)",
+      "published_at": "2026-12-17T00:10:01Z",
+      "modified_at": "2026-12-17T00:10:01Z",
+      "discovered_at": "2026-12-17T00:34:07.424941Z",
+      "last_checked_at": "2026-12-17T00:34:07.424941Z",
+      "discovery_route": [
+        "official:https://www.pressian.com/api/v3/site/rss/news",
+        "official:https://www.pressian.com/sitemap/news.xml"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "33c027629c41e018a77e1b1939e44dceee4a2298693be193361bb7868e74e0b4",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "f27e80d6f19f7aa463caddafbd208871a92c73eec53debf10762bbd6ed14063c",
+      "canonical_url": "https://www.hani.co.kr/arti/sports/soccer/1292390.html",
+      "title": "아틀레티코, 이강인 2개 도움으로 국왕컵 16강행",
+      "outlet": "hani",
+      "reporter": "김창금",
+      "published_at": "2026-12-17T00:13:00Z",
+      "modified_at": "2026-12-17T00:16:00Z",
+      "discovered_at": "2026-12-17T00:33:34.534901Z",
+      "last_checked_at": "2026-12-17T00:33:34.534901Z",
+      "discovery_route": [
+        "official:https://www.hani.co.kr/rss/",
+        "official:https://www.hani.co.kr/arti?page=1"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "925a4cbe8475f3ac71937c39f1188df6945e7e6f0492de5b6a0c771d4ce7a9c3",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "9f2c9171a40fe05e2d6ddf42e678a7c507318d8867ce72d6e9c1750f773c3926",
+      "canonical_url": "https://www.joongang.co.kr/article/25488364",
+      "title": "李 “재외동포가 상전…다음 선거까지 재외선거 제도 개선”",
+      "outlet": "joongang",
+      "reporter": "오현석",
+      "published_at": "2026-12-17T00:14:20Z",
+      "modified_at": "2026-12-17T00:15:40Z",
+      "discovered_at": "2026-12-17T00:33:26.253156Z",
+      "last_checked_at": "2026-12-17T00:33:26.253156Z",
+      "discovery_route": [
+        "official:https://www.joongang.co.kr/sitemap/latest-articles",
+        "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "8b2ab769fcb73e987e802761bb2e0efd4883a4e7ee4d24eb5440f81cc11f7585",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "b84f1e384b9ffea95807b60d9eec53f0043b80415392abc3a2a69f8e3aa997e1",
+      "canonical_url": "https://www.hani.co.kr/arti/politics/politics_general/1292391.html",
+      "title": "[뷰리핑] 헌재, 오늘 전원재판부 평의 개최",
+      "outlet": "hani",
+      "reporter": "한겨레",
+      "published_at": "2026-12-17T00:15:00Z",
+      "modified_at": "2026-12-17T00:16:00Z",
+      "discovered_at": "2026-12-17T00:33:32.658729Z",
+      "last_checked_at": "2026-12-17T00:33:32.658729Z",
+      "discovery_route": [
+        "official:https://www.hani.co.kr/rss/",
+        "official:https://www.hani.co.kr/arti?page=1"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "c074e44d6f99b0a81b7ac660645c6c8ec3e8fb9a2431cd0ea140ea9b1040d09e",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "73286e6c843538792e0013e1e0e41bda600bcd9d0fb35ba9c1c6b7aebfe29ed2",
+      "canonical_url": "https://www.khan.co.kr/article/202612170916001",
+      "title": "밀양 창고 신축 현장서 벌목하던 40대 노동자, 나무에 깔려 숨져",
+      "outlet": "khan",
+      "reporter": "김정훈",
+      "published_at": "2026-12-17T00:16:00Z",
+      "modified_at": "2026-12-17T00:16:00Z",
+      "discovered_at": "2026-12-17T00:33:27.389803Z",
+      "last_checked_at": "2026-12-17T00:33:27.389803Z",
+      "discovery_route": [
+        "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "f5af7ea4fd02904e38548fb0ba451dab2f3a2df97089886e64b24875bb840fbf",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "not_required"
+    },
+    {
+      "candidate_id": "842830527b28ba7c5a0e9ef135b9ec50b9e84a566860dc2d47ac2dd56d4c884d",
+      "canonical_url": "https://www.khan.co.kr/article/202612170916011",
+      "title": "제네시스, ‘G80 하이브리드’ 출시…연비 34% 개선, 가격은 6880만원",
+      "outlet": "khan",
+      "reporter": "박홍두",
+      "published_at": "2026-12-17T00:16:00Z",
+      "modified_at": "2026-12-17T00:16:01Z",
+      "discovered_at": "2026-12-17T00:33:25.496997Z",
+      "last_checked_at": "2026-12-17T00:33:25.496997Z",
+      "discovery_route": [
+        "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "130d0858d5399a8d9c72160866a3e2a316d27b9348e915d65a146f20300cf723",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "ad928731d2bb1f1fd31b722ffbf9cb79e1c91df3c5532ac628c4e9605a156c89",
+      "canonical_url": "https://www.khan.co.kr/article/202612170917001",
+      "title": "젤렌스키, 트럼프 겨냥 “내가 종전 반대? 말도 안 되는 얘기”",
+      "outlet": "khan",
+      "reporter": "유정인",
+      "published_at": "2026-12-17T00:17:00Z",
+      "modified_at": "2026-12-17T00:17:00Z",
+      "discovered_at": "2026-12-17T00:33:24.493109Z",
+      "last_checked_at": "2026-12-17T00:33:24.493109Z",
+      "discovery_route": [
+        "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "617de64d6b07da8220bc4c79d701bf43e22d294c3e95eacb98531cb657706875",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "7b576cb15bec04c1260e3837cb48a082f16ea698b95909a97c83b47a22bd5ef4",
+      "canonical_url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003294371",
+      "title": "청소용역 계약 기간 2년으로 늘면 뭐하나",
+      "outlet": "ohmynews",
+      "reporter": "이학범",
+      "published_at": "2026-12-17T00:17:00Z",
+      "modified_at": "2026-12-17T00:17:00Z",
+      "discovered_at": "2026-12-17T00:33:24.500152Z",
+      "last_checked_at": "2026-12-17T00:33:24.500152Z",
+      "discovery_route": [
+        "official:https://www.ohmynews.com/NWS_Web/View/latestnews.aspx"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "3db3c3a8d6ae2919396bd5583c84c8eceb9705090bbf6950a6d276729ed07f54",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "bb78e3a71bc0c6fe58edc946464943309af53a8d574470e40bdf968658db71dd",
+      "canonical_url": "https://www.pressian.com/pages/articles/2026121709173406761",
+      "title": "경기도 31개 시군 주거복지센터 설치 완료…주거복지 지원망 구축",
+      "outlet": "pressian",
+      "reporter": "전승표 기자",
+      "published_at": "2026-12-17T00:17:46Z",
+      "modified_at": "2026-12-17T00:17:47Z",
+      "discovered_at": "2026-12-17T00:34:05.483146Z",
+      "last_checked_at": "2026-12-17T00:34:05.483146Z",
+      "discovery_route": [
+        "official:https://www.pressian.com/api/v3/site/rss/news",
+        "official:https://www.pressian.com/sitemap/news.xml"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "a0946feb671f26b43e5affbbb0022edb415703096ced3d012c54fff55a6a5689",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "235743c1c76a0e4080e5c3800fd40536547e57b9559fdf50ae241fa7a5484e05",
+      "canonical_url": "https://www.pressian.com/pages/articles/2026121709172558543",
+      "title": "명현관 해남군수, '2026 올해의 지방자치 CEO' 수상…전국의 군수 82명 중 유일",
+      "outlet": "pressian",
+      "reporter": "박진규 기자(=해남)",
+      "published_at": "2026-12-17T00:17:55Z",
+      "modified_at": "2026-12-17T00:32:37Z",
+      "discovered_at": "2026-12-17T00:34:03.422036Z",
+      "last_checked_at": "2026-12-17T00:34:03.422036Z",
+      "discovery_route": [
+        "official:https://www.pressian.com/api/v3/site/rss/news",
+        "official:https://www.pressian.com/sitemap/news.xml"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "e717582246813a6184e91cd37c4721fecd76b2d807ba9fdbb6627a0e6bd8430a",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "21ebb173fccd424fbc243d9e08c4deecee9ec0b6e3a34669938e927c47ce0df1",
+      "canonical_url": "https://www.hani.co.kr/arti/politics/politics_general/1292392.html",
+      "title": "김민석 “조희대 탄핵, 분위기 형성 차원 아냐” 정청래 발언 반박",
+      "outlet": "hani",
+      "reporter": null,
+      "published_at": "2026-12-17T00:20:00Z",
+      "modified_at": "2026-12-17T00:30:00Z",
+      "discovered_at": "2026-12-17T00:33:30.665340Z",
+      "last_checked_at": "2026-12-17T00:33:30.665340Z",
+      "discovery_route": [
+        "official:https://www.hani.co.kr/rss/",
+        "official:https://www.hani.co.kr/arti?page=1"
+      ],
+      "full_body_status": "http_error",
+      "body_hash": null,
+      "verification_grade": "D",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "5c395a476f40ae1bc553cb5c9a45937e006c7086557da4f8534d4ef35cb523cc",
+      "canonical_url": "https://www.joongang.co.kr/article/25488365",
+      "title": "현대차서 분사한 디토닉 핵심 기술, 국가 ‘신기술(NET)’ 지정",
+      "outlet": "joongang",
+      "reporter": "이수기",
+      "published_at": "2026-12-17T00:22:00Z",
+      "modified_at": "2026-12-17T00:22:00Z",
+      "discovered_at": "2026-12-17T00:33:24.497264Z",
+      "last_checked_at": "2026-12-17T00:33:24.497264Z",
+      "discovery_route": [
+        "official:https://www.joongang.co.kr/sitemap/latest-articles",
+        "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "997da297232b38d4d2b73b2ae994a1a15efae0c75e23f7d4b29795e709907434",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "not_required"
+    },
+    {
+      "candidate_id": "79572d181275d2d88848e63eedc4318d5bdf41f2c2e99ff3492a31c238b70201",
+      "canonical_url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003294963",
+      "title": "배경훈 \"2027년, 양자기술 산업 꽃피우는 원년 만들겠다\"",
+      "outlet": "ohmynews",
+      "reporter": "유창재",
+      "published_at": "2026-12-17T00:27:00Z",
+      "modified_at": "2026-12-17T00:27:00Z",
+      "discovered_at": "2026-12-17T00:33:13.500580Z",
+      "last_checked_at": "2026-12-17T00:33:13.500580Z",
+      "discovery_route": [
+        "official:https://www.ohmynews.com/NWS_Web/View/latestnews.aspx"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "3dbe52b8b2716da4b08454cdfd2a1f09a5d6931cfb7449d19fd1cf28a34741b1",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "8ce4916a87150c8fe7ab2dd0a880dc8b67e54be69049741fc0388c0df89da7db",
+      "canonical_url": "https://www.hani.co.kr/arti/economy/marketing/1292393.html",
+      "title": "삼성전자, 텍사스에 반도체 공장 추가 건설…투자 규모 180조원대로 확대",
+      "outlet": "hani",
+      "reporter": "서혜미",
+      "published_at": "2026-12-17T00:28:00Z",
+      "modified_at": "2026-12-17T00:28:00Z",
+      "discovered_at": "2026-12-17T00:33:28.542422Z",
+      "last_checked_at": "2026-12-17T00:33:28.542422Z",
+      "discovery_route": [
+        "official:https://www.hani.co.kr/rss/",
+        "official:https://www.hani.co.kr/arti?page=1"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "0327436f2218b02ba562e599c848453d370a1ce326a7a086f7e7ff1a7e5af24b",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "311fccde8c28811169e15a4204559cf78547633ce671e4669dcebe250d96baa2",
+      "canonical_url": "https://www.khan.co.kr/article/202612170929001",
+      "title": "[속보]선관위 특검, 허철훈 전 사무총장 피의자 소환···‘공추비 의혹’ 윗선 수사",
+      "outlet": "khan",
+      "reporter": "안효빈",
+      "published_at": "2026-12-17T00:29:00Z",
+      "modified_at": "2026-12-17T00:29:00Z",
+      "discovered_at": "2026-12-17T00:33:13.701593Z",
+      "last_checked_at": "2026-12-17T00:33:13.701593Z",
+      "discovery_route": [
+        "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "6ef4e7371612829e62fcf206c8fe9c48ae997c8fbfee0dad02be2c1136b0e218",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "4852d9acd1033b85909fa55aa2dbdbf7e76e4a9589af6d0b4d9afc8a5a3f8c28",
+      "canonical_url": "https://www.pressian.com/pages/articles/2026121709291444524",
+      "title": "경기농기원, 치유농업 프로그램 효과 확인…우울감·스트레스 감소",
+      "outlet": "pressian",
+      "reporter": "김재구 기자",
+      "published_at": "2026-12-17T00:29:27Z",
+      "modified_at": "2026-12-17T00:29:27Z",
+      "discovered_at": "2026-12-17T00:34:01.522356Z",
+      "last_checked_at": "2026-12-17T00:34:01.522356Z",
+      "discovery_route": [
+        "official:https://www.pressian.com/api/v3/site/rss/news",
+        "official:https://www.pressian.com/sitemap/news.xml"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "b41aec69daad75e6ee91f67219604c7e1aa09c1859ed2904f24ab56ac452b007",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "356e086cf75c77ca8768478682182c43d896f14b39e935fb1d37021d0c173863",
+      "canonical_url": "https://www.hani.co.kr/arti/science/science_general/1292394.html",
+      "title": "올해 마지막 보름달은 9년만에 지구와 가장 가까운 ‘슈퍼문’",
+      "outlet": "hani",
+      "reporter": "곽노필",
+      "published_at": "2026-12-17T00:30:00Z",
+      "modified_at": "2026-12-17T00:30:00Z",
+      "discovered_at": "2026-12-17T00:33:26.716517Z",
+      "last_checked_at": "2026-12-17T00:33:26.716517Z",
+      "discovery_route": [
+        "official:https://www.hani.co.kr/rss/",
+        "official:https://www.hani.co.kr/arti?page=1"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "39383b2e1e5c4ac3382d3cfbb5a5d9953927005730f44c8f1f1fdac4514d8b04",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "26f670ab6c0059858adfa184156c222a37c560497789340ba595ebeee6a0c3ea",
+      "canonical_url": "https://www.joongang.co.kr/article/25488366",
+      "title": "인프라지스틱스, 국내 개발자 행사 잇따라 후원… “AI 시대 개발자 고민에 공감하며 해법 제시”",
+      "outlet": "joongang",
+      "reporter": null,
+      "published_at": "2026-12-17T00:32:15Z",
+      "modified_at": "2026-12-17T00:32:15Z",
+      "discovered_at": "2026-12-17T00:35:02.901624Z",
+      "last_checked_at": "2026-12-17T00:35:02.901624Z",
+      "discovery_route": [
+        "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "a37c6f411dd84c6ebdc15ca5a1f4e337aa4e9632fcb722beff6725e0790f6322",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "d9bf3b7adda6e9b349a5681d448e3ca6c8801e850dde72cd1c96da3b7970cd56",
+      "canonical_url": "https://www.ablenews.co.kr/news/articleView.html?idxno=235358",
+      "title": "서은혜 작가와 어머니가 들려주는 일과 사랑 이야기, 개발원 '당장만나'서 공개",
+      "outlet": "ablenews",
+      "reporter": null,
+      "published_at": "2026-12-17T00:33:36Z",
+      "modified_at": null,
+      "discovered_at": "2026-12-17T00:34:36.589914Z",
+      "last_checked_at": "2026-12-17T00:34:36.589914Z",
+      "discovery_route": [
+        "official:https://www.ablenews.co.kr/news/articleList.html?view_type=sm"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "9ebfbbfd222de4f43ae0bb03c902a8774fa136b8aa5bbe2f272354414f538e5d",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "8147fc7527ca8c3cb2c8611659cb39b7d2aa3e7221c998d46f3985abccd6ff3c",
+      "canonical_url": "https://www.ablenews.co.kr/news/articleView.html?idxno=235356",
+      "title": "내년부터 사회복지시설 직원의 기본 월급 기준이 오르고 지원도 늘어나요",
+      "outlet": "ablenews",
+      "reporter": null,
+      "published_at": "2026-12-17T00:33:39Z",
+      "modified_at": null,
+      "discovered_at": "2026-12-17T00:34:34.568606Z",
+      "last_checked_at": "2026-12-17T00:34:34.568606Z",
+      "discovery_route": [
+        "official:https://www.ablenews.co.kr/news/articleList.html?view_type=sm"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "aca1e2b6461a2b2b8ce20f447b5f7607a3e44a7388c6a3c9f18a0b2dea11e732",
       "verification_grade": "A",
       "issue_id": null,
       "primary_source_validation": "pending"
@@ -57634,12 +58822,12 @@
     },
     {
       "source": "theindigo",
-      "status": "failed",
-      "reason": "공식 목록 수집 실패: unavailable",
-      "discovered": 0,
-      "oldest_discovered_at": null,
+      "status": "complete",
+      "reason": "공식 목록 경로가 성공하고 조사 시작 경계 또는 목록 끝을 확인함",
+      "discovered": 9,
+      "oldest_discovered_at": "2026-12-14T22:00:00Z",
       "discovery_paths_attempted": 1,
-      "discovery_paths_succeeded": 0
+      "discovery_paths_succeeded": 1
     }
   ],
   "gap_detection": {
@@ -58025,356 +59213,6 @@
         "naver_url": "https://www.betanews.net/article/view/beta202612160109",
         "published_at": "2026-12-16T10:22:00Z",
         "description": "장애인 콜택시는 11대에서 13대로 늘리고 바우처 택시도 함께 운행해 호출 뒤 기다리는 시간을 줄일 방침이다. 군은 이번 저상버스 확충을 계기로 대중교통의 친환경 전환과 교통약자 지원 정책 을 이어 간다는 계획이다.",
-        "matched_source": null,
-        "in_deterministic_collection": null
-      },
-      {
-        "query": "장애인 정책",
-        "title": "충남 장애인 건강관리 세미나…재가 장애인 지원사업 성과 공유",
-        "original_url": "https://www.gukjenews.com/news/articleView.html?idxno=3784305",
-        "naver_url": "https://www.gukjenews.com/news/articleView.html?idxno=3784305",
-        "published_at": "2026-12-16T10:14:00Z",
-        "description": "참석 부서는 충청남도 장애인정책 과, 마음건강과, 통합돌봄복지과 등 장애인 통합돌봄 연계 부서였다. 장애인 건강보건관리 유관기관인 충남지체장애인협회(회장 이건휘), 한국장애인복지관협회 충남협회(협회장 신영철)...",
-        "matched_source": null,
-        "in_deterministic_collection": null
-      },
-      {
-        "query": "장애인 정책",
-        "title": "박홍근 \"K-보너스? 내년도 예산 부족하다면 검토...지금은 그럴 단계 아...",
-        "original_url": "https://www.ytn.co.kr/_ln/0101_202612161908449070",
-        "naver_url": "https://n.news.naver.com/mnews/article/052/0002447814?sid=100",
-        "published_at": "2026-12-16T10:08:00Z",
-        "description": "이것을 대대적으로 홍보해서 자기에게 오는 지원 정책 을 모르고 놓치는 경우는 없도록 국민들께 제대로 알릴... 그래서 예를 들어서 청년, 그리고 노인, 장애인 , 보훈 관계자 등등 각 분야별로 다 수혜 계층들이 있단...",
-        "matched_source": null,
-        "in_deterministic_collection": null
-      },
-      {
-        "query": "장애인 정책",
-        "title": "민주사회주의란 무엇이며, 어떻게 실현할 것인가",
-        "original_url": "https://vop.co.kr/A00001698096.html",
-        "naver_url": "https://vop.co.kr/A00001698096.html",
-        "published_at": "2026-12-16T09:56:00Z",
-        "description": "생계를 꾸리기 힘든 노인과 청년, 장애인 도 마찬가지다. 인종이나 성별, 성적 지향, 시민권 보유 여부는... 아옌데는 선거에서 승리해 사회주의 정책 을 추진했으나 집권한 지 채 3년이 되지 않아 잔혹한 군사쿠데타로...",
-        "matched_source": null,
-        "in_deterministic_collection": null
-      },
-      {
-        "query": "장애인 정책",
-        "title": "[자치시대] 이제는 돌보는 사람을 돌볼 때",
-        "original_url": "https://www.joongboo.com/news/articleView.html?idxno=363745425",
-        "naver_url": "https://www.joongboo.com/news/articleView.html?idxno=363745425",
-        "published_at": "2026-12-16T09:56:00Z",
-        "description": "지금의 돌봄 정책 은 노인, 장애인 , 아동, 청년처럼 돌봄을 받는 사람을 중심으로 짜여 있다. 게다가 이중돌봄의 모습은 한 가지가 아니다. 누군가는 노부모와 어린 손자녀를, 누군가는 투병 중인 배우자와 장애가 있는...",
-        "matched_source": null,
-        "in_deterministic_collection": null
-      },
-      {
-        "query": "장애인 정책",
-        "title": "천안시, 민선 9기 첫 대규모 조직개편 단행... 정원 136명 증원",
-        "original_url": "https://www.newsworker.co.kr/news/articleView.html?idxno=520175",
-        "naver_url": "https://www.newsworker.co.kr/news/articleView.html?idxno=520175",
-        "published_at": "2026-12-16T09:56:00Z",
-        "description": "국가 정책 및 지역현안 배정인력 66명과 민선 9기 핵심 정책 추진 및 365 공공서비스 확대, 현업부서 업무 부담... 아동·노인· 장애인 분야와 읍면동 일선 현장 인력을 보강해 시민 개개인에게 맞춤형 돌봄을 제공한다....",
-        "matched_source": null,
-        "in_deterministic_collection": null
-      },
-      {
-        "query": "장애인 정책",
-        "title": "[아침을 열며] 새 선장 맞은 경남체육회, '독립과 책임' 균형을 기대하...",
-        "original_url": "https://www.idomin.com/news/articleView.html?idxno=2022424",
-        "naver_url": "https://www.idomin.com/news/articleView.html?idxno=2022424",
-        "published_at": "2026-12-16T09:52:00Z",
-        "description": "선거 과정에서 제시된 약속이 실제 정책 과 운영으로 이어지지 않는다면, 이번 선거 역시 인물만 바뀐 행사로... 체육회는 종목단체와 시군 체육회, 선수와 지도자, 생활체육 동호인과 장애인 체육 현장의 목소리를 운영에...",
-        "matched_source": null,
-        "in_deterministic_collection": null
-      },
-      {
-        "query": "장애인 정책",
-        "title": "시군 우수사례 공유 맞춤형 돌봄체계 강화",
-        "original_url": "http://www.jjn.co.kr/news/articleView.html?idxno=1060325",
-        "naver_url": "http://www.jjn.co.kr/news/articleView.html?idxno=1060325",
-        "published_at": "2026-12-16T09:50:00Z",
-        "description": "이영란 전북자치도 고령친화 정책 과장은 \"어르신과 장애인 이 살던 곳에서 이웃과 일상을 이어가도록 현장 목소리를 반영한 촘촘한 돌봄망을 구축하겠다\"고 말했다. / jungmi@",
-        "matched_source": null,
-        "in_deterministic_collection": null
-      },
-      {
-        "query": "장애인 정책",
-        "title": "완주군, 자주 재원 확충 앞장선 우수 부서 격려",
-        "original_url": "https://sjbnews.com/news/news.php?number=895563",
-        "naver_url": "https://sjbnews.com/news/news.php?number=895563",
-        "published_at": "2026-12-16T09:39:00Z",
-        "description": "건축과·경로 장애인 과·산림녹지과 등 총 6개 부서가 수상했다. 군은 앞으로도 징수 우수사례를 공유... 유희태 완주군수는 “세외수입은 군민을 위한 다양한 정책 과 행정서비스를 뒷받침하는 소중한 자주재원”이라며...",
-        "matched_source": null,
-        "in_deterministic_collection": null
-      },
-      {
-        "query": "장애인 정책",
-        "title": "김창우 경남도의원, 대한민국시도의회의장협의회 '우수의정대상' 수상",
-        "original_url": "https://www.newsgn.com/news/articleView.html?idxno=592527",
-        "naver_url": "https://www.newsgn.com/news/articleView.html?idxno=592527",
-        "published_at": "2026-12-16T09:38:00Z",
-        "description": "해결, 정책 ·재정 심의 등 다양한 분야에서 적극적인 의정활동을 펼쳐온 점에서 높은 평가를 받았다. 특히... 또한 관광기념품 판매 활성화와 장애인 체육진흥 등 도민 생활과 밀접한 분야의 조례 제·개정도 추진하고 있다....",
-        "matched_source": null,
-        "in_deterministic_collection": null
-      },
-      {
-        "query": "장애인 정책",
-        "title": "사천시, 장애인 복지사업 평가 첫 우수상 수상",
-        "original_url": "http://www.gndomin.com/news/articleView.html?idxno=501280",
-        "naver_url": "http://www.gndomin.com/news/articleView.html?idxno=501280",
-        "published_at": "2026-12-16T09:37:00Z",
-        "description": "낸 값진 성과\"라며 \"앞으로도 장애인 의 목소리에 귀 기울이고, 장애인 이 지역사회의 당당한 구성원으로서 차별 없이 함께 살아갈 수 있도록 실질적이고 체감도 높은 장애인 복지 정책 을 지속적으로 추진하겠다\"고 말했다.",
-        "matched_source": null,
-        "in_deterministic_collection": null
-      },
-      {
-        "query": "장애인 정책",
-        "title": "광양시, 2026 장애인 복지위원회 개최··· 장애인 일자리·돌봄 강화",
-        "original_url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2505273",
-        "naver_url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2505273",
-        "published_at": "2026-12-16T09:36:00Z",
-        "description": "광양시는 지난 15일 시청 창의실에서 '2026년 광양시 장애인복지위원회'를 열고, 내년 광양시 장애인정책 시행계획안을 심의·의결했다. 이번 심의·의결로 내년에는 18개 부서 30개 팀이 20개 전략과제에 따른 95개...",
-        "matched_source": null,
-        "in_deterministic_collection": null
-      },
-      {
-        "query": "장애인 정책",
-        "title": "진주시, 주거복지대상 '국토부 장관 표창' 수상",
-        "original_url": "http://www.gndomin.com/news/articleView.html?idxno=501367",
-        "naver_url": "http://www.gndomin.com/news/articleView.html?idxno=501367",
-        "published_at": "2026-12-16T09:36:00Z",
-        "description": "맞춤형 정책 을 꾸준히 추진한 결실이다\"며 \"앞으로도 저소득층 주거급여 지원, 청년 월세 지원, 신혼부부 주택 대출이자 지원, 다자녀 가정 전세자금 지원, 장애인 주택개조, 농촌 취약계층 주거개선 등 다양한 주거복지...",
-        "matched_source": null,
-        "in_deterministic_collection": null
-      },
-      {
-        "query": "장애인 정책",
-        "title": "천안시, 민선 9기 첫 조직개편…'365 행복천안' 실현 시동",
-        "original_url": "http://www.gocj.net/news/articleView.html?idxno=155504",
-        "naver_url": "http://www.gocj.net/news/articleView.html?idxno=155504",
-        "published_at": "2026-12-16T09:34:00Z",
-        "description": "증원 인력은 통합돌봄·아동학대 대응·산림재난 대응·체납관리·신규 도서관 운영 등 국가 정책 및 지역현안... 통합돌봄 전담조직을 신설해 보건·의료·복지 간 연계를 강화하고, 아동·노인· 장애인 분야와 읍면동 현장...",
-        "matched_source": null,
-        "in_deterministic_collection": null
-      },
-      {
-        "query": "장애인 정책",
-        "title": "대전시사회서비스원, '2026년 대전시 통합돌봄 성과공유회' 개최",
-        "original_url": "http://www.gocj.net/news/articleView.html?idxno=155514",
-        "naver_url": "http://www.gocj.net/news/articleView.html?idxno=155514",
-        "published_at": "2026-12-16T09:34:00Z",
-        "description": "대덕구는 어르신과 장애인 의 건강 상태 및 돌봄 필요도에 따라 예방과 집중돌봄을 구분해 지원하고, 전국 최초 돌봄건강학교와 대전 최초 방문의료지원센터 및 케어안심주택을 운영한 성과를 공유했다. 이어진 정책 토론...",
-        "matched_source": null,
-        "in_deterministic_collection": null
-      },
-      {
-        "query": "장애인 정책",
-        "title": "경남체육회장, 신석민 경남대 교수 당선",
-        "original_url": "https://www.newsgn.com/news/articleView.html?idxno=592696",
-        "naver_url": "https://www.newsgn.com/news/articleView.html?idxno=592696",
-        "published_at": "2026-12-16T09:26:00Z",
-        "description": "대학에서 체육 인재를 양성하고 체육단체 운영에 참여한 경험은 학교체육과 전문체육, 생활체육을 아우르는 정책 을 추진하는 데 도움이 될 것으로 보인다. 특히 장애인 체육 분야에서 쌓은 경험도 경남 체육의 저변을...",
-        "matched_source": null,
-        "in_deterministic_collection": null
-      },
-      {
-        "query": "장애인 정책",
-        "title": "전북자치도, 2026년 통합돌봄 성과공유회 개최",
-        "original_url": "https://www.domin.co.kr/news/articleView.html?idxno=1579117",
-        "naver_url": "https://www.domin.co.kr/news/articleView.html?idxno=1579117",
-        "published_at": "2026-12-16T09:26:00Z",
-        "description": "이영란 도 고령친화 정책 과장은 \"의료·요양·돌봄 통합지원은 돌봄이 필요한 어르신과 장애인 이 병원이 아닌 살던 곳에서 이웃과 함께 일상을 이어갈 수 있도록 지원하는 제도다\"며 \"올해 돌봄통합지원법 첫 시행을 맞아...",
-        "matched_source": null,
-        "in_deterministic_collection": null
-      },
-      {
-        "query": "장애인 정책",
-        "title": "유엔 인권조약기구 위원장단, 서울서 韓시민사회와 인권 현안 논의",
-        "original_url": "https://www.sedaily.com/article/20127611",
-        "naver_url": "https://n.news.naver.com/mnews/article/011/0004693588?sid=102",
-        "published_at": "2026-12-16T09:16:00Z",
-        "description": "유엔인권 정책 센터, 공익법센터 어필, 오픈넷, 북한인권정보센터, 한국성폭력상담소, 전환기정의워킹그룹, 민주사회를 위한 변호사 모임, 배상과 교육을 위한 위안부 행동(CARE), 전국권리중심중증 장애인 맞춤형공공일자리...",
-        "matched_source": null,
-        "in_deterministic_collection": null
-      },
-      {
-        "query": "장애인 정책",
-        "title": "광잔구, 올해 복지 정책 빛났다…대외 평가 ‘11관왕’",
-        "original_url": "http://www.jndn.com/article.php?aid=1797412239445110068",
-        "naver_url": "http://www.jndn.com/article.php?aid=1797412239445110068",
-        "published_at": "2026-12-16T09:14:00Z",
-        "description": "연계한 정책 의 지속성과 우수성을 입증했다. 아울러 △재가의료급여사업 최우수상 △사회보장정보시스템 구축 및 운영 우수상 △지자체 장애인 복지사업 평가 우수상 등을 추가하며 보건복지부 주관 평가에서 총 8관왕에...",
-        "matched_source": null,
-        "in_deterministic_collection": null
-      },
-      {
-        "query": "장애인 정책",
-        "title": "2026년 삼다일보 10대 뉴스",
-        "original_url": "http://www.samdailbo.com/news/articleView.html?idxno=273997",
-        "naver_url": "http://www.samdailbo.com/news/articleView.html?idxno=273997",
-        "published_at": "2026-12-16T09:10:00Z",
-        "description": "지난달 3일 제주 간선급행버스체계(BRT) 정책 자문단이 제주시 지역 주요 구간에 대한 교통 여건을 점검하는 모습. 사진 제공=제주특별자치도. 7. 12년 만에 제주서 전국체전…첫 장애인 체전도 제107회 전국체육대회가 지난...",
-        "matched_source": null,
-        "in_deterministic_collection": null
-      },
-      {
-        "query": "장애인 정책",
-        "title": "[심층] 충남 34조 교통망의 두 얼굴…길은 뚫리는데 지역은 살아날까",
-        "original_url": "https://www.newsworker.co.kr/news/articleView.html?idxno=520177",
-        "naver_url": "https://www.newsworker.co.kr/news/articleView.html?idxno=520177",
-        "published_at": "2026-12-16T09:10:00Z",
-        "description": "향후 관광 정책 의 성과 역시 방문객 수와 함께 숙박률, 평균 체류 시간, 관광객 1인당 소비액, 지역 상권 매출... 천안과 아산의 행정구역 경계에서 발생하는 장애인 특별교통수단 이용 문제, 천안아산역 주변 택시 영업구역...",
-        "matched_source": null,
-        "in_deterministic_collection": null
-      },
-      {
-        "query": "장애인 정책",
-        "title": "내년 사회복지사 1호봉 월 244만원...기본급 권고기준 100% 반영",
-        "original_url": "https://news.tf.co.kr/read/life/2402029.htm",
-        "naver_url": "https://n.news.naver.com/mnews/article/629/0000562463?sid=102",
-        "published_at": "2026-12-16T09:05:00Z",
-        "description": "내년에는 학대피해 장애인 쉼터와 학대피해장애아동쉼터를 인건비 총괄 편성 대상에 추가하여 기존... 인력 유입, 숙련된 인력의 장기근속을 뒷받침할 수 있도록 종합적인 처우개선 정책 을 지속적으로 추진하겠\"고 말했다.",
-        "matched_source": null,
-        "in_deterministic_collection": null
-      },
-      {
-        "query": "장애인 정책",
-        "title": "\" 장애인 법관에게 지원책 있나요?\"…이틀간 이어진 '열린 법정'",
-        "original_url": "https://www.newsis.com/view/NISX20261216_0003912109",
-        "naver_url": "https://n.news.naver.com/mnews/article/003/0014388167?sid=102",
-        "published_at": "2026-12-16T09:02:00Z",
-        "description": "또 \"법인도 장애인 기업 확인대상에 포함되는 것이 바람직하다는 점에서 입법, 정책 적으로는 충분히 타당하다고 생각한다\"며 \"현행 기준이 무효라는 것은 전혀 다른 차원\"이라고 짚었다. 이에 중기부 측에서 \"법무법인은...",
-        "matched_source": null,
-        "in_deterministic_collection": null
-      },
-      {
-        "query": "장애인 정책",
-        "title": "\"저도 법조인을 꿈꿉니다\"…시각 장애인 로스쿨생이 찾은 '열린법정'",
-        "original_url": "https://www.news1.kr/society/court-prosecution/6389338",
-        "naver_url": "https://n.news.naver.com/mnews/article/421/0009349268?sid=102",
-        "published_at": "2026-12-16T09:01:00Z",
-        "description": "이어 \"법무법인도 장애인 기업 확인 대상에 포함하는 게 바람직하다는 주장은 입법 정책 적으로 충분히 타당하다\"면서도 \"현행 기준이 무효라는 건 전혀 다른 차원의 문제\"라고 강조했다. 재판부는 내년 2월 15일에...",
-        "matched_source": null,
-        "in_deterministic_collection": null
-      },
-      {
-        "query": "장애인 정책",
-        "title": "'별난숲'부터 전통시장까지…울산 중구, 2026 구정 으뜸시책 5 발표",
-        "original_url": "https://www.nocutnews.co.kr/news/6622993",
-        "naver_url": "https://n.news.naver.com/mnews/article/079/0004221068?sid=102",
-        "published_at": "2026-12-16T09:01:00Z",
-        "description": "태화강어울림 파크골프장은 지난달 울산 최초로 개장한 장애인 ·비 장애인 겸용 18홀 규모다. 급경사와 벙커... 중구 관계자는 \"다양한 정책 을 내실 있게 추진해 주민의 일상을 풍요롭게 가꾸고 지역의 미래 경쟁력을 한층...",
-        "matched_source": null,
-        "in_deterministic_collection": null
-      },
-      {
-        "query": "장애인 정책",
-        "title": "[아듀! 2026] 'ESG 경영 내실화' 넷마블, 게임의 문화적 가치 입증하고 ...",
-        "original_url": "https://www.todaykorea.co.kr/news/articleView.html?idxno=408804",
-        "naver_url": "https://www.todaykorea.co.kr/news/articleView.html?idxno=408804",
-        "published_at": "2026-12-16T09:00:00Z",
-        "description": "오프라인 거점과 장애인 체육 지원을 통한 사회적 자립 기반 마련도 활발하다. 장애인 의 여가 및 교육... 주주환원 정책 과 자체 지식재산권(IP) 경쟁력 강화를 투명하게 공개하며 시장의 신뢰를 높이고 있다. 이러한...",
-        "matched_source": null,
-        "in_deterministic_collection": null
-      },
-      {
-        "query": "장애인 정책",
-        "title": "충북 10대 시민운동 선정…오송참사 추모사업 관철 등",
-        "original_url": "https://www.nocutnews.co.kr/news/6622987",
-        "naver_url": "https://n.news.naver.com/mnews/article/079/0004221066?sid=102",
-        "published_at": "2026-12-16T08:59:00Z",
-        "description": "충북 장애인 차별철폐연대의 28일 천막 농성, 용인 반도체 초고압 송전탑 반대 활동, 수도권 쓰레기 반입 반대 운동 등도 10대 시민운동에 이름을 올렸다. 지방의회 감시·개혁 촉구 운동, 6.3지방선거 정책 의제 제안...",
-        "matched_source": null,
-        "in_deterministic_collection": null
-      },
-      {
-        "query": "장애인 정책",
-        "title": "여주시의회, 반도체 용수부터 출연기관까지 시정 전반에 제동…행정 책...",
-        "original_url": "https://www.joongdo.co.kr/web/view.php?key=20261216010005808",
-        "naver_url": "https://www.joongdo.co.kr/web/view.php?key=20261216010005808",
-        "published_at": "2026-12-16T08:56:00Z",
-        "description": "방문목욕과 방문간호 과정에서 활동지원사가 수행하는 보조 업무의 비용 인정, 위생용품과 방문진료비 지원, 장애인 이동지원 차량의 배차 개선도 과제로 제시했다. 결국 자립지원 정책 의 성과는 배정된 지원시간이...",
-        "matched_source": null,
-        "in_deterministic_collection": null
-      },
-      {
-        "query": "장애인 정책",
-        "title": "대구시, 사회연대경제 평가 5관왕…특교세 16억 확보",
-        "original_url": "https://www.dkilbo.com/news/articleView.html?idxno=564757",
-        "naver_url": "https://www.dkilbo.com/news/articleView.html?idxno=564757",
-        "published_at": "2026-12-16T08:56:00Z",
-        "description": "발달 장애인 자립 지원 등 지역 현안을 사회연대경제 조직과 연계해 풀어낸 점이 높은 점수를 받았다. 나머지 3개 부문인 공공판로 우수사례(3억원), 청년일경험 시범사업(3억원), 마을기업 정책 평가(2억원)에서도 모두...",
-        "matched_source": null,
-        "in_deterministic_collection": null
-      },
-      {
-        "query": "장애인 정책",
-        "title": "용산구의회, 제311회 정례회 폐회…2027년도 예산 7,534억 원 확정",
-        "original_url": "https://www.job-post.co.kr/news/articleView.html?idxno=245817",
-        "naver_url": "https://www.job-post.co.kr/news/articleView.html?idxno=245817",
-        "published_at": "2026-12-16T08:56:00Z",
-        "description": "용산구 장애인 보조견 출입보장 지원 조례안' 등 의원발의 조례안 5건을 비롯해 집행부 제출 안건을 처리했다. 이날 5분 자유발언에는 김동현·안태홍·김인숙·고진숙 의원이 나서 주요 현안에 대한 의견과 정책 방향을...",
-        "matched_source": null,
-        "in_deterministic_collection": null
-      },
-      {
-        "query": "장애인 정책",
-        "title": "직접 카톡열어 사진 잘못 보낸 AI비서 … 실수해도 '속수무책'",
-        "original_url": "https://www.mk.co.kr/article/12235893",
-        "naver_url": "https://n.news.naver.com/mnews/article/009/0005778880?sid=101",
-        "published_at": "2026-12-16T08:37:00Z",
-        "description": "'초적극 AI' 확산에 … 편법·책임 논란 커져 사람 손처럼 앱 조작하고 실행 AI비서 '클릭' 첫날 1만명 이용 플랫폼이 내건 AI빗장도 우회 시각 장애인 용 기능 권한 활용 플랫폼 정책 과 충돌소지 크고 이용자에 보상청구 권한...",
-        "matched_source": null,
-        "in_deterministic_collection": null
-      },
-      {
-        "query": "장애인 정책",
-        "title": "경기도의회 건설교통위원회 ‘교통약자 광역이동 지원 서비스 개선’ 간...",
-        "original_url": "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/16/20261216500308?wlog_tag3=naver",
-        "naver_url": "https://n.news.naver.com/mnews/article/081/0003709532?sid=102",
-        "published_at": "2026-12-16T08:37:00Z",
-        "description": "경기도시각 장애인 연합회 조병선 부장, 화성시누릴인권센터 이경희 센터장, 함께하는 장애인 교원노동조합 박병찬 경기지부장·양수지 중앙 사무총장·박현진 경기지부 정책 실장·이연승 경기지부 소통협력실장 등이 함께했다.",
-        "matched_source": null,
-        "in_deterministic_collection": null
-      },
-      {
-        "query": "장애인 정책",
-        "title": "경산시, 연말 시상식 싹쓸이…행정·복지·환경 분야 연말 성과 잇따라",
-        "original_url": "https://www.kukinews.com/article/view/kuk202612160212?mtm_campaign=naver",
-        "naver_url": "https://www.kukinews.com/article/view/kuk202612160212?mtm_campaign=naver",
-        "published_at": "2026-12-16T08:28:00Z",
-        "description": "쿠키뉴스=최태욱 기자 | 경북 경산시가 외국인 정책 과 국민영양관리, 지적행정 등 올해 연말 중앙부처와... 또 ‘2026년 경북도 평생교육 추진시책 평가’에서는 장애인 평생학습 체계 구축 등의 성과로 우수상을 받아...",
-        "matched_source": null,
-        "in_deterministic_collection": null
-      },
-      {
-        "query": "장애인 정책",
-        "title": "이인애 서울시의원, 우수의정대상 수상…여성·청소년 보호 공백 개선 ...",
-        "original_url": "https://www.thepowernews.co.kr/view.php?ud=202612161724446233de3f0aa1be_7",
-        "naver_url": "https://www.thepowernews.co.kr/view.php?ud=202612161724446233de3f0aa1be_7",
-        "published_at": "2026-12-16T08:26:00Z",
-        "description": "차원의 정책 과제로 제시했다. 현장 점검 활동도 이어왔다. 서울특별시 보라매병원과 장애인 복지시설, 직장맘지원센터 등을 방문해 운영 현황을 살피고 관계자들의 의견을 청취했다. 이를 통해 의료· 장애인 복지·일과...",
-        "matched_source": null,
-        "in_deterministic_collection": null
-      },
-      {
-        "query": "장애인 정책",
-        "title": "김회근 서울시의원, '우수의정대상' 대상…교통·건설 안전관리 개선 노...",
-        "original_url": "https://www.thepowernews.co.kr/view.php?ud=202612161723168431de3f0aa1be_7",
-        "naver_url": "https://www.thepowernews.co.kr/view.php?ud=202612161723168431de3f0aa1be_7",
-        "published_at": "2026-12-16T08:24:00Z",
-        "description": "서울교통공사의 계약·입찰 절차를 점검하고 건설현장 안전관리 강화와 발달 장애인 교육환경 개선을... 서울시민이 체감할 수 있는 실질적인 정책 변화를 만들어내는 데 최선을 다하겠다\"고 밝혔다. 이경호 더파워 기자",
-        "matched_source": null,
-        "in_deterministic_collection": null
-      },
-      {
-        "query": "장애인 정책",
-        "title": "구미상공회의소, 지역기업 살리기 앞장…비수도권 稅개편 등 목소리 높...",
-        "original_url": "https://www.yeongnam.com/web/view.php?key=20261216025135959",
-        "naver_url": "https://www.yeongnam.com/web/view.php?key=20261216025135959",
-        "published_at": "2026-12-16T08:22:00Z",
-        "description": "지난해 12월 철도 정책 토론회를 개최한 데 이어 올 1월 지역 경제인들의 뜻을 모아 국토교통부에 건의문을... 매년 연말과 명절이면 장애인 센터와 무료급식소, 요양원 등 복지시설에 사랑의 쌀을 전달한다. 올해 설과...",
         "matched_source": null,
         "in_deterministic_collection": null
       },
@@ -59459,7 +60297,7 @@
   },
   "final_state": {
     "status": "complete",
-    "checked_at": "2026-12-16T23:09:12.488655Z",
+    "checked_at": "2026-12-17T00:35:16.092525Z",
     "checks": [
       {
         "issue_title": "거주시설 결박 사망 1심 ‘업무상 과실’ 선고…장애인단체, 학대치사 공소 변경·항소 촉구",
@@ -59577,9 +60415,11 @@
         "issue_title": "청담르엘 배달 오토바이 출입 제한 논란…라이더유니온 인권위 진정, 아파트는 집회 제한 요청",
         "status": "complete",
         "progressive": true,
-        "changed_after_draft": false,
-        "reason": "초안·감사 뒤 공식 출처 재수집에서 더 새로운 최종상태 보도를 찾지 못함",
-        "evidence_urls": []
+        "changed_after_draft": true,
+        "reason": "초안·감사 뒤 공식 재수집에서 최종상태 후속보도가 발견됨",
+        "evidence_urls": [
+          "https://www.joongang.co.kr/article/25488357"
+        ]
       }
     ]
   }
