@@ -1,11 +1,24 @@
 {
   "prompt_version": 1,
   "report_date": "2026-12-18",
-  "status": "failed",
+  "status": "completed",
+  "model": "connected_claude_editor",
+  "auditor_model": "connected_claude_independent_auditor",
+  "candidate_count": 180,
+  "included_after_first_pass": 0,
+  "published_issue_count": 10,
+  "validator_fatal_errors": 0,
   "phase_durations_seconds": {
-    "api_preflight": 1.153,
-    "total": 6.622
+    "api_preflight": 1.813,
+    "assurance": 0.002,
+    "bridge_import_validation": 6.083,
+    "census_retry": 0.0,
+    "final_state_recrawl": 73.14,
+    "gap_reverse_search": 91.696,
+    "late_recovered_sources": 0.0,
+    "render_briefing": 26.863,
+    "total": 225.574
   },
-  "error": "GPT 편집 결과 검증 실패: 제외 기록이 20개를 초과함",
-  "completed_at": "2026-12-17T22:57:01.543607Z"
+  "error": null,
+  "completed_at": "2026-12-17T23:02:14.722117Z"
 }

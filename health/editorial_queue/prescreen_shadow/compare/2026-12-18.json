@@ -1,11 +1,18 @@
 {
   "schema_version": 1,
   "report_date": "2026-12-18",
-  "checked_at": "2026-12-17T22:57:02.378644Z",
-  "status": "no_published_evidence",
+  "checked_at": "2026-12-17T23:02:20.502721Z",
+  "status": "recall_miss",
   "queue_id": "e4c421a2c8fd3f34904e923f58b5767da6426a1edfe313ebc4a657a3127acdb5",
   "would_exclude_count": 44,
-  "published_candidate_count": null,
-  "missing_from_evidence_count": null,
-  "overlap": []
+  "published_candidate_count": 13,
+  "missing_from_evidence_count": 0,
+  "overlap": [
+    {
+      "candidate_id": "a76938cc71787ac343ff561c4a4b5fdc8a47233649e78fe6c53bce06039ee415",
+      "source": "ohmynews",
+      "issue_id": "2026-12-18-issue-07",
+      "title": "[단독] '안희정 옹호' 논란 민주당 전 부대변인, \"2차 가해\" 지적 2심도 패소"
+    }
+  ]
 }
