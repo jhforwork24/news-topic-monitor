@@ -9,7 +9,7 @@
     },
     "https://rss.donga.com": {
       "robots_url": "https://rss.donga.com/robots.txt",
-      "fetched_at": "2026-12-16T22:36:43.383514+00:00",
+      "fetched_at": "2026-12-17T01:24:44.916812+00:00",
       "text": "User-agent: *\nAllow: /news/Sports/article/\nDisallow: /search\nDisallow: /news/search\nDisallow: /news/View\nDisallow: /news/dongaars\nDisallow: /NEWS\nDisallow: /HUB\nDisallow: /VOICE\nDisallow: /ISSUE\nDisallow: /BIZN\nDisallow: /STUDIO\nDisallow: /SPORTS\nDisallow: /VODA\nDisallow: /WEEKLY\nDisallow: /WOMAN\nDisallow: /SHINDONGA\n\n"
     },
     "https://theindigo.co.kr": {
@@ -29,12 +29,12 @@
     },
     "https://www.chosun.com": {
       "robots_url": "https://www.chosun.com/robots.txt",
-      "fetched_at": "2026-12-16T22:36:42.716505+00:00",
+      "fetched_at": "2026-12-17T01:24:37.118416+00:00",
       "text": "User-agent: *\nDisallow: /main/bosi*\nDisallow: /test*\nDisallow: /search\nDisallow: /nsearch\nDisallow: /earlybird\nDisallow: /economy/realty/\nDisallow: /jp/nsearch\nDisallow: /jp-entame\nDisallow: /jp-entame/nsearch\nDisallow: /english/nsearch\nDisallow: /*outputType=native\nDisallow: /*outputType=amp\nDisallow: /comments/user/\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: DeepSeekBot\nDisallow: /\n\nUser-agent: ChosunResearchArchiveCollector\nDisallow: /\n\nSitemap: https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml\nSitemap: https://www.chosun.com/arc/outboundfeeds/sitemap/section/index/?outputType=xml"
     },
     "https://www.donga.com": {
       "robots_url": "https://www.donga.com/robots.txt",
-      "fetched_at": "2026-12-16T22:36:46.186697+00:00",
+      "fetched_at": "2026-12-17T01:25:23.174322+00:00",
       "text": "User-agent: *\nAllow: /news/Sports/article/\nDisallow: /search\nDisallow: /news/search\nDisallow: /news/View\nDisallow: /news/dongaars\nDisallow: /NEWS\nDisallow: /HUB\nDisallow: /VOICE\nDisallow: /ISSUE\nDisallow: /BIZN\nDisallow: /STUDIO\nDisallow: /SPORTS\nDisallow: /VODA\nDisallow: /WEEKLY\nDisallow: /WOMAN\nDisallow: /SHINDONGA\n\n#DaumWebMasterTool:6af926b3c34377464b5bd427ad530c7c714d0d5950fa49080ae66373d9c6e7cb:xUUuR78FZ7e9iXukGuOVLQ==\n\nSitemap: https://www.donga.com/sitemap/donga-newsmap.xml\nSitemap: https://image.donga.com/sitemap/donga-sitemap.xml\nSitemap: https://www.donga.com/sitemap/foreign-newsmap.xml\nSitemap: https://image.donga.com/sitemap/foreign-sitemap.xml"
     },
     "https://www.hani.co.kr": {
@@ -59,7 +59,7 @@
     },
     "https://www.mediaus.co.kr": {
       "robots_url": "https://www.mediaus.co.kr/robots.txt",
-      "fetched_at": "2026-12-16T22:39:43.015554+00:00",
+      "fetched_at": "2026-12-17T01:27:07.879384+00:00",
       "text": "User-agent: *\nDisallow: /admin/\n\n\nUser-agent: bingbot\nCrawl-delay: 30\n\nSitemap: http://www.mediaus.co.kr/sitemap.xml\n"
     },
     "https://www.ohmynews.com": {
@@ -74,7 +74,7 @@
     },
     "https://www.sisain.co.kr": {
       "robots_url": "https://www.sisain.co.kr/robots.txt",
-      "fetched_at": "2026-12-16T22:38:58.091064+00:00",
+      "fetched_at": "2026-12-17T01:26:17.549716+00:00",
       "text": "# robots.txt generated at http://www.adop.cc\r\n\r\nUser-agent: Mediapartners-Google\r\nDisallow: \r\n\r\nUser-agent: Daumoa-image\r\nDisallow: \r\n\r\nUser-agent: *\r\nDisallow: /admin/\r\nDisallow: /bbs/\r\nDisallow: /subscribe/\r\nDisallow: /*?*mod=bbs\r\nDisallow: /*?*mod=subscribe\r\n\r\nUser-agent: Googlebot\r\nDisallow: /bbs/\r\nDisallow: /subscribe/\r\nDisallow: /*?*mod=bbs\r\nDisallow: /*?*mod=subscribe\r\n\r\nUser-agent: Googlebot-News\r\nDisallow: /bbs/\r\nDisallow: /subscribe/\r\nDisallow: /*?*mod=bbs\r\nDisallow: /*?*mod=subscribe\r\n\r\nsitemap: http://www.sisain.co.kr/sitemap.xml"
     }
   }
