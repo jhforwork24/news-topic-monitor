@@ -4,7 +4,7 @@
   "origins": {
     "https://newscham.net": {
       "robots_url": "https://newscham.net/robots.txt",
-      "fetched_at": "2026-12-17T22:08:21.269463+00:00",
+      "fetched_at": "2026-12-17T22:40:10.248561+00:00",
       "text": "User-agent: *\nDisallow: /wp/wp-admin/\nAllow: /wp/wp-admin/admin-ajax.php\n\nSitemap: https://newscham.net/sitemap_index.xml\n"
     },
     "https://rss.donga.com": {
@@ -14,17 +14,17 @@
     },
     "https://theindigo.co.kr": {
       "robots_url": "https://theindigo.co.kr/robots.txt",
-      "fetched_at": "2026-12-17T22:08:26.431656+00:00",
+      "fetched_at": "2026-12-17T22:40:55.801147+00:00",
       "text": "User-agent: *\r\nDisallow: /wp-admin/\r\nAllow: /wp-admin/admin-ajax.php\r\nAllow: /\r\nDisallow: /wp-includes/\r\nDisallow: /reports/\r\nDisallow: /doc/\r\n\r\nUser-agent: AhrefsBot\r\nDisallow: /\r\n\r\nUser-agent: SemrushBot\r\nDisallow: /\r\n\r\nUser-agent: Semrush\r\nDisallow: /\r\n\r\nUser-agent: oBot\r\nDisallow: /\r\n\r\nUser-agent: MJ12bot\r\nDisallow: /\r\n\r\nUser-agent: Yandex\r\nDisallow: /\r\n\r\nUser-agent: ExaSearchBot\r\nDisallow: /\r\n\r\nSitemap: https://theindigo.co.kr/sitemap.xml\r\nSitemap: https://theindigo.co.kr/sitemap.rss\n"
     },
     "https://www.ablenews.co.kr": {
       "robots_url": "https://www.ablenews.co.kr/robots.txt",
-      "fetched_at": "2026-12-17T22:08:25.703649+00:00",
+      "fetched_at": "2026-12-17T22:40:53.691643+00:00",
       "text": "User-agent: *\nDisallow: /admin/\n\n\nUser-agent: bingbot\nCrawl-delay: 30\n\nSitemap: https://www.ablenews.co.kr/sitemap.xml\n"
     },
     "https://www.beminor.com": {
       "robots_url": "https://www.beminor.com/robots.txt",
-      "fetched_at": "2026-12-17T22:08:24.071673+00:00",
+      "fetched_at": "2026-12-17T22:40:43.146217+00:00",
       "text": "User-agent: *\nDisallow: /admin/\n\nSitemap: https://www.beminor.com/sitemap.xml\n"
     },
     "https://www.chosun.com": {
@@ -49,32 +49,32 @@
     },
     "https://www.khan.co.kr": {
       "robots_url": "https://www.khan.co.kr/robots.txt",
-      "fetched_at": "2026-12-17T22:08:15.058790+00:00",
+      "fetched_at": "2026-12-17T22:38:58.642995+00:00",
       "text": "# ====================================================\n# AI Data Collection Policy\n#\n# Crawling or use of content from this site for\n# AI training, LLM development, or machine learning\n# purposes is prohibited without prior written consent.\n#\n# Contact: https://www.khan.co.kr/help/help_digital.html\n# ====================================================\n\n# Block AI Learning Bots & Scrapers\nUser-agent: GPTBot\nUser-agent: ClaudeBot\nUser-agent: Claude-Web\nUser-agent: anthropic-ai\nUser-agent: Google-Extended\nUser-agent: GoogleOther\nUser-agent: GoogleOther-Image\nUser-agent: Bytespider\nUser-agent: TikTokSpider\nUser-agent: Applebot-Extended\nUser-agent: CCBot\nUser-agent: DeepSeekBot\nUser-agent: cohere-ai\nUser-agent: meta-externalagent\nUser-agent: Meta-ExternalAds\nUser-agent: Diffbot\nUser-agent: Omgilibot\nUser-agent: Omgili\nUser-agent: PetalBot\nUser-agent: PanguBot\nUser-agent: WRTNBot\nUser-agent: YouBot\nUser-agent: FriendlyCrawler\nUser-agent: ICC-Crawler\nUser-agent: ImagesiftBot\nUser-agent: img2dataset\nUser-agent: Scrapy\nUser-agent: 01-AI-Bot\nUser-agent: ChatGLM-Spider\nUser-agent: TongyiBot\nUser-agent: YiyanBot\nUser-agent: ExaSearchBot\nDisallow: /\n\n# Block SEO & Marketing Bots\nUser-agent: AhrefsBot\nUser-agent: SemrushBot\nUser-agent: dotbot\nUser-agent: DataForSeoBot\nDisallow: /\n\n# Allow AI Search Bots - block non-public pages only\nUser-agent: ChatGPT-User\nUser-agent: OAI-SearchBot\nUser-agent: Operator\nUser-agent: PerplexityBot\nUser-agent: Perplexity-User\nUser-agent: Claude-SearchBot\nUser-agent: Gemini-Deep-Research\nUser-agent: GoogleAgent-URLContext\nUser-agent: MistralAI-User\nUser-agent: Kimi-User\nUser-agent: Manus-User\nUser-agent: Meta-WebIndexer\nUser-agent: FacebookExternalHit\nUser-agent: Meta-ExternalFetcher\nUser-agent: Claude-User\nUser-agent: Googlebot\nDisallow: /login\nDisallow: /SecListData.html\nDisallow: /print.html\nDisallow: /article/201709021732001\nDisallow: /national/national-general/article/201709021732001\nDisallow: /article/201609241422011\nDisallow: /national/national-general/article/201609241422011\n\n# Default Rules for General Search Engines\nUser-agent: *\nDisallow: /login\nDisallow: /SecListData.html\nDisallow: /article/201709021732001\nDisallow: /national/national-general/article/201709021732001\nDisallow: /print.html?art_id=201709021732001&media=khan&type=basic\nDisallow: /article/201609241422011\nDisallow: /national/national-general/article/201609241422011\nDisallow: /print.html?art_id=201609241422011&media=khan&type=basic\n\n# Sitemap and RSS Feed Locations\nSitemap: https://www.khan.co.kr/sitemap.xml\nSitemap: https://www.khan.co.kr/sitemap/latest-articles.xml\nSitemap: https://www.khan.co.kr/sitemap/daily-images.xml\nSitemap: https://www.khan.co.kr/sitemap/daily-videos.xml\nSitemap: https://www.khan.co.kr/sitemap/authors.xml\nSitemap: https://www.khan.co.kr/rss/rssdata/english_news.xml\nSitemap: https://www.khan.co.kr/rss/rssdata/newsletter_news.xml\nSitemap: https://www.khan.co.kr/rss/rssdata/interactive_news.xml\nSitemap: https://www.khan.co.kr/rss/rssdata/video_news.xml\n\n#DaumWebMasterTool:35bc55071cd98ae09fdf97e6c96768225c02c9f6ab5b8fe3c1118aefe5139d74:gbyst4GwRZz3X/sV/51MJQ=="
     },
     "https://www.labortoday.co.kr": {
       "robots_url": "https://www.labortoday.co.kr/robots.txt",
-      "fetched_at": "2026-12-17T22:08:21.302532+00:00",
+      "fetched_at": "2026-12-17T22:40:15.186979+00:00",
       "text": "User-agent: *\nDisallow: /admin/\n\nSitemap: http://www.labortoday.co.kr/sitemap.xml\n"
     },
     "https://www.mediaus.co.kr": {
       "robots_url": "https://www.mediaus.co.kr/robots.txt",
-      "fetched_at": "2026-12-17T22:08:23.369746+00:00",
+      "fetched_at": "2026-12-17T22:40:35.242378+00:00",
       "text": "User-agent: *\nDisallow: /admin/\n\n\nUser-agent: bingbot\nCrawl-delay: 30\n\nSitemap: http://www.mediaus.co.kr/sitemap.xml\n"
     },
     "https://www.ohmynews.com": {
       "robots_url": "https://www.ohmynews.com/robots.txt",
-      "fetched_at": "2026-12-17T22:08:16.343600+00:00",
+      "fetched_at": "2026-12-17T22:39:08.980255+00:00",
       "text": "User-agent: *\r\nAllow: /$\r\nAllow: /ads.txt\r\n\r\nDisallow: /NWS_Web/Mem/\r\nDisallow: /NWS_Web/Common/Pages/Livere.aspx\r\nDisallow: /NWS_Web/Common/Pages/CommSNS.aspx\r\nDisallow: /NWS_Web/Common/Pages/CommAjaxFunction.aspx\r\nDisallow: /NWS_Web/Common/Pages/atcntninfo.aspx\r\nDisallow: /NWS_Web/i_Room/Closed/\r\nDisallow: /NWS_Web/Mobile/i_Room/Closed/\r\nDisallow: /NWS_Web/Articleview/article_goodfee_write.aspx\r\nDisallow: /NWS_WEB/ajax/\r\nDisallow: /NWS_Web/payment/\r\nDisallow: /NWS_Web/Mobile/pay_ini/\r\nDisallow: /NWS_Web/CSch/Payment/\r\nDisallow: /NWS_Web/view/raw_list.aspx\r\nDisallow: /NWS_Web/view/raw_pg.aspx\r\nDisallow: /NWS_Web/Mobile/raw_list.aspx\r\nDisallow: /NWS_Web/Mobile/raw_pg.aspx\r\nDisallow: /NWS_Web/view/ss_pg.aspx\r\nDisallow: /NWS_Web/help/srv/h_help_gpt.aspx\r\nDisallow: /NWS_Web/Search/\r\nDisallow: /NWS_Web/Common/Pages/LogOut.aspx\r\nDisallow: /NWS_Web/Mobile/logout.aspx\r\n\r\nSitemap: https://www.ohmynews.com/sitemap.xml\r\nSitemap: https://m.ohmynews.com/sitemap_mobile.xml\r\nSitemap: https://star.ohmynews.com/sitemap_star.xml\r\nSitemap: https://www.ohmynews.com/NWS_Web/View/latestnews.aspx\r\nSitemap: https://www.ohmynews.com/NWS_Web/View/latestmovie.aspx\r\n"
     },
     "https://www.pressian.com": {
       "robots_url": "https://www.pressian.com/robots.txt",
-      "fetched_at": "2026-12-17T22:08:18.686137+00:00",
+      "fetched_at": "2026-12-17T22:39:55.037658+00:00",
       "text": "User-agent: Googlebot\nUser-agent: googlebot-image\nUser-agent: googlebot-mobile\nUser-agent: googlebot-news\nUser-agent: naverbot\nUser-agent: yeti\nUser-agent: Twitterbot\nUser-agent: Mediapartners-Google\nUser-Agent: facebookexternalhit\nallow: /\nDisallow: /admin/\nDisallow: /psArticlesComment/articleCommentList\nDisallow: /m/psArticlesComment/articleCommentList\nDisallow: /pages/search\nDisallow: /m/pages/search\n\n\nUser-agent: *\nallow: /\nDisallow: /admin/\nDisallow: /psArticlesComment/articleCommentList\nDisallow: /m/psArticlesComment/articleCommentList\nDisallow: /pages/search\nDisallow: /m/pages/search\n\nSitemap: https://www.pressian.com/sitemap.xml"
     },
     "https://www.sisain.co.kr": {
       "robots_url": "https://www.sisain.co.kr/robots.txt",
-      "fetched_at": "2026-12-17T22:08:19.198459+00:00",
+      "fetched_at": "2026-12-17T22:40:01.293574+00:00",
       "text": "# robots.txt generated at http://www.adop.cc\r\n\r\nUser-agent: Mediapartners-Google\r\nDisallow: \r\n\r\nUser-agent: Daumoa-image\r\nDisallow: \r\n\r\nUser-agent: *\r\nDisallow: /admin/\r\nDisallow: /bbs/\r\nDisallow: /subscribe/\r\nDisallow: /*?*mod=bbs\r\nDisallow: /*?*mod=subscribe\r\n\r\nUser-agent: Googlebot\r\nDisallow: /bbs/\r\nDisallow: /subscribe/\r\nDisallow: /*?*mod=bbs\r\nDisallow: /*?*mod=subscribe\r\n\r\nUser-agent: Googlebot-News\r\nDisallow: /bbs/\r\nDisallow: /subscribe/\r\nDisallow: /*?*mod=bbs\r\nDisallow: /*?*mod=subscribe\r\n\r\nsitemap: http://www.sisain.co.kr/sitemap.xml"
     }
   }
