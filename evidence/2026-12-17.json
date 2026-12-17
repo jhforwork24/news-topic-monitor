@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "report_date": "2026-12-17",
-  "generated_at": "2026-12-17T00:37:52.871957Z",
+  "generated_at": "2026-12-17T00:53:53.593496Z",
   "articles": [
     {
       "candidate_id": "5a9fca6f24a35852ae430de3d70fa2555411999507e25bc565fa22763a7b41d0",
@@ -3382,7 +3382,7 @@
       "published_at": "2026-12-15T22:04:00Z",
       "modified_at": "2026-12-15T23:15:56Z",
       "discovered_at": "2026-12-16T08:37:10.823003Z",
-      "last_checked_at": "2026-12-17T00:37:34.824112Z",
+      "last_checked_at": "2026-12-17T00:53:35.448373Z",
       "discovery_route": [
         "official:https://theindigo.co.kr/wp-json/wp/v2/posts?per_page=100&after=2026-12-15T21%3A54%3A40Z&before=2026-12-16T08%3A36%3A25Z&orderby=date&order=desc&_fields=id%2Cdate_gmt%2Cmodified_gmt%2Clink%2Ctitle%2Cexcerpt%2Ccategories",
         "official:https://theindigo.co.kr/wp-json/wp/v2/posts?per_page=100&after=2026-12-14T09%3A18%3A30Z&before=2026-12-16T09%3A18%3A30Z&orderby=date&order=desc&_fields=id%2Cdate_gmt%2Cmodified_gmt%2Clink%2Ctitle%2Cexcerpt%2Ccategories",
@@ -7568,7 +7568,7 @@
       "published_at": "2026-12-16T00:51:00Z",
       "modified_at": "2026-12-15T13:00:53Z",
       "discovered_at": "2026-12-16T08:37:08.821748Z",
-      "last_checked_at": "2026-12-17T00:37:32.966704Z",
+      "last_checked_at": "2026-12-17T00:53:33.821128Z",
       "discovery_route": [
         "official:https://theindigo.co.kr/wp-json/wp/v2/posts?per_page=100&after=2026-12-15T21%3A54%3A40Z&before=2026-12-16T08%3A36%3A25Z&orderby=date&order=desc&_fields=id%2Cdate_gmt%2Cmodified_gmt%2Clink%2Ctitle%2Cexcerpt%2Ccategories",
         "official:https://theindigo.co.kr/wp-json/wp/v2/posts?per_page=100&after=2026-12-14T09%3A18%3A30Z&before=2026-12-16T09%3A18%3A30Z&orderby=date&order=desc&_fields=id%2Cdate_gmt%2Cmodified_gmt%2Clink%2Ctitle%2Cexcerpt%2Ccategories",
@@ -42456,7 +42456,7 @@
       "published_at": "2026-12-16T11:20:17Z",
       "modified_at": "2026-12-16T11:20:53Z",
       "discovered_at": "2026-12-16T19:29:17.424446Z",
-      "last_checked_at": "2026-12-17T00:37:31.548403Z",
+      "last_checked_at": "2026-12-17T00:53:30.982063Z",
       "discovery_route": [
         "official:https://theindigo.co.kr/wp-json/wp/v2/posts?per_page=100&after=2026-12-16T08%3A20%3A14Z&before=2026-12-16T19%3A28%3A36Z&orderby=date&order=desc&_fields=id%2Cdate_gmt%2Cmodified_gmt%2Clink%2Ctitle%2Cexcerpt%2Ccategories",
         "official:https://theindigo.co.kr/wp-json/wp/v2/posts?per_page=100&after=2026-12-14T20%3A00%3A00Z&before=2026-12-16T20%3A00%3A00Z&orderby=date&order=desc&_fields=id%2Cdate_gmt%2Cmodified_gmt%2Clink%2Ctitle%2Cexcerpt%2Ccategories"
@@ -55396,7 +55396,7 @@
       "published_at": "2026-12-16T20:00:00Z",
       "modified_at": "2026-12-16T22:41:00Z",
       "discovered_at": "2026-12-16T22:57:44.898777Z",
-      "last_checked_at": "2026-12-17T00:34:06.770202Z",
+      "last_checked_at": "2026-12-17T00:49:59.642435Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=1",
@@ -55417,7 +55417,7 @@
       "published_at": "2026-12-16T20:00:00Z",
       "modified_at": "2026-12-16T21:36:00Z",
       "discovered_at": "2026-12-16T22:57:52.789088Z",
-      "last_checked_at": "2026-12-17T00:34:14.534100Z",
+      "last_checked_at": "2026-12-17T00:50:07.643944Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=1",
@@ -55438,7 +55438,7 @@
       "published_at": "2026-12-16T20:00:00Z",
       "modified_at": "2026-12-16T21:39:00Z",
       "discovered_at": "2026-12-16T22:57:48.813899Z",
-      "last_checked_at": "2026-12-17T00:34:10.667745Z",
+      "last_checked_at": "2026-12-17T00:50:03.473284Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=1",
@@ -55459,7 +55459,7 @@
       "published_at": "2026-12-16T20:00:00Z",
       "modified_at": "2026-12-16T21:34:00Z",
       "discovered_at": "2026-12-16T22:57:46.794531Z",
-      "last_checked_at": "2026-12-17T00:34:08.880339Z",
+      "last_checked_at": "2026-12-17T00:50:01.708181Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=1",
@@ -55480,7 +55480,7 @@
       "published_at": "2026-12-16T20:00:00Z",
       "modified_at": "2026-12-16T22:10:00Z",
       "discovered_at": "2026-12-16T22:57:54.893285Z",
-      "last_checked_at": "2026-12-17T00:34:16.742828Z",
+      "last_checked_at": "2026-12-17T00:50:09.646587Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=1",
@@ -55501,7 +55501,7 @@
       "published_at": "2026-12-16T20:00:00Z",
       "modified_at": "2026-12-16T22:13:00Z",
       "discovered_at": "2026-12-16T22:57:42.658739Z",
-      "last_checked_at": "2026-12-17T00:34:04.672683Z",
+      "last_checked_at": "2026-12-17T00:49:57.642474Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=1",
@@ -55522,7 +55522,7 @@
       "published_at": "2026-12-16T20:00:00Z",
       "modified_at": "2026-12-17T00:08:00Z",
       "discovered_at": "2026-12-16T22:57:50.657674Z",
-      "last_checked_at": "2026-12-17T00:34:12.739258Z",
+      "last_checked_at": "2026-12-17T00:50:05.689628Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=1",
@@ -55543,7 +55543,7 @@
       "published_at": "2026-12-16T20:00:00Z",
       "modified_at": "2026-12-16T20:00:00Z",
       "discovered_at": "2026-12-16T22:58:37.098371Z",
-      "last_checked_at": "2026-12-17T00:34:52.954176Z",
+      "last_checked_at": "2026-12-17T00:50:55.908259Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -55563,7 +55563,7 @@
       "published_at": "2026-12-16T20:00:00Z",
       "modified_at": "2026-12-16T20:00:00Z",
       "discovered_at": "2026-12-16T22:58:35.137813Z",
-      "last_checked_at": "2026-12-17T00:34:50.968145Z",
+      "last_checked_at": "2026-12-17T00:50:53.890065Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -55583,7 +55583,7 @@
       "published_at": "2026-12-16T20:00:00Z",
       "modified_at": "2026-12-16T20:00:00Z",
       "discovered_at": "2026-12-16T22:58:33.103515Z",
-      "last_checked_at": "2026-12-17T00:34:49.001192Z",
+      "last_checked_at": "2026-12-17T00:50:51.887817Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -55603,7 +55603,7 @@
       "published_at": "2026-12-16T20:00:00Z",
       "modified_at": "2026-12-16T20:00:00Z",
       "discovered_at": "2026-12-16T22:58:31.148251Z",
-      "last_checked_at": "2026-12-17T00:34:47.710144Z",
+      "last_checked_at": "2026-12-17T00:50:49.931009Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -55623,7 +55623,7 @@
       "published_at": "2026-12-16T20:00:00Z",
       "modified_at": "2026-12-16T20:00:00Z",
       "discovered_at": "2026-12-16T22:58:45.113399Z",
-      "last_checked_at": "2026-12-17T00:35:00.909154Z",
+      "last_checked_at": "2026-12-17T00:51:03.900317Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -55641,15 +55641,15 @@
       "outlet": "joongang",
       "reporter": "윤성민",
       "published_at": "2026-12-16T20:00:00Z",
-      "modified_at": "2026-12-16T23:04:08Z",
+      "modified_at": "2026-12-17T00:46:37Z",
       "discovered_at": "2026-12-16T22:58:43.103945Z",
-      "last_checked_at": "2026-12-17T00:34:58.901642Z",
+      "last_checked_at": "2026-12-17T00:51:01.905903Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
       ],
       "full_body_status": "fetched",
-      "body_hash": "609c1bdb6122e845b5cf8b3bb8dd9230a3224a8ec375f5acb6a15776947712de",
+      "body_hash": "bd78a8ede9fad37aa2747fcb0c654e7bbe674b132629682132cdafc3f4605e0d",
       "verification_grade": "A",
       "issue_id": null,
       "primary_source_validation": "pending"
@@ -55663,7 +55663,7 @@
       "published_at": "2026-12-16T20:00:00Z",
       "modified_at": "2026-12-16T20:00:00Z",
       "discovered_at": "2026-12-16T22:58:41.123999Z",
-      "last_checked_at": "2026-12-17T00:34:56.949120Z",
+      "last_checked_at": "2026-12-17T00:50:59.909600Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -55683,7 +55683,7 @@
       "published_at": "2026-12-16T20:00:00Z",
       "modified_at": "2026-12-16T20:00:00Z",
       "discovered_at": "2026-12-16T22:58:39.100290Z",
-      "last_checked_at": "2026-12-17T00:34:54.954314Z",
+      "last_checked_at": "2026-12-17T00:50:57.896845Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -55703,7 +55703,7 @@
       "published_at": "2026-12-16T20:00:01Z",
       "modified_at": "2026-12-16T23:57:54Z",
       "discovered_at": "2026-12-16T22:58:29.117584Z",
-      "last_checked_at": "2026-12-17T00:34:44.965214Z",
+      "last_checked_at": "2026-12-17T00:50:47.909862Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -55723,7 +55723,7 @@
       "published_at": "2026-12-16T20:00:01Z",
       "modified_at": "2026-12-16T20:00:01Z",
       "discovered_at": "2026-12-16T22:58:27.057788Z",
-      "last_checked_at": "2026-12-17T00:34:42.916534Z",
+      "last_checked_at": "2026-12-17T00:50:45.901604Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -55743,7 +55743,7 @@
       "published_at": "2026-12-16T20:00:01Z",
       "modified_at": "2026-12-16T20:00:01Z",
       "discovered_at": "2026-12-16T22:58:25.046039Z",
-      "last_checked_at": "2026-12-17T00:34:40.981990Z",
+      "last_checked_at": "2026-12-17T00:50:43.980087Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -55763,7 +55763,7 @@
       "published_at": "2026-12-16T20:00:01Z",
       "modified_at": "2026-12-16T20:00:01Z",
       "discovered_at": "2026-12-16T22:58:23.107125Z",
-      "last_checked_at": "2026-12-17T00:34:38.903392Z",
+      "last_checked_at": "2026-12-17T00:50:42.839066Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -55783,7 +55783,7 @@
       "published_at": "2026-12-16T20:00:01Z",
       "modified_at": "2026-12-17T00:33:36Z",
       "discovered_at": "2026-12-16T22:58:21.144449Z",
-      "last_checked_at": "2026-12-17T00:34:36.958308Z",
+      "last_checked_at": "2026-12-17T00:50:40.104073Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -55803,7 +55803,7 @@
       "published_at": "2026-12-16T20:00:02Z",
       "modified_at": "2026-12-16T20:00:02Z",
       "discovered_at": "2026-12-16T22:58:19.120085Z",
-      "last_checked_at": "2026-12-17T00:34:34.953673Z",
+      "last_checked_at": "2026-12-17T00:50:37.938238Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -55823,7 +55823,7 @@
       "published_at": "2026-12-16T20:00:02Z",
       "modified_at": "2026-12-16T20:00:02Z",
       "discovered_at": "2026-12-16T22:58:17.048796Z",
-      "last_checked_at": "2026-12-17T00:34:32.954459Z",
+      "last_checked_at": "2026-12-17T00:50:35.918249Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -55843,7 +55843,7 @@
       "published_at": "2026-12-16T20:00:03Z",
       "modified_at": "2026-12-16T20:00:03Z",
       "discovered_at": "2026-12-16T22:58:15.106535Z",
-      "last_checked_at": "2026-12-17T00:34:30.959055Z",
+      "last_checked_at": "2026-12-17T00:50:33.897436Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -55863,7 +55863,7 @@
       "published_at": "2026-12-16T20:00:03Z",
       "modified_at": "2026-12-16T20:00:03Z",
       "discovered_at": "2026-12-16T22:58:13.104679Z",
-      "last_checked_at": "2026-12-17T00:34:29.653331Z",
+      "last_checked_at": "2026-12-17T00:50:31.892420Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -55883,7 +55883,7 @@
       "published_at": "2026-12-16T20:00:03Z",
       "modified_at": "2026-12-16T20:00:03Z",
       "discovered_at": "2026-12-16T22:58:11.045311Z",
-      "last_checked_at": "2026-12-17T00:34:26.905727Z",
+      "last_checked_at": "2026-12-17T00:50:29.917346Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -55903,7 +55903,7 @@
       "published_at": "2026-12-16T20:00:03Z",
       "modified_at": "2026-12-16T20:00:03Z",
       "discovered_at": "2026-12-16T22:58:09.088448Z",
-      "last_checked_at": "2026-12-17T00:34:24.982134Z",
+      "last_checked_at": "2026-12-17T00:50:27.921600Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -55943,7 +55943,7 @@
       "published_at": "2026-12-16T20:12:00Z",
       "modified_at": "2026-12-16T21:57:00Z",
       "discovered_at": "2026-12-16T22:57:40.657889Z",
-      "last_checked_at": "2026-12-17T00:34:02.533140Z",
+      "last_checked_at": "2026-12-17T00:49:54.919013Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=1",
@@ -55964,7 +55964,7 @@
       "published_at": "2026-12-16T20:21:30Z",
       "modified_at": "2026-12-16T20:22:19Z",
       "discovered_at": "2026-12-16T22:58:07.119046Z",
-      "last_checked_at": "2026-12-17T00:34:22.954333Z",
+      "last_checked_at": "2026-12-17T00:50:25.880054Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -55984,7 +55984,7 @@
       "published_at": "2026-12-16T20:30:00Z",
       "modified_at": "2026-12-16T20:30:00Z",
       "discovered_at": "2026-12-16T22:58:05.131695Z",
-      "last_checked_at": "2026-12-17T00:34:20.980171Z",
+      "last_checked_at": "2026-12-17T00:50:23.911652Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -56004,7 +56004,7 @@
       "published_at": "2026-12-16T20:30:00Z",
       "modified_at": "2026-12-16T20:30:00Z",
       "discovered_at": "2026-12-16T22:58:03.125854Z",
-      "last_checked_at": "2026-12-17T00:34:18.957115Z",
+      "last_checked_at": "2026-12-17T00:50:22.875675Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -56024,7 +56024,7 @@
       "published_at": "2026-12-16T20:30:00Z",
       "modified_at": "2026-12-16T20:30:00Z",
       "discovered_at": "2026-12-16T22:58:02.003935Z",
-      "last_checked_at": "2026-12-17T00:34:16.953601Z",
+      "last_checked_at": "2026-12-17T00:50:19.881277Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -56044,7 +56044,7 @@
       "published_at": "2026-12-16T20:30:00Z",
       "modified_at": "2026-12-16T20:30:00Z",
       "discovered_at": "2026-12-16T22:57:59.124025Z",
-      "last_checked_at": "2026-12-17T00:34:14.951564Z",
+      "last_checked_at": "2026-12-17T00:50:17.905072Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -56064,7 +56064,7 @@
       "published_at": "2026-12-16T20:30:00Z",
       "modified_at": "2026-12-16T20:30:00Z",
       "discovered_at": "2026-12-16T22:57:57.145009Z",
-      "last_checked_at": "2026-12-17T00:34:12.962196Z",
+      "last_checked_at": "2026-12-17T00:50:15.922939Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -56084,7 +56084,7 @@
       "published_at": "2026-12-16T20:30:00Z",
       "modified_at": "2026-12-16T20:30:00Z",
       "discovered_at": "2026-12-16T22:57:55.043317Z",
-      "last_checked_at": "2026-12-17T00:34:10.948090Z",
+      "last_checked_at": "2026-12-17T00:50:13.907009Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -56104,7 +56104,7 @@
       "published_at": "2026-12-16T20:30:00Z",
       "modified_at": "2026-12-16T20:30:00Z",
       "discovered_at": "2026-12-16T22:57:53.088040Z",
-      "last_checked_at": "2026-12-17T00:34:08.951752Z",
+      "last_checked_at": "2026-12-17T00:50:11.873692Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -56124,7 +56124,7 @@
       "published_at": "2026-12-16T20:33:22Z",
       "modified_at": "2026-12-17T00:24:41Z",
       "discovered_at": "2026-12-16T22:57:51.037800Z",
-      "last_checked_at": "2026-12-17T00:34:07.016143Z",
+      "last_checked_at": "2026-12-17T00:50:09.909480Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -56144,7 +56144,7 @@
       "published_at": "2026-12-16T20:55:39Z",
       "modified_at": "2026-12-17T00:11:39Z",
       "discovered_at": "2026-12-16T22:57:49.088056Z",
-      "last_checked_at": "2026-12-17T00:34:04.971430Z",
+      "last_checked_at": "2026-12-17T00:50:07.885465Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -56162,15 +56162,15 @@
       "outlet": "joongang",
       "reporter": "유지혜",
       "published_at": "2026-12-16T20:59:56Z",
-      "modified_at": "2026-12-16T21:11:03Z",
+      "modified_at": "2026-12-17T00:48:43Z",
       "discovered_at": "2026-12-16T22:57:47.069904Z",
-      "last_checked_at": "2026-12-17T00:34:02.960976Z",
+      "last_checked_at": "2026-12-17T00:50:05.907319Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
       ],
       "full_body_status": "fetched",
-      "body_hash": "1b2329198788dcf2efc9b1d2f70123fcbcc3dbc75473301c92b5fad194d8a228",
+      "body_hash": "12bd7f1ec2b93883eaa5c60b89c8f5c263717ac02dd7b24248f46164f05d90c6",
       "verification_grade": "A",
       "issue_id": null,
       "primary_source_validation": "pending"
@@ -56184,7 +56184,7 @@
       "published_at": "2026-12-16T21:00:00Z",
       "modified_at": "2026-12-16T22:33:00Z",
       "discovered_at": "2026-12-16T22:57:38.793183Z",
-      "last_checked_at": "2026-12-17T00:34:00.740584Z",
+      "last_checked_at": "2026-12-17T00:49:53.167212Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=1",
@@ -56205,7 +56205,7 @@
       "published_at": "2026-12-16T21:00:00Z",
       "modified_at": "2026-12-16T22:40:00Z",
       "discovered_at": "2026-12-16T22:57:36.870399Z",
-      "last_checked_at": "2026-12-17T00:33:58.769163Z",
+      "last_checked_at": "2026-12-17T00:49:51.091281Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=1",
@@ -56226,7 +56226,7 @@
       "published_at": "2026-12-16T21:00:00Z",
       "modified_at": "2026-12-16T21:00:00Z",
       "discovered_at": "2026-12-16T22:57:45.114449Z",
-      "last_checked_at": "2026-12-17T00:34:00.988315Z",
+      "last_checked_at": "2026-12-17T00:50:03.997563Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -56246,7 +56246,7 @@
       "published_at": "2026-12-16T21:00:00Z",
       "modified_at": "2026-12-16T21:00:00Z",
       "discovered_at": "2026-12-16T22:57:43.258953Z",
-      "last_checked_at": "2026-12-17T00:33:58.957421Z",
+      "last_checked_at": "2026-12-17T00:50:01.935302Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -56266,7 +56266,7 @@
       "published_at": "2026-12-16T21:00:00Z",
       "modified_at": "2026-12-16T21:00:00Z",
       "discovered_at": "2026-12-16T22:57:41.227049Z",
-      "last_checked_at": "2026-12-17T00:33:57.054261Z",
+      "last_checked_at": "2026-12-17T00:49:59.916799Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -56286,7 +56286,7 @@
       "published_at": "2026-12-16T21:00:00Z",
       "modified_at": "2026-12-16T21:00:00Z",
       "discovered_at": "2026-12-16T22:57:40.042253Z",
-      "last_checked_at": "2026-12-17T00:33:55.136541Z",
+      "last_checked_at": "2026-12-17T00:49:57.926140Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -56306,7 +56306,7 @@
       "published_at": "2026-12-16T21:00:00Z",
       "modified_at": "2026-12-16T21:00:00Z",
       "discovered_at": "2026-12-16T22:57:37.231470Z",
-      "last_checked_at": "2026-12-17T00:33:53.165731Z",
+      "last_checked_at": "2026-12-17T00:49:55.354780Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -56326,7 +56326,7 @@
       "published_at": "2026-12-16T21:00:00Z",
       "modified_at": "2026-12-16T21:00:00Z",
       "discovered_at": "2026-12-16T22:57:35.165957Z",
-      "last_checked_at": "2026-12-17T00:33:51.091766Z",
+      "last_checked_at": "2026-12-17T00:49:53.283201Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -56346,7 +56346,7 @@
       "published_at": "2026-12-16T21:00:00Z",
       "modified_at": "2026-12-16T21:32:00Z",
       "discovered_at": "2026-12-16T22:57:57.746232Z",
-      "last_checked_at": "2026-12-17T00:34:15.587268Z",
+      "last_checked_at": "2026-12-17T00:50:12.841672Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
@@ -56365,7 +56365,7 @@
       "published_at": "2026-12-16T21:00:00Z",
       "modified_at": "2026-12-16T21:01:00Z",
       "discovered_at": "2026-12-16T22:57:55.546773Z",
-      "last_checked_at": "2026-12-17T00:34:12.626484Z",
+      "last_checked_at": "2026-12-17T00:50:10.796958Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
@@ -56384,7 +56384,7 @@
       "published_at": "2026-12-16T21:00:00Z",
       "modified_at": "2026-12-16T21:57:00Z",
       "discovered_at": "2026-12-16T22:57:53.612072Z",
-      "last_checked_at": "2026-12-17T00:34:10.631141Z",
+      "last_checked_at": "2026-12-17T00:50:07.629726Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
@@ -56403,7 +56403,7 @@
       "published_at": "2026-12-16T21:00:00Z",
       "modified_at": "2026-12-16T23:19:00Z",
       "discovered_at": "2026-12-16T22:57:51.531273Z",
-      "last_checked_at": "2026-12-17T00:34:09.586797Z",
+      "last_checked_at": "2026-12-17T00:50:06.648816Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
@@ -56422,7 +56422,7 @@
       "published_at": "2026-12-16T21:00:00Z",
       "modified_at": "2026-12-17T00:04:00Z",
       "discovered_at": "2026-12-16T22:57:49.540914Z",
-      "last_checked_at": "2026-12-17T00:34:07.874190Z",
+      "last_checked_at": "2026-12-17T00:50:04.745303Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
@@ -56441,7 +56441,7 @@
       "published_at": "2026-12-16T21:00:00Z",
       "modified_at": "2026-12-16T21:03:00Z",
       "discovered_at": "2026-12-16T22:57:47.545952Z",
-      "last_checked_at": "2026-12-17T00:34:06.293304Z",
+      "last_checked_at": "2026-12-17T00:50:03.083718Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
@@ -56460,7 +56460,7 @@
       "published_at": "2026-12-16T21:00:00Z",
       "modified_at": "2026-12-17T00:21:00Z",
       "discovered_at": "2026-12-16T22:57:45.567223Z",
-      "last_checked_at": "2026-12-17T00:34:03.722543Z",
+      "last_checked_at": "2026-12-17T00:50:00.912951Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
@@ -56477,9 +56477,9 @@
       "outlet": "khan",
       "reporter": "심윤지, 강한들",
       "published_at": "2026-12-16T21:00:00Z",
-      "modified_at": "2026-12-16T21:04:00Z",
+      "modified_at": "2026-12-17T00:46:00Z",
       "discovered_at": "2026-12-16T22:57:43.528979Z",
-      "last_checked_at": "2026-12-17T00:34:01.376577Z",
+      "last_checked_at": "2026-12-17T00:49:58.851732Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
@@ -56498,7 +56498,7 @@
       "published_at": "2026-12-16T21:00:00Z",
       "modified_at": "2026-12-16T21:05:00Z",
       "discovered_at": "2026-12-16T22:57:41.605493Z",
-      "last_checked_at": "2026-12-17T00:33:59.710479Z",
+      "last_checked_at": "2026-12-17T00:49:57.462150Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
@@ -56517,7 +56517,7 @@
       "published_at": "2026-12-16T21:00:00Z",
       "modified_at": "2026-12-16T21:05:00Z",
       "discovered_at": "2026-12-16T22:57:40.161961Z",
-      "last_checked_at": "2026-12-17T00:33:57.526957Z",
+      "last_checked_at": "2026-12-17T00:49:54.349858Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
@@ -56556,7 +56556,7 @@
       "published_at": "2026-12-16T21:09:00Z",
       "modified_at": "2026-12-16T21:19:00Z",
       "discovered_at": "2026-12-16T22:57:37.575283Z",
-      "last_checked_at": "2026-12-17T00:33:55.446524Z",
+      "last_checked_at": "2026-12-17T00:49:52.301450Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
@@ -56575,7 +56575,7 @@
       "published_at": "2026-12-16T21:13:00Z",
       "modified_at": "2026-12-16T22:29:00Z",
       "discovered_at": "2026-12-16T22:57:34.660094Z",
-      "last_checked_at": "2026-12-17T00:33:56.675034Z",
+      "last_checked_at": "2026-12-17T00:49:49.184803Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=1",
@@ -56596,7 +56596,7 @@
       "published_at": "2026-12-16T21:21:40Z",
       "modified_at": "2026-12-17T00:07:07Z",
       "discovered_at": "2026-12-16T22:57:33.166411Z",
-      "last_checked_at": "2026-12-17T00:33:49.191615Z",
+      "last_checked_at": "2026-12-17T00:49:51.315283Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -56616,7 +56616,7 @@
       "published_at": "2026-12-16T21:27:00Z",
       "modified_at": "2026-12-16T22:26:00Z",
       "discovered_at": "2026-12-16T22:57:32.789745Z",
-      "last_checked_at": "2026-12-17T00:33:54.664768Z",
+      "last_checked_at": "2026-12-17T00:49:47.201060Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=1"
@@ -56636,14 +56636,14 @@
       "published_at": "2026-12-16T21:28:00Z",
       "modified_at": "2026-12-16T22:07:00Z",
       "discovered_at": "2026-12-16T22:57:30.662529Z",
-      "last_checked_at": "2026-12-17T00:33:52.667579Z",
+      "last_checked_at": "2026-12-17T00:49:44.917532Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=1"
       ],
-      "full_body_status": "http_error",
-      "body_hash": null,
-      "verification_grade": "D",
+      "full_body_status": "fetched",
+      "body_hash": "62c1f6a66dbd3251fad2581c84ec72426a1cc21e3ad2020c5db68b5b91988417",
+      "verification_grade": "A",
       "issue_id": null,
       "primary_source_validation": "pending"
     },
@@ -56656,7 +56656,7 @@
       "published_at": "2026-12-16T21:30:03Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:53.526068Z",
-      "last_checked_at": "2026-12-17T00:35:13.531556Z",
+      "last_checked_at": "2026-12-17T00:51:09.685531Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -56675,7 +56675,7 @@
       "published_at": "2026-12-16T21:30:03Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:51.761048Z",
-      "last_checked_at": "2026-12-17T00:35:11.362548Z",
+      "last_checked_at": "2026-12-17T00:51:07.896749Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -56694,7 +56694,7 @@
       "published_at": "2026-12-16T21:30:03Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:49.651872Z",
-      "last_checked_at": "2026-12-17T00:35:09.389621Z",
+      "last_checked_at": "2026-12-17T00:51:06.862182Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -56713,7 +56713,7 @@
       "published_at": "2026-12-16T21:30:03Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:47.751405Z",
-      "last_checked_at": "2026-12-17T00:35:07.352966Z",
+      "last_checked_at": "2026-12-17T00:51:04.783792Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -56732,7 +56732,7 @@
       "published_at": "2026-12-16T21:30:03Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:45.635007Z",
-      "last_checked_at": "2026-12-17T00:35:05.366640Z",
+      "last_checked_at": "2026-12-17T00:51:01.997768Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -56751,7 +56751,7 @@
       "published_at": "2026-12-16T21:30:03Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:43.715935Z",
-      "last_checked_at": "2026-12-17T00:35:04.216414Z",
+      "last_checked_at": "2026-12-17T00:50:59.691147Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -56770,7 +56770,7 @@
       "published_at": "2026-12-16T21:30:04Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:41.775934Z",
-      "last_checked_at": "2026-12-17T00:35:01.371996Z",
+      "last_checked_at": "2026-12-17T00:50:57.742034Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -56789,7 +56789,7 @@
       "published_at": "2026-12-16T21:30:04Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:39.718166Z",
-      "last_checked_at": "2026-12-17T00:34:59.349058Z",
+      "last_checked_at": "2026-12-17T00:50:56.001825Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -56808,7 +56808,7 @@
       "published_at": "2026-12-16T21:30:04Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:37.786571Z",
-      "last_checked_at": "2026-12-17T00:34:57.344034Z",
+      "last_checked_at": "2026-12-17T00:50:53.747648Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -56827,7 +56827,7 @@
       "published_at": "2026-12-16T21:30:04Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:35.530588Z",
-      "last_checked_at": "2026-12-17T00:34:55.347608Z",
+      "last_checked_at": "2026-12-17T00:50:51.960534Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -56846,7 +56846,7 @@
       "published_at": "2026-12-16T21:30:04Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:33.617654Z",
-      "last_checked_at": "2026-12-17T00:34:53.337662Z",
+      "last_checked_at": "2026-12-17T00:50:49.973027Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -56865,7 +56865,7 @@
       "published_at": "2026-12-16T21:30:04Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:31.639597Z",
-      "last_checked_at": "2026-12-17T00:34:51.285068Z",
+      "last_checked_at": "2026-12-17T00:50:47.691167Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -56884,7 +56884,7 @@
       "published_at": "2026-12-16T21:30:04Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:29.703884Z",
-      "last_checked_at": "2026-12-17T00:34:49.366591Z",
+      "last_checked_at": "2026-12-17T00:50:45.680976Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -56903,7 +56903,7 @@
       "published_at": "2026-12-16T21:30:04Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:28.651428Z",
-      "last_checked_at": "2026-12-17T00:34:48.114790Z",
+      "last_checked_at": "2026-12-17T00:50:43.720140Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -56922,7 +56922,7 @@
       "published_at": "2026-12-16T21:30:04Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:25.531848Z",
-      "last_checked_at": "2026-12-17T00:34:45.375242Z",
+      "last_checked_at": "2026-12-17T00:50:41.699681Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -56941,7 +56941,7 @@
       "published_at": "2026-12-16T21:30:04Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:23.658796Z",
-      "last_checked_at": "2026-12-17T00:34:43.248400Z",
+      "last_checked_at": "2026-12-17T00:50:39.687592Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -56960,7 +56960,7 @@
       "published_at": "2026-12-16T21:30:04Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:21.500793Z",
-      "last_checked_at": "2026-12-17T00:34:41.366350Z",
+      "last_checked_at": "2026-12-17T00:50:37.824332Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -56979,7 +56979,7 @@
       "published_at": "2026-12-16T21:30:05Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:19.729803Z",
-      "last_checked_at": "2026-12-17T00:34:39.338085Z",
+      "last_checked_at": "2026-12-17T00:50:35.837087Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -56998,7 +56998,7 @@
       "published_at": "2026-12-16T21:30:05Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:17.516724Z",
-      "last_checked_at": "2026-12-17T00:34:37.329991Z",
+      "last_checked_at": "2026-12-17T00:50:33.942864Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -57017,7 +57017,7 @@
       "published_at": "2026-12-16T21:30:05Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:15.702743Z",
-      "last_checked_at": "2026-12-17T00:34:35.301603Z",
+      "last_checked_at": "2026-12-17T00:50:31.996517Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -57036,7 +57036,7 @@
       "published_at": "2026-12-16T21:30:05Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:13.600532Z",
-      "last_checked_at": "2026-12-17T00:34:33.295946Z",
+      "last_checked_at": "2026-12-17T00:50:29.735980Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -57055,7 +57055,7 @@
       "published_at": "2026-12-16T21:30:05Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:11.524109Z",
-      "last_checked_at": "2026-12-17T00:34:31.393761Z",
+      "last_checked_at": "2026-12-17T00:50:27.723595Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -57074,7 +57074,7 @@
       "published_at": "2026-12-16T21:30:05Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:09.712311Z",
-      "last_checked_at": "2026-12-17T00:34:29.942498Z",
+      "last_checked_at": "2026-12-17T00:50:25.728208Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -57093,7 +57093,7 @@
       "published_at": "2026-12-16T21:30:05Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:07.509774Z",
-      "last_checked_at": "2026-12-17T00:34:27.340704Z",
+      "last_checked_at": "2026-12-17T00:50:23.784357Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -57112,7 +57112,7 @@
       "published_at": "2026-12-16T21:30:05Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:05.610319Z",
-      "last_checked_at": "2026-12-17T00:34:25.391514Z",
+      "last_checked_at": "2026-12-17T00:50:21.820620Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -57131,7 +57131,7 @@
       "published_at": "2026-12-16T21:30:05Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:58:04.694909Z",
-      "last_checked_at": "2026-12-17T00:34:23.326741Z",
+      "last_checked_at": "2026-12-17T00:50:20.021883Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -57150,7 +57150,7 @@
       "published_at": "2026-12-16T21:30:05Z",
       "modified_at": null,
       "discovered_at": "2026-12-16T22:57:59.830184Z",
-      "last_checked_at": "2026-12-17T00:34:21.183540Z",
+      "last_checked_at": "2026-12-17T00:50:17.692455Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -57169,7 +57169,7 @@
       "published_at": "2026-12-16T21:38:00Z",
       "modified_at": "2026-12-16T21:40:00Z",
       "discovered_at": "2026-12-16T22:57:35.873671Z",
-      "last_checked_at": "2026-12-17T00:33:53.686079Z",
+      "last_checked_at": "2026-12-17T00:49:50.077441Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
@@ -57188,7 +57188,7 @@
       "published_at": "2026-12-16T22:00:00Z",
       "modified_at": "2026-12-16T23:07:00Z",
       "discovered_at": "2026-12-16T22:57:33.546954Z",
-      "last_checked_at": "2026-12-17T00:33:51.473496Z",
+      "last_checked_at": "2026-12-17T00:49:48.346842Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
@@ -57207,7 +57207,7 @@
       "published_at": "2026-12-16T22:02:52Z",
       "modified_at": "2026-12-16T22:08:07Z",
       "discovered_at": "2026-12-16T22:57:31.178216Z",
-      "last_checked_at": "2026-12-17T00:33:47.089576Z",
+      "last_checked_at": "2026-12-17T00:49:49.331452Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -57247,7 +57247,7 @@
       "published_at": "2026-12-16T22:10:15Z",
       "modified_at": "2026-12-17T00:01:57Z",
       "discovered_at": "2026-12-16T22:57:29.170714Z",
-      "last_checked_at": "2026-12-17T00:33:45.832987Z",
+      "last_checked_at": "2026-12-17T00:49:47.266950Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -57267,7 +57267,7 @@
       "published_at": "2026-12-16T22:13:00Z",
       "modified_at": "2026-12-16T23:53:00Z",
       "discovered_at": "2026-12-16T22:57:28.659004Z",
-      "last_checked_at": "2026-12-17T00:33:50.758571Z",
+      "last_checked_at": "2026-12-17T00:49:42.923775Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=1"
@@ -57287,7 +57287,7 @@
       "published_at": "2026-12-16T22:13:00Z",
       "modified_at": "2026-12-16T22:14:00Z",
       "discovered_at": "2026-12-16T22:57:42.903477Z",
-      "last_checked_at": "2026-12-17T00:33:53.181755Z",
+      "last_checked_at": "2026-12-17T00:49:47.199628Z",
       "discovery_route": [
         "official:https://www.ohmynews.com/NWS_Web/View/latestnews.aspx"
       ],
@@ -57306,7 +57306,7 @@
       "published_at": "2026-12-16T22:20:00Z",
       "modified_at": "2026-12-16T22:35:00Z",
       "discovered_at": "2026-12-16T22:57:31.553095Z",
-      "last_checked_at": "2026-12-17T00:33:49.448529Z",
+      "last_checked_at": "2026-12-17T00:49:46.129440Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
@@ -57325,7 +57325,7 @@
       "published_at": "2026-12-16T22:27:00Z",
       "modified_at": "2026-12-16T22:41:00Z",
       "discovered_at": "2026-12-16T22:57:30.040170Z",
-      "last_checked_at": "2026-12-17T00:33:47.587821Z",
+      "last_checked_at": "2026-12-17T00:49:44.223801Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
@@ -57344,7 +57344,7 @@
       "published_at": "2026-12-16T22:28:00Z",
       "modified_at": "2026-12-16T22:28:00Z",
       "discovered_at": "2026-12-16T22:57:27.745994Z",
-      "last_checked_at": "2026-12-17T00:33:45.940082Z",
+      "last_checked_at": "2026-12-17T00:49:42.123924Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
@@ -57363,7 +57363,7 @@
       "published_at": "2026-12-16T22:34:00Z",
       "modified_at": "2026-12-16T22:34:00Z",
       "discovered_at": "2026-12-16T22:57:38.960313Z",
-      "last_checked_at": "2026-12-17T00:33:49.316112Z",
+      "last_checked_at": "2026-12-17T00:49:43.208822Z",
       "discovery_route": [
         "official:https://www.ohmynews.com/NWS_Web/View/latestnews.aspx"
       ],
@@ -57382,7 +57382,7 @@
       "published_at": "2026-12-16T22:35:00Z",
       "modified_at": "2026-12-16T22:36:00Z",
       "discovered_at": "2026-12-16T22:57:34.928851Z",
-      "last_checked_at": "2026-12-17T00:33:45.871333Z",
+      "last_checked_at": "2026-12-17T00:49:39.189631Z",
       "discovery_route": [
         "official:https://www.ohmynews.com/NWS_Web/View/latestnews.aspx"
       ],
@@ -57401,7 +57401,7 @@
       "published_at": "2026-12-16T22:35:13Z",
       "modified_at": "2026-12-16T23:52:35Z",
       "discovered_at": "2026-12-16T22:57:28.085517Z",
-      "last_checked_at": "2026-12-17T00:33:43.102254Z",
+      "last_checked_at": "2026-12-17T00:49:45.338961Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -57421,7 +57421,7 @@
       "published_at": "2026-12-16T22:37:26Z",
       "modified_at": "2026-12-16T22:37:26Z",
       "discovered_at": "2026-12-16T22:57:26.629393Z",
-      "last_checked_at": "2026-12-17T00:33:41.111274Z",
+      "last_checked_at": "2026-12-17T00:49:43.321817Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -57441,7 +57441,7 @@
       "published_at": "2026-12-16T22:38:00Z",
       "modified_at": "2026-12-16T22:38:00Z",
       "discovered_at": "2026-12-16T22:57:31.060502Z",
-      "last_checked_at": "2026-12-17T00:33:41.635301Z",
+      "last_checked_at": "2026-12-17T00:49:35.200338Z",
       "discovery_route": [
         "official:https://www.ohmynews.com/NWS_Web/View/latestnews.aspx"
       ],
@@ -57460,7 +57460,7 @@
       "published_at": "2026-12-16T22:43:00Z",
       "modified_at": "2026-12-16T22:43:00Z",
       "discovered_at": "2026-12-16T22:57:27.374986Z",
-      "last_checked_at": "2026-12-17T00:33:37.570619Z",
+      "last_checked_at": "2026-12-17T00:49:30.926918Z",
       "discovery_route": [
         "official:https://www.ohmynews.com/NWS_Web/View/latestnews.aspx"
       ],
@@ -57479,7 +57479,7 @@
       "published_at": "2026-12-16T22:43:00Z",
       "modified_at": "2026-12-16T22:43:00Z",
       "discovered_at": "2026-12-16T22:57:26.623016Z",
-      "last_checked_at": "2026-12-17T00:33:35.017341Z",
+      "last_checked_at": "2026-12-17T00:49:28.938289Z",
       "discovery_route": [
         "official:https://www.ohmynews.com/NWS_Web/View/latestnews.aspx"
       ],
@@ -57498,7 +57498,7 @@
       "published_at": "2026-12-16T22:43:07Z",
       "modified_at": "2026-12-16T23:53:05Z",
       "discovered_at": "2026-12-16T22:57:13.039539Z",
-      "last_checked_at": "2026-12-17T00:33:39.052709Z",
+      "last_checked_at": "2026-12-17T00:49:41.337145Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -57518,7 +57518,7 @@
       "published_at": "2026-12-16T22:46:00Z",
       "modified_at": "2026-12-16T22:46:00Z",
       "discovered_at": "2026-12-16T22:57:26.627572Z",
-      "last_checked_at": "2026-12-17T00:33:43.416007Z",
+      "last_checked_at": "2026-12-17T00:49:40.054806Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
@@ -57537,7 +57537,7 @@
       "published_at": "2026-12-16T22:47:00Z",
       "modified_at": "2026-12-16T22:47:00Z",
       "discovered_at": "2026-12-16T22:57:11.316649Z",
-      "last_checked_at": "2026-12-17T00:33:41.588815Z",
+      "last_checked_at": "2026-12-17T00:49:38.085531Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
@@ -57556,7 +57556,7 @@
       "published_at": "2026-12-16T22:48:00Z",
       "modified_at": "2026-12-16T22:55:00Z",
       "discovered_at": "2026-12-16T22:57:26.874562Z",
-      "last_checked_at": "2026-12-17T00:33:48.711217Z",
+      "last_checked_at": "2026-12-17T00:49:41.095004Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=1"
@@ -57576,7 +57576,7 @@
       "published_at": "2026-12-16T22:50:00Z",
       "modified_at": "2026-12-16T22:50:00Z",
       "discovered_at": "2026-12-16T22:57:11.090794Z",
-      "last_checked_at": "2026-12-17T00:33:33.019061Z",
+      "last_checked_at": "2026-12-17T00:49:26.925253Z",
       "discovery_route": [
         "official:https://www.ohmynews.com/NWS_Web/View/latestnews.aspx"
       ],
@@ -57595,7 +57595,7 @@
       "published_at": "2026-12-16T23:01:00Z",
       "modified_at": "2026-12-16T23:12:00Z",
       "discovered_at": "2026-12-16T23:07:43.939887Z",
-      "last_checked_at": "2026-12-17T00:33:46.668643Z",
+      "last_checked_at": "2026-12-17T00:49:38.919064Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=1"
@@ -57635,7 +57635,7 @@
       "published_at": "2026-12-16T23:09:00Z",
       "modified_at": "2026-12-16T23:09:00Z",
       "discovered_at": "2026-12-17T00:33:39.365745Z",
-      "last_checked_at": "2026-12-17T00:33:39.365745Z",
+      "last_checked_at": "2026-12-17T00:49:36.223542Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
@@ -57654,7 +57654,7 @@
       "published_at": "2026-12-16T23:11:00Z",
       "modified_at": "2026-12-16T23:11:00Z",
       "discovered_at": "2026-12-17T00:33:37.098540Z",
-      "last_checked_at": "2026-12-17T00:33:37.098540Z",
+      "last_checked_at": "2026-12-17T00:49:39.308023Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -57674,7 +57674,7 @@
       "published_at": "2026-12-16T23:12:42Z",
       "modified_at": "2026-12-17T00:07:48Z",
       "discovered_at": "2026-12-17T00:33:35.073470Z",
-      "last_checked_at": "2026-12-17T00:33:35.073470Z",
+      "last_checked_at": "2026-12-17T00:49:37.341253Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -57694,7 +57694,7 @@
       "published_at": "2026-12-16T23:17:00Z",
       "modified_at": "2026-12-16T23:27:00Z",
       "discovered_at": "2026-12-17T00:33:44.704976Z",
-      "last_checked_at": "2026-12-17T00:33:44.704976Z",
+      "last_checked_at": "2026-12-17T00:49:36.917008Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=1"
@@ -57714,7 +57714,7 @@
       "published_at": "2026-12-16T23:17:00Z",
       "modified_at": "2026-12-16T23:17:00Z",
       "discovered_at": "2026-12-17T00:33:31.147606Z",
-      "last_checked_at": "2026-12-17T00:33:31.147606Z",
+      "last_checked_at": "2026-12-17T00:49:25.261390Z",
       "discovery_route": [
         "official:https://www.ohmynews.com/NWS_Web/View/latestnews.aspx"
       ],
@@ -57733,7 +57733,7 @@
       "published_at": "2026-12-16T23:18:00Z",
       "modified_at": "2026-12-16T23:18:00Z",
       "discovered_at": "2026-12-17T00:33:37.717932Z",
-      "last_checked_at": "2026-12-17T00:33:37.717932Z",
+      "last_checked_at": "2026-12-17T00:49:34.900715Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
@@ -57772,7 +57772,7 @@
       "published_at": "2026-12-16T23:38:00Z",
       "modified_at": "2026-12-16T23:45:00Z",
       "discovered_at": "2026-12-17T00:33:42.686408Z",
-      "last_checked_at": "2026-12-17T00:33:42.686408Z",
+      "last_checked_at": "2026-12-17T00:49:34.922883Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=1"
@@ -57792,7 +57792,7 @@
       "published_at": "2026-12-16T23:43:00Z",
       "modified_at": "2026-12-16T23:43:00Z",
       "discovered_at": "2026-12-17T00:33:35.391436Z",
-      "last_checked_at": "2026-12-17T00:33:35.391436Z",
+      "last_checked_at": "2026-12-17T00:49:31.806878Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
@@ -57811,7 +57811,7 @@
       "published_at": "2026-12-16T23:44:00Z",
       "modified_at": "2026-12-16T23:51:00Z",
       "discovered_at": "2026-12-17T00:33:40.665350Z",
-      "last_checked_at": "2026-12-17T00:33:40.665350Z",
+      "last_checked_at": "2026-12-17T00:49:32.904299Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=1"
@@ -57851,7 +57851,7 @@
       "published_at": "2026-12-16T23:49:00Z",
       "modified_at": "2026-12-16T23:49:00Z",
       "discovered_at": "2026-12-17T00:33:33.398421Z",
-      "last_checked_at": "2026-12-17T00:33:33.398421Z",
+      "last_checked_at": "2026-12-17T00:49:29.988616Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
@@ -57910,7 +57910,7 @@
       "published_at": "2026-12-16T23:52:00Z",
       "modified_at": "2026-12-16T23:52:00Z",
       "discovered_at": "2026-12-17T00:33:31.405590Z",
-      "last_checked_at": "2026-12-17T00:33:31.405590Z",
+      "last_checked_at": "2026-12-17T00:49:27.726573Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
@@ -57969,7 +57969,7 @@
       "published_at": "2026-12-16T23:55:00Z",
       "modified_at": null,
       "discovered_at": "2026-12-17T00:34:32.798468Z",
-      "last_checked_at": "2026-12-17T00:34:32.798468Z",
+      "last_checked_at": "2026-12-17T00:50:26.059605Z",
       "discovery_route": [
         "official:https://www.ablenews.co.kr/sitemap.xml",
         "official:https://www.ablenews.co.kr/news/articleList.html?view_type=sm"
@@ -58009,7 +58009,7 @@
       "published_at": "2026-12-16T23:59:00Z",
       "modified_at": "2026-12-16T23:59:00Z",
       "discovered_at": "2026-12-17T00:33:29.406966Z",
-      "last_checked_at": "2026-12-17T00:33:29.406966Z",
+      "last_checked_at": "2026-12-17T00:49:26.301342Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
@@ -58028,7 +58028,7 @@
       "published_at": "2026-12-16T23:59:12Z",
       "modified_at": "2026-12-17T00:09:29Z",
       "discovered_at": "2026-12-17T00:33:33.095267Z",
-      "last_checked_at": "2026-12-17T00:33:33.095267Z",
+      "last_checked_at": "2026-12-17T00:49:35.273160Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -58048,7 +58048,7 @@
       "published_at": "2026-12-17T00:00:00Z",
       "modified_at": null,
       "discovered_at": "2026-12-17T00:34:52.591032Z",
-      "last_checked_at": "2026-12-17T00:34:52.591032Z",
+      "last_checked_at": "2026-12-17T00:50:45.928399Z",
       "discovery_route": [
         "official:https://www.ablenews.co.kr/news/articleList.html?view_type=sm"
       ],
@@ -58067,7 +58067,7 @@
       "published_at": "2026-12-17T00:00:00Z",
       "modified_at": null,
       "discovered_at": "2026-12-17T00:34:50.588273Z",
-      "last_checked_at": "2026-12-17T00:34:50.588273Z",
+      "last_checked_at": "2026-12-17T00:50:43.880404Z",
       "discovery_route": [
         "official:https://www.ablenews.co.kr/news/articleList.html?view_type=sm"
       ],
@@ -58086,7 +58086,7 @@
       "published_at": "2026-12-17T00:00:00Z",
       "modified_at": null,
       "discovered_at": "2026-12-17T00:34:48.602762Z",
-      "last_checked_at": "2026-12-17T00:34:48.602762Z",
+      "last_checked_at": "2026-12-17T00:50:42.787769Z",
       "discovery_route": [
         "official:https://www.ablenews.co.kr/news/articleList.html?view_type=sm"
       ],
@@ -58105,7 +58105,7 @@
       "published_at": "2026-12-17T00:00:00Z",
       "modified_at": null,
       "discovered_at": "2026-12-17T00:34:46.591422Z",
-      "last_checked_at": "2026-12-17T00:34:46.591422Z",
+      "last_checked_at": "2026-12-17T00:50:39.842681Z",
       "discovery_route": [
         "official:https://www.ablenews.co.kr/news/articleList.html?view_type=sm"
       ],
@@ -58124,7 +58124,7 @@
       "published_at": "2026-12-17T00:00:00Z",
       "modified_at": "2026-12-17T00:14:00Z",
       "discovered_at": "2026-12-17T00:33:38.666883Z",
-      "last_checked_at": "2026-12-17T00:33:38.666883Z",
+      "last_checked_at": "2026-12-17T00:49:30.656321Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=1"
@@ -58144,7 +58144,7 @@
       "published_at": "2026-12-17T00:00:00Z",
       "modified_at": "2026-12-17T00:00:00Z",
       "discovered_at": "2026-12-17T00:33:30.274001Z",
-      "last_checked_at": "2026-12-17T00:33:30.274001Z",
+      "last_checked_at": "2026-12-17T00:49:22.919321Z",
       "discovery_route": [
         "official:https://www.ohmynews.com/NWS_Web/View/latestnews.aspx"
       ],
@@ -58163,7 +58163,7 @@
       "published_at": "2026-12-17T00:02:00Z",
       "modified_at": "2026-12-17T00:02:00Z",
       "discovered_at": "2026-12-17T00:33:25.206869Z",
-      "last_checked_at": "2026-12-17T00:33:25.206869Z",
+      "last_checked_at": "2026-12-17T00:49:19.510196Z",
       "discovery_route": [
         "official:https://www.ohmynews.com/NWS_Web/View/latestnews.aspx"
       ],
@@ -58182,7 +58182,7 @@
       "published_at": "2026-12-17T00:03:00Z",
       "modified_at": "2026-12-17T00:14:00Z",
       "discovered_at": "2026-12-17T00:33:36.829853Z",
-      "last_checked_at": "2026-12-17T00:33:36.829853Z",
+      "last_checked_at": "2026-12-17T00:49:28.833517Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=1"
@@ -58202,7 +58202,7 @@
       "published_at": "2026-12-17T00:04:38Z",
       "modified_at": "2026-12-17T00:08:18Z",
       "discovered_at": "2026-12-17T00:33:31.095297Z",
-      "last_checked_at": "2026-12-17T00:33:31.095297Z",
+      "last_checked_at": "2026-12-17T00:49:33.015942Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -58222,7 +58222,7 @@
       "published_at": "2026-12-17T00:05:00Z",
       "modified_at": null,
       "discovered_at": "2026-12-17T00:34:44.567758Z",
-      "last_checked_at": "2026-12-17T00:34:44.567758Z",
+      "last_checked_at": "2026-12-17T00:50:37.888236Z",
       "discovery_route": [
         "official:https://www.ablenews.co.kr/news/articleList.html?view_type=sm"
       ],
@@ -58241,7 +58241,7 @@
       "published_at": "2026-12-17T00:05:00Z",
       "modified_at": null,
       "discovered_at": "2026-12-17T00:34:42.587816Z",
-      "last_checked_at": "2026-12-17T00:34:42.587816Z",
+      "last_checked_at": "2026-12-17T00:50:35.920021Z",
       "discovery_route": [
         "official:https://www.ablenews.co.kr/news/articleList.html?view_type=sm"
       ],
@@ -58260,7 +58260,7 @@
       "published_at": "2026-12-17T00:06:00Z",
       "modified_at": null,
       "discovered_at": "2026-12-17T00:34:40.569026Z",
-      "last_checked_at": "2026-12-17T00:34:40.569026Z",
+      "last_checked_at": "2026-12-17T00:50:33.840006Z",
       "discovery_route": [
         "official:https://www.ablenews.co.kr/news/articleList.html?view_type=sm"
       ],
@@ -58339,7 +58339,7 @@
       "published_at": "2026-12-17T00:08:43Z",
       "modified_at": "2026-12-17T00:08:43Z",
       "discovered_at": "2026-12-17T00:33:29.105860Z",
-      "last_checked_at": "2026-12-17T00:33:29.105860Z",
+      "last_checked_at": "2026-12-17T00:49:31.018276Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -58359,7 +58359,7 @@
       "published_at": "2026-12-17T00:08:43Z",
       "modified_at": "2026-12-17T00:08:43Z",
       "discovered_at": "2026-12-17T00:33:27.048465Z",
-      "last_checked_at": "2026-12-17T00:33:27.048465Z",
+      "last_checked_at": "2026-12-17T00:49:29.015968Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -58379,7 +58379,7 @@
       "published_at": "2026-12-17T00:09:00Z",
       "modified_at": null,
       "discovered_at": "2026-12-17T00:34:38.586719Z",
-      "last_checked_at": "2026-12-17T00:34:38.586719Z",
+      "last_checked_at": "2026-12-17T00:50:31.840726Z",
       "discovery_route": [
         "official:https://www.ablenews.co.kr/news/articleList.html?view_type=sm"
       ],
@@ -58438,7 +58438,7 @@
       "published_at": "2026-12-17T00:13:00Z",
       "modified_at": "2026-12-17T00:16:00Z",
       "discovered_at": "2026-12-17T00:33:34.534901Z",
-      "last_checked_at": "2026-12-17T00:33:34.534901Z",
+      "last_checked_at": "2026-12-17T00:49:26.671224Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=1"
@@ -58458,7 +58458,7 @@
       "published_at": "2026-12-17T00:14:20Z",
       "modified_at": "2026-12-17T00:15:40Z",
       "discovered_at": "2026-12-17T00:33:26.253156Z",
-      "last_checked_at": "2026-12-17T00:33:26.253156Z",
+      "last_checked_at": "2026-12-17T00:49:27.108692Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -58478,7 +58478,7 @@
       "published_at": "2026-12-17T00:15:00Z",
       "modified_at": "2026-12-17T00:16:00Z",
       "discovered_at": "2026-12-17T00:33:32.658729Z",
-      "last_checked_at": "2026-12-17T00:33:32.658729Z",
+      "last_checked_at": "2026-12-17T00:49:25.026612Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=1"
@@ -58498,7 +58498,7 @@
       "published_at": "2026-12-17T00:16:00Z",
       "modified_at": "2026-12-17T00:16:00Z",
       "discovered_at": "2026-12-17T00:33:27.389803Z",
-      "last_checked_at": "2026-12-17T00:33:27.389803Z",
+      "last_checked_at": "2026-12-17T00:49:24.181368Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
@@ -58517,7 +58517,7 @@
       "published_at": "2026-12-17T00:16:00Z",
       "modified_at": "2026-12-17T00:16:01Z",
       "discovered_at": "2026-12-17T00:33:25.496997Z",
-      "last_checked_at": "2026-12-17T00:33:25.496997Z",
+      "last_checked_at": "2026-12-17T00:49:22.366496Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
@@ -58536,7 +58536,7 @@
       "published_at": "2026-12-17T00:17:00Z",
       "modified_at": "2026-12-17T00:17:00Z",
       "discovered_at": "2026-12-17T00:33:24.493109Z",
-      "last_checked_at": "2026-12-17T00:33:24.493109Z",
+      "last_checked_at": "2026-12-17T00:49:20.071524Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
@@ -58555,7 +58555,7 @@
       "published_at": "2026-12-17T00:17:00Z",
       "modified_at": "2026-12-17T00:17:00Z",
       "discovered_at": "2026-12-17T00:33:24.500152Z",
-      "last_checked_at": "2026-12-17T00:33:24.500152Z",
+      "last_checked_at": "2026-12-17T00:49:18.624625Z",
       "discovery_route": [
         "official:https://www.ohmynews.com/NWS_Web/View/latestnews.aspx"
       ],
@@ -58608,20 +58608,20 @@
     {
       "candidate_id": "21ebb173fccd424fbc243d9e08c4deecee9ec0b6e3a34669938e927c47ce0df1",
       "canonical_url": "https://www.hani.co.kr/arti/politics/politics_general/1292392.html",
-      "title": "김민석 “조희대 탄핵, 분위기 형성 차원 아냐” 정청래 발언 반박",
+      "title": "김민석, 정청래 겨냥 “조희대 탄핵은 분위기 형성 차원 아니다”",
       "outlet": "hani",
-      "reporter": null,
+      "reporter": "박강수",
       "published_at": "2026-12-17T00:20:00Z",
-      "modified_at": "2026-12-17T00:30:00Z",
+      "modified_at": "2026-12-17T00:46:00Z",
       "discovered_at": "2026-12-17T00:33:30.665340Z",
-      "last_checked_at": "2026-12-17T00:33:30.665340Z",
+      "last_checked_at": "2026-12-17T00:49:22.653674Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=1"
       ],
-      "full_body_status": "http_error",
-      "body_hash": null,
-      "verification_grade": "D",
+      "full_body_status": "fetched",
+      "body_hash": "8c085297e258fbe725e36a7e9be163091cbc8a6514a758b97436518ebb8b7b0c",
+      "verification_grade": "A",
       "issue_id": null,
       "primary_source_validation": "pending"
     },
@@ -58634,7 +58634,7 @@
       "published_at": "2026-12-17T00:22:00Z",
       "modified_at": "2026-12-17T00:22:00Z",
       "discovered_at": "2026-12-17T00:33:24.497264Z",
-      "last_checked_at": "2026-12-17T00:33:24.497264Z",
+      "last_checked_at": "2026-12-17T00:49:25.381228Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
@@ -58654,7 +58654,7 @@
       "published_at": "2026-12-17T00:27:00Z",
       "modified_at": "2026-12-17T00:27:00Z",
       "discovered_at": "2026-12-17T00:33:13.500580Z",
-      "last_checked_at": "2026-12-17T00:33:13.500580Z",
+      "last_checked_at": "2026-12-17T00:49:07.367828Z",
       "discovery_route": [
         "official:https://www.ohmynews.com/NWS_Web/View/latestnews.aspx"
       ],
@@ -58667,19 +58667,19 @@
     {
       "candidate_id": "8ce4916a87150c8fe7ab2dd0a880dc8b67e54be69049741fc0388c0df89da7db",
       "canonical_url": "https://www.hani.co.kr/arti/economy/marketing/1292393.html",
-      "title": "삼성전자, 텍사스에 반도체 공장 추가 건설…투자 규모 180조원대로 확대",
+      "title": "삼성전자, 미 텍사스 투자 50조→180조…반도체 공장 3개 추가 건설",
       "outlet": "hani",
       "reporter": "서혜미",
       "published_at": "2026-12-17T00:28:00Z",
-      "modified_at": "2026-12-17T00:28:00Z",
+      "modified_at": "2026-12-17T00:38:00Z",
       "discovered_at": "2026-12-17T00:33:28.542422Z",
-      "last_checked_at": "2026-12-17T00:33:28.542422Z",
+      "last_checked_at": "2026-12-17T00:49:21.009750Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=1"
       ],
       "full_body_status": "fetched",
-      "body_hash": "0327436f2218b02ba562e599c848453d370a1ce326a7a086f7e7ff1a7e5af24b",
+      "body_hash": "02a1d2493365695cfd8cd980758340fc6572437e44a91ea5bf15df4b05c5ad23",
       "verification_grade": "A",
       "issue_id": null,
       "primary_source_validation": "pending"
@@ -58687,13 +58687,13 @@
     {
       "candidate_id": "311fccde8c28811169e15a4204559cf78547633ce671e4669dcebe250d96baa2",
       "canonical_url": "https://www.khan.co.kr/article/202612170929001",
-      "title": "[속보]선관위 특검, 허철훈 전 사무총장 피의자 소환···‘공추비 의혹’ 윗선 수사",
+      "title": "[속보]선관위 특검, 허철훈 전 선관위 사무총장 피의자 소환···‘공추비 의혹’ 윗선 수사",
       "outlet": "khan",
       "reporter": "안효빈",
       "published_at": "2026-12-17T00:29:00Z",
-      "modified_at": "2026-12-17T00:29:00Z",
+      "modified_at": "2026-12-17T00:33:00Z",
       "discovered_at": "2026-12-17T00:33:13.701593Z",
-      "last_checked_at": "2026-12-17T00:33:13.701593Z",
+      "last_checked_at": "2026-12-17T00:49:18.626906Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
@@ -58726,19 +58726,19 @@
     {
       "candidate_id": "356e086cf75c77ca8768478682182c43d896f14b39e935fb1d37021d0c173863",
       "canonical_url": "https://www.hani.co.kr/arti/science/science_general/1292394.html",
-      "title": "올해 마지막 보름달은 9년만에 지구와 가장 가까운 ‘슈퍼문’",
+      "title": "9년 만에 가장 가깝게…올해 마지막 보름달은 크리스마스 선물 같은 ‘슈퍼문’",
       "outlet": "hani",
       "reporter": "곽노필",
       "published_at": "2026-12-17T00:30:00Z",
-      "modified_at": "2026-12-17T00:30:00Z",
+      "modified_at": "2026-12-17T00:35:00Z",
       "discovered_at": "2026-12-17T00:33:26.716517Z",
-      "last_checked_at": "2026-12-17T00:33:26.716517Z",
+      "last_checked_at": "2026-12-17T00:49:18.930474Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=1"
       ],
       "full_body_status": "fetched",
-      "body_hash": "39383b2e1e5c4ac3382d3cfbb5a5d9953927005730f44c8f1f1fdac4514d8b04",
+      "body_hash": "f792e076e3b260f421c998f826e2320e341f0b198b56d38ffd560eb65f12bf48",
       "verification_grade": "A",
       "issue_id": null,
       "primary_source_validation": "pending"
@@ -58752,12 +58752,32 @@
       "published_at": "2026-12-17T00:32:15Z",
       "modified_at": "2026-12-17T00:32:15Z",
       "discovered_at": "2026-12-17T00:35:02.901624Z",
-      "last_checked_at": "2026-12-17T00:35:02.901624Z",
+      "last_checked_at": "2026-12-17T00:49:23.217936Z",
       "discovery_route": [
-        "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
+        "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217",
+        "official:https://www.joongang.co.kr/sitemap/latest-articles"
       ],
       "full_body_status": "fetched",
       "body_hash": "a37c6f411dd84c6ebdc15ca5a1f4e337aa4e9632fcb722beff6725e0790f6322",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "6eaf5c592407e5543307dec43ffcd288ab6755ad4e590bf50d45b2ccfcd6d592",
+      "canonical_url": "https://www.khan.co.kr/article/202612170933001",
+      "title": "정강선 전북체육회장 ‘3선’ 당선",
+      "outlet": "khan",
+      "reporter": "김창효",
+      "published_at": "2026-12-17T00:33:00Z",
+      "modified_at": "2026-12-17T00:33:00Z",
+      "discovered_at": "2026-12-17T00:49:07.894036Z",
+      "last_checked_at": "2026-12-17T00:49:07.894036Z",
+      "discovery_route": [
+        "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "c7d80175a81b404de2d3395c0f7fe7a6836096f87f6d131ce32800c126504eaa",
       "verification_grade": "A",
       "issue_id": null,
       "primary_source_validation": "pending"
@@ -58771,7 +58791,7 @@
       "published_at": "2026-12-17T00:33:36Z",
       "modified_at": null,
       "discovered_at": "2026-12-17T00:34:36.589914Z",
-      "last_checked_at": "2026-12-17T00:34:36.589914Z",
+      "last_checked_at": "2026-12-17T00:50:29.836920Z",
       "discovery_route": [
         "official:https://www.ablenews.co.kr/news/articleList.html?view_type=sm"
       ],
@@ -58790,12 +58810,92 @@
       "published_at": "2026-12-17T00:33:39Z",
       "modified_at": null,
       "discovered_at": "2026-12-17T00:34:34.568606Z",
-      "last_checked_at": "2026-12-17T00:34:34.568606Z",
+      "last_checked_at": "2026-12-17T00:50:27.851409Z",
       "discovery_route": [
         "official:https://www.ablenews.co.kr/news/articleList.html?view_type=sm"
       ],
       "full_body_status": "fetched",
       "body_hash": "aca1e2b6461a2b2b8ce20f447b5f7607a3e44a7388c6a3c9f18a0b2dea11e732",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "7ceb2de78b432d891d807313c33758fc729c37bef3f32e31cd61d636cbd480c3",
+      "canonical_url": "https://www.joongang.co.kr/article/25488367",
+      "title": "김영진 “민심과 싸워 성공한 정권 없다…李지지율 하락 이유 한준호”",
+      "outlet": "joongang",
+      "reporter": "조문규",
+      "published_at": "2026-12-17T00:34:32Z",
+      "modified_at": "2026-12-17T00:42:47Z",
+      "discovered_at": "2026-12-17T00:49:21.235705Z",
+      "last_checked_at": "2026-12-17T00:49:21.235705Z",
+      "discovery_route": [
+        "official:https://www.joongang.co.kr/sitemap/latest-articles",
+        "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "5143dad273ef4737d827fdbdc0de64e73db2cc5b2bb7723d074fa2b434f41b8e",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "e21819b36e483a34f22b8d1b7e74a56ee65437ae6c0283dc28474fc47f5f8957",
+      "canonical_url": "https://www.joongang.co.kr/article/25488368",
+      "title": "엔비디아 칩 2700억어치 트레일러째 털렸다…美경찰, 고속도로서 추격",
+      "outlet": "joongang",
+      "reporter": "박종서",
+      "published_at": "2026-12-17T00:36:49Z",
+      "modified_at": "2026-12-17T00:36:49Z",
+      "discovered_at": "2026-12-17T00:49:20.155892Z",
+      "last_checked_at": "2026-12-17T00:49:20.155892Z",
+      "discovery_route": [
+        "official:https://www.joongang.co.kr/sitemap/latest-articles",
+        "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "b71935d09b984f4ebc2fc99d7b89a7164b91082a64ee65fdc5a064a67849273a",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "10c935e2662b8e4bbeef1b17ef63db238f8e2333f246f7a45032c49125af89ab",
+      "canonical_url": "https://www.joongang.co.kr/article/25488369",
+      "title": "“삼성 지분 15% 요구? 터무니없는 가짜뉴스”…한미 장관, FT에 공동 반발",
+      "outlet": "joongang",
+      "reporter": "정재홍",
+      "published_at": "2026-12-17T00:42:34Z",
+      "modified_at": "2026-12-17T00:42:34Z",
+      "discovered_at": "2026-12-17T00:49:18.628519Z",
+      "last_checked_at": "2026-12-17T00:49:18.628519Z",
+      "discovery_route": [
+        "official:https://www.joongang.co.kr/sitemap/latest-articles",
+        "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "c4ece55a6550b6ac10937d44cb35b84caa331bb3176d0c277fdd98fe6cb368c0",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "a7f770eeac377ca23a573392daca13570b91026b08e38b9394684891b1d7b03e",
+      "canonical_url": "https://www.joongang.co.kr/article/25488370",
+      "title": "[속보] 서울중앙지법, ‘탄핵 대응’ 전체판사회의…내주 개최 유력",
+      "outlet": "joongang",
+      "reporter": "신혜연",
+      "published_at": "2026-12-17T00:44:31Z",
+      "modified_at": "2026-12-17T00:44:31Z",
+      "discovered_at": "2026-12-17T00:49:09.278039Z",
+      "last_checked_at": "2026-12-17T00:49:09.278039Z",
+      "discovery_route": [
+        "official:https://www.joongang.co.kr/sitemap/latest-articles",
+        "official:https://www.joongang.co.kr/sitemap/articles/2026/20261217"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "87961edd63aac99155a54b2715435b36c39c42010490dcce40a36a08102cc314",
       "verification_grade": "A",
       "issue_id": null,
       "primary_source_validation": "pending"
@@ -59158,16 +59258,6 @@
       },
       {
         "query": "장애인 정책",
-        "title": "[구리 소식] 구리시, '종합청렴도 평가' 3년 연속 2등급 외",
-        "original_url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2504989",
-        "naver_url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2504989",
-        "published_at": "2026-12-16T11:18:00Z",
-        "description": "청렴 정책 이행 노력을 평가하는 '청렴노력도', 부패사건 발생에 따른 감점 등을 종합해 산정한다. 시는... 지역 장애인 의 건강 증진과 재활을 위한 주요 사업 성과를 함께 살펴봤다. 아울러 2027년 센터 운영 방향과 주민...",
-        "matched_source": null,
-        "in_deterministic_collection": null
-      },
-      {
-        "query": "장애인 정책",
         "title": "내년 사회복지사 1호봉 기본급 244만원...저연차 임금 최대 7% 인상",
         "original_url": "https://www.hemophilia.co.kr/news/articleView.html?idxno=46285",
         "naver_url": "https://www.hemophilia.co.kr/news/articleView.html?idxno=46285",
@@ -59178,41 +59268,11 @@
       },
       {
         "query": "장애인 정책",
-        "title": "사회복지 종사자 '처우 개선' 본격화…저연차 임금 최대 7%·대체인력 2배...",
-        "original_url": "https://www.ngonews.kr/news/articleView.html?idxno=246269",
-        "naver_url": "https://www.ngonews.kr/news/articleView.html?idxno=246269",
-        "published_at": "2026-12-16T11:04:00Z",
-        "description": "정부는 학대피해 장애인 쉼터와 학대피해장애아동쉼터를 인건비 총괄 편성 대상에 추가해 총 12개 시설... 처우개선 정책 을 지속적으로 추진하겠다\"고 밝혔다. 정부의 이번 대책이 실제 현장의 인력난 해소와...",
-        "matched_source": null,
-        "in_deterministic_collection": null
-      },
-      {
-        "query": "장애인 정책",
-        "title": "홍성군의회, 9,732억 규모 2027년도 예산안 의결…25억2083만6천원 삭감",
-        "original_url": "https://www.gukjenews.com/news/articleView.html?idxno=3784318",
-        "naver_url": "https://www.gukjenews.com/news/articleView.html?idxno=3784318",
-        "published_at": "2026-12-16T10:40:00Z",
-        "description": "12월 15일 예산결산특별위원회는 일반회계 세출예산에서 의회사무국 정책 지원활동 특근자 급식 등 10개... 이어 김은미 의원은 '학교를 떠나 갈 곳 없는 성인 발달 장애인 , 홍성군 주간활동센터의 현실적 확충과...",
-        "matched_source": null,
-        "in_deterministic_collection": null
-      },
-      {
-        "query": "장애인 정책",
-        "title": "홍성군의회, 제325회 제2차 정례회 폐회... 9,732억 규모 내년도 예산안...",
-        "original_url": "https://www.newsworker.co.kr/news/articleView.html?idxno=520164",
-        "naver_url": "https://www.newsworker.co.kr/news/articleView.html?idxno=520164",
-        "published_at": "2026-12-16T10:26:00Z",
-        "description": "의회사무국 정책 지원활동 특근자 급식 등 총 10개 부서, 31건, 20억 2,083만 6,000원과 특별회계 세출예산 중... 이어 김은미 의원은 「학교를 떠나 갈 곳 없는 성인 발달 장애인 , 홍성군 주간활동센터의 현실적 확충과...",
-        "matched_source": null,
-        "in_deterministic_collection": null
-      },
-      {
-        "query": "장애인 정책",
-        "title": "4년간 30대 들였다…영광군 전기 저상버스, 휠체어·유모차도 계단 없이...",
-        "original_url": "https://www.betanews.net/article/view/beta202612160109",
-        "naver_url": "https://www.betanews.net/article/view/beta202612160109",
-        "published_at": "2026-12-16T10:22:00Z",
-        "description": "장애인 콜택시는 11대에서 13대로 늘리고 바우처 택시도 함께 운행해 호출 뒤 기다리는 시간을 줄일 방침이다. 군은 이번 저상버스 확충을 계기로 대중교통의 친환경 전환과 교통약자 지원 정책 을 이어 간다는 계획이다.",
+        "title": "[구리 소식] 구리시, '종합청렴도 평가' 3년 연속 2등급 외",
+        "original_url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2504989",
+        "naver_url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2504989",
+        "published_at": "2026-12-16T11:18:00Z",
+        "description": "청렴 정책 이행 노력을 평가하는 '청렴노력도', 부패사건 발생에 따른 감점 등을 종합해 산정한다. 시는... 지역 장애인 의 건강 증진과 재활을 위한 주요 사업 성과를 함께 살펴봤다. 아울러 2027년 센터 운영 방향과 주민...",
         "matched_source": null,
         "in_deterministic_collection": null
       },
@@ -60296,8 +60356,8 @@
     ]
   },
   "final_state": {
-    "status": "complete",
-    "checked_at": "2026-12-17T00:35:16.092525Z",
+    "status": "failed",
+    "checked_at": "2026-12-17T00:51:11.919603Z",
     "checks": [
       {
         "issue_title": "거주시설 결박 사망 1심 ‘업무상 과실’ 선고…장애인단체, 학대치사 공소 변경·항소 촉구",
@@ -60413,13 +60473,11 @@
       },
       {
         "issue_title": "청담르엘 배달 오토바이 출입 제한 논란…라이더유니온 인권위 진정, 아파트는 집회 제한 요청",
-        "status": "complete",
+        "status": "failed",
         "progressive": true,
-        "changed_after_draft": true,
-        "reason": "초안·감사 뒤 공식 재수집에서 최종상태 후속보도가 발견됨",
-        "evidence_urls": [
-          "https://www.joongang.co.kr/article/25488357"
-        ]
+        "changed_after_draft": false,
+        "reason": "선정 기사 출처의 발행 직전 공식 재수집 실패: pressian",
+        "evidence_urls": []
       }
     ]
   }

@@ -9,15 +9,15 @@
   "published_issue_count": 15,
   "validator_fatal_errors": 0,
   "phase_durations_seconds": {
-    "api_preflight": 1.287,
-    "assurance": 0.006,
-    "bridge_import_validation": 5.562,
-    "census_retry": 19.155,
-    "final_state_recrawl": 125.048,
-    "gap_reverse_search": 119.95,
+    "api_preflight": 1.683,
+    "assurance": 0.002,
+    "bridge_import_validation": 5.601,
+    "census_retry": 20.931,
+    "final_state_recrawl": 127.026,
+    "gap_reverse_search": 122.386,
     "late_recovered_sources": 0.0,
-    "total": 288.764
+    "total": 296.045
   },
-  "error": "publish gate blocked publication: 초안 작성 뒤 최종상태 변경이 발견되어 재편집이 필요함",
-  "completed_at": "2026-12-17T00:37:53.860148Z"
+  "error": "publish gate blocked publication: final-state revalidation이 COMPLETE가 아님",
+  "completed_at": "2026-12-17T00:53:54.534475Z"
 }
