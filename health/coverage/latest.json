@@ -4,7 +4,7 @@
     "chosun": {
       "schema_version": 1,
       "scope": "chosun",
-      "generated_at": "2026-12-17T01:56:40.633129Z",
+      "generated_at": "2026-12-18T01:01:34.505254Z",
       "check_hours": 48.0,
       "targets": {
         "specialist": 1.0,
@@ -16,17 +16,23 @@
         "chosun": {
           "status": "pass",
           "target": 0.99,
-          "rate": 1.0,
-          "listed": 842,
-          "captured": 842,
+          "rate": 0.9989,
+          "listed": 875,
+          "captured": 874,
           "undated": 0,
-          "judged_from": "2026-12-15T01:56:40.633129Z",
-          "judged_until": "2026-12-16T22:56:40.633129Z",
+          "judged_from": "2026-12-16T01:01:34.505254Z",
+          "judged_until": "2026-12-17T22:01:34.505254Z",
           "paths_attempted": 24,
           "paths_succeeded": 24,
           "errors": [],
-          "missing_total": 0,
-          "missing": [],
+          "missing_total": 1,
+          "missing": [
+            {
+              "url": "https://www.chosun.com/international/us/2026/12/10/WFGRKPURWRCRPGDXPBONR2OUDI",
+              "title": "北 8700t급 핵잠 외형 완성단계… 美 ‘저위력 전술핵’ 딜레마",
+              "published_at": "2026-12-17T18:00:00.815000Z"
+            }
+          ],
           "notes": []
         }
       }
