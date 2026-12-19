@@ -14,7 +14,7 @@
     },
     "https://theindigo.co.kr": {
       "robots_url": "https://theindigo.co.kr/robots.txt",
-      "fetched_at": "2026-12-19T00:13:20.284100+00:00",
+      "fetched_at": "2026-12-19T01:39:02.556295+00:00",
       "text": "User-agent: *\r\nDisallow: /wp-admin/\r\nAllow: /wp-admin/admin-ajax.php\r\nAllow: /\r\nDisallow: /wp-includes/\r\nDisallow: /reports/\r\nDisallow: /doc/\r\n\r\nUser-agent: AhrefsBot\r\nDisallow: /\r\n\r\nUser-agent: SemrushBot\r\nDisallow: /\r\n\r\nUser-agent: Semrush\r\nDisallow: /\r\n\r\nUser-agent: oBot\r\nDisallow: /\r\n\r\nUser-agent: MJ12bot\r\nDisallow: /\r\n\r\nUser-agent: Yandex\r\nDisallow: /\r\n\r\nUser-agent: ExaSearchBot\r\nDisallow: /\r\n\r\nSitemap: https://theindigo.co.kr/sitemap.xml\r\nSitemap: https://theindigo.co.kr/sitemap.rss\n"
     },
     "https://www.ablenews.co.kr": {
