@@ -511,3 +511,57 @@ def test_final_state_client_never_judges_from_a_copy(tmp_path) -> None:
         pytest.raises(RobotsUnavailableError),
     ):
         client.get("https://example.test/public")
+
+
+def test_extra_status_opt_in_reads_415_robots_as_absent_for_that_host_only(tmp_path) -> None:
+    def handler(request: httpx.Request) -> httpx.Response:
+        if request.url.path == "/robots.txt":
+            return httpx.Response(415, text="unsupported")
+        return httpx.Response(200, text="ok")
+
+    with SafeHttpClient(
+        settings(tmp_path),
+        transport=httpx.MockTransport(handler),
+        sleeper=lambda _: None,
+        robots_absent_extra_statuses={"opted.test": frozenset({415})},
+    ) as client:
+        assert client.get("https://opted.test/articles/1").text == "ok"
+        assert client.robots_decision("https://opted.test/articles/2").status == "absent_allowed"
+        assert client.robots_absent_origins == frozenset({"https://opted.test"})
+        with pytest.raises(RobotsUnavailableError):
+            client.get("https://other.test/articles/1")
+
+
+@pytest.mark.parametrize("status", [403, 404, 429, 500])
+def test_extra_status_opt_in_does_not_widen_to_other_statuses(tmp_path, status) -> None:
+    def handler(request: httpx.Request) -> httpx.Response:
+        return httpx.Response(status, text="error")
+
+    with (
+        SafeHttpClient(
+            settings(tmp_path),
+            transport=httpx.MockTransport(handler),
+            sleeper=lambda _: None,
+            robots_absent_extra_statuses={"opted.test": frozenset({415})},
+        ) as client,
+        pytest.raises(RobotsUnavailableError),
+    ):
+        client.get("https://opted.test/articles/1")
+
+
+def test_extra_status_opt_in_still_obeys_a_published_robots_file(tmp_path) -> None:
+    def handler(request: httpx.Request) -> httpx.Response:
+        if request.url.path == "/robots.txt":
+            return httpx.Response(200, text="User-agent: *\nDisallow: /\n")
+        return httpx.Response(200, text="ok")
+
+    with (
+        SafeHttpClient(
+            settings(tmp_path),
+            transport=httpx.MockTransport(handler),
+            sleeper=lambda _: None,
+            robots_absent_extra_statuses={"opted.test": frozenset({415})},
+        ) as client,
+        pytest.raises(RobotsDeniedError),
+    ):
+        client.get("https://opted.test/articles/1")

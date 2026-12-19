@@ -1552,6 +1552,7 @@ def _http_client(settings: Settings, *, allow_robots_copy: bool = True) -> SafeH
     return SafeHttpClient(
         settings,
         robots_absent_allowed_hosts=registry.robots_absent_allowed_hosts(),
+        robots_absent_extra_statuses=registry.robots_absent_extra_statuses_by_host(),
         robots_copies=copies if allow_robots_copy else _RecordOnlyRobotsCopies(copies),
     )
 

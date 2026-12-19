@@ -142,6 +142,7 @@ class SafeHttpClient:
         transport: httpx.BaseTransport | None = None,
         sleeper=time.sleep,
         robots_absent_allowed_hosts: frozenset[str] = frozenset(),
+        robots_absent_extra_statuses: dict[str, frozenset[int]] | None = None,
         robots_copies: RobotsCopyStore | None = None,
     ) -> None:
         self.settings = settings
@@ -149,6 +150,10 @@ class SafeHttpClient:
         self.robots_absent_allowed_hosts = frozenset(
             host.lower() for host in robots_absent_allowed_hosts
         )
+        self.robots_absent_extra_statuses = {
+            host.lower(): frozenset(statuses)
+            for host, statuses in (robots_absent_extra_statuses or {}).items()
+        }
         timeout = httpx.Timeout(
             connect=settings.connect_timeout_seconds,
             read=settings.read_timeout_seconds,
@@ -298,9 +303,12 @@ class SafeHttpClient:
                 robots_url=str(response.url),
             )
         except HttpRequestError as exc:
+            host = urlsplit(origin).hostname
             if (
-                exc.status_code in ROBOTS_ABSENT_STATUS
-                and urlsplit(origin).hostname in self.robots_absent_allowed_hosts
+                exc.status_code in ROBOTS_ABSENT_STATUS and host in self.robots_absent_allowed_hosts
+            ) or (
+                exc.status_code is not None
+                and exc.status_code in self.robots_absent_extra_statuses.get(host or "", ())
             ):
                 LOGGER.info(
                     "robots.txt absent (HTTP %s) for opted-in origin %s; no rules apply",

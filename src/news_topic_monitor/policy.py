@@ -51,6 +51,10 @@ class SourcePolicy(BaseModel):
     # only a 404/410 "no robots.txt" answer as allow-all. 403/429/5xx, timeouts and
     # unparseable answers stay fail-closed for every source.
     robots_absent_policy: Literal["fail_closed", "allow_if_absent"] = "fail_closed"
+    # 2026-12-19 user approval: a source may additionally read an HTTP 415 robots.txt answer
+    # (the origin's server rejects the request instead of publishing rules; RFC 9309 §2.3.1.3
+    # 4xx "unavailable") as "no robots.txt". Only 415 can be listed; 403/429/5xx stay closed.
+    robots_absent_extra_statuses: list[Literal[415]] = Field(default_factory=list)
 
 
 class GapDetectorPolicy(BaseModel):
@@ -86,6 +90,14 @@ class SourceRegistry(BaseModel):
             if policy.robots_absent_policy == "allow_if_absent"
             for domain in policy.domains
         )
+
+    def robots_absent_extra_statuses_by_host(self) -> dict[str, frozenset[int]]:
+        return {
+            domain.lower(): frozenset(policy.robots_absent_extra_statuses)
+            for policy in self.sources.values()
+            if policy.robots_absent_extra_statuses
+            for domain in policy.domains
+        }
 
     def source_for_url_host(self, host: str | None) -> str | None:
         normalized = (host or "").lower().removeprefix("www.")

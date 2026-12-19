@@ -57,6 +57,10 @@
    없음; 참세상은 2026-10-07 robots.txt 게시로 철회)에 한해 RFC 9309에 따라 "robots.txt 없음 = 제한 없음"으로 읽고, health
    `robots_absent_origins`와 대기열 매니페스트 `출처 점검`에 그 사실을 남긴다. 그런 출처가
    robots.txt를 새로 게시하면 그 규칙을 그대로 따른다.
+   **415 예외(2026-12-19 사용자 승인):** `robots_absent_extra_statuses: [415]`를 둔 출처(현재 더인디고)는
+   robots.txt가 HTTP 415로 응답할 때도 같은 방식으로 "robots.txt 없음"으로 읽고 `robots_absent_origins`에
+   남긴다(그날 더인디고 서버가 robots.txt 요청을 415로 거부해 census COMPLETE가 막혔다). 415 외 상태·다른
+   출처는 해당하지 않는다.
 5. robots가 가리키는 새 공식 sitemap이 있다면 그 경로 자체의 허용 여부와 형식을 별도로 검증한
    뒤 어댑터 변경을 검토한다.
 

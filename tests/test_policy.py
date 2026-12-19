@@ -38,3 +38,12 @@ def test_no_source_currently_opts_into_reading_an_absent_robots_file_as_allow_al
     # 참세상은 2026-10-07 robots.txt를 게시해 opt-in을 철회했다. 새 opt-in은 사용자 승인이 먼저다.
     assert opted_in == set()
     assert registry.robots_absent_allowed_hosts() == frozenset()
+
+
+def test_only_theindigo_reads_a_415_robots_answer_as_absent() -> None:
+    root = Path(__file__).parents[1]
+    registry = load_source_registry(root / "config" / "source-registry.yaml")
+    assert registry.robots_absent_extra_statuses_by_host() == {
+        "theindigo.co.kr": frozenset({415}),
+        "www.theindigo.co.kr": frozenset({415}),
+    }
