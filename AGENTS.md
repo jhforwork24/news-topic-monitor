@@ -6,6 +6,10 @@
   allow_if_absent`를 둔 출처의 robots.txt **404/410**(robots.txt 없음)이며, 이 경우만 제한 없음으로
   해석하고 health `robots_absent_origins`에 남긴다. 403·429·5xx·시간초과·파싱 불가는 모든
   출처에서 fail-closed다. 새 출처에 이 opt-in을 추가하려면 사용자 승인이 먼저 필요하다.
+  추가 예외(2026-12-19 사용자 승인): `source-registry.yaml`에서 `robots_absent_extra_statuses: [415]`를
+  둔 출처(현재 더인디고뿐)의 robots.txt **HTTP 415** 응답은 "robots.txt 없음"으로 읽고 같은 방식으로
+  health `robots_absent_origins`에 남긴다. 200으로 규칙을 게시하면 그 규칙을 따르며, 415 외 상태 추가나
+  다른 출처 opt-in은 사용자 승인이 먼저다.
   단, 2026-11-21 사용자 승인(A안)으로 robots.txt가 **시간초과·연결 오류·5xx로 응답하지 않을 때**
   (RFC 9309 §2.3.1.4 unreachable)만 `data/state/robots_copies.json`에 남긴 **6시간 이내 HTTP 200
   사본**으로 허용 여부를 판단한다(§2.4 캐시 허용 범위 안에서 좁힌 기간). 사본이 금지한 경로는

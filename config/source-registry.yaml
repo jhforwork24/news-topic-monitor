@@ -33,6 +33,9 @@ sources:
       requires_window_boundary: false
     discovery_routes: [official_wordpress_metadata_api]
     fallbacks: [naver_gap_detection]
+    # 2026-12-19 사용자 승인: 이 사이트의 robots.txt가 HTTP 415로 응답하면(규칙 미게시) "robots.txt
+    # 없음"으로 읽는다. 200으로 규칙을 게시하면 그 규칙을 따른다. 승인 범위는 415 하나뿐이다.
+    robots_absent_extra_statuses: [415]
 
   labortoday:
     label: 매일노동뉴스
