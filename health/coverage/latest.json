@@ -4,7 +4,7 @@
     "chosun": {
       "schema_version": 1,
       "scope": "chosun",
-      "generated_at": "2026-12-19T00:55:17.987881Z",
+      "generated_at": "2026-12-20T00:06:03.305181Z",
       "check_hours": 48.0,
       "targets": {
         "specialist": 1.0,
@@ -16,17 +16,22 @@
         "chosun": {
           "status": "pass",
           "target": 0.99,
-          "rate": 0.9966,
-          "listed": 882,
-          "captured": 879,
+          "rate": 0.9942,
+          "listed": 516,
+          "captured": 513,
           "undated": 0,
-          "judged_from": "2026-12-17T00:55:17.987881Z",
-          "judged_until": "2026-12-18T21:55:17.987881Z",
-          "paths_attempted": 23,
-          "paths_succeeded": 23,
+          "judged_from": "2026-12-18T00:06:03.305181Z",
+          "judged_until": "2026-12-19T21:06:03.305181Z",
+          "paths_attempted": 21,
+          "paths_succeeded": 21,
           "errors": [],
           "missing_total": 3,
           "missing": [
+            {
+              "url": "https://www.chosun.com/economy/startup_story/2025/12/09/FRJM23HNGFAHZFZDEPNUOIFQME",
+              "title": "몸에 좋은 줄 다 알지만 비싼 토마토, 못난이만 모아 3kg 한 상자 9500원 공동구매",
+              "published_at": "2026-12-19T20:15:00.806000Z"
+            },
             {
               "url": "https://www.chosun.com/economy/startup_story/2025/10/21/JRDENJFXKRHBPBU4JWOEMUT3EU",
               "title": "이게 진짜 원조, 1975년 문 연 ‘큰아들집’ 양평특해장국 1인분 4700원 초특가",
@@ -36,11 +41,6 @@
               "url": "https://www.chosun.com/economy/startup_story/2026/01/19/SI4XCG2GGBF6NLNOLBOBPUR2L4",
               "title": "매일 8시간 써도 전기요금 월 2만원대, 난방비 확 줄이는 카본 히터 5만원대 특가",
               "published_at": "2026-12-18T20:10:00.597000Z"
-            },
-            {
-              "url": "https://www.chosun.com/international/us/2026/12/10/WFGRKPURWRCRPGDXPBONR2OUDI",
-              "title": "北 8700t급 핵잠 외형 완성단계… 美 ‘저위력 전술핵’ 딜레마",
-              "published_at": "2026-12-17T18:00:00.815000Z"
             }
           ],
           "notes": []
