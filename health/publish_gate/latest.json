@@ -1,29 +1,15 @@
 {
   "schema_version": 1,
   "report_date": "2026-12-22",
-  "checked_at": "2026-12-21T23:10:12.337175Z",
-  "allowed": false,
-  "fatal_errors": [
-    "final-state revalidation이 COMPLETE가 아님"
-  ],
+  "checked_at": "2026-12-21T23:15:33.240793Z",
+  "allowed": true,
+  "fatal_errors": [],
   "degraded_warnings": [
     "독립 검색에서 결정론적 수집에 없는 잠재 누락 1건"
   ],
   "validator_fatal_errors": 0,
   "unclassified_failures": 0,
   "reporting_items": [
-    {
-      "cause": "장애계 9개 단체, 장애인권리보장법 시행령·시행규칙 공동 요구안 복지부에 전달: 선정 기사 출처의 발행 직전 공식 재수집 실패: theindigo",
-      "fallback": "초안의 현재상태 서술을 발행하지 않고 확인된 원문만 보존",
-      "result": "failed",
-      "next_action": "선정 출처를 공식 경로로 재수집하고 final-state를 다시 판정"
-    },
-    {
-      "cause": "최보윤 의원, 장애인정책종합계획에 CRPD 이행계획 의무 포함 개정안 대표발의: 선정 기사 출처의 발행 직전 공식 재수집 실패: theindigo",
-      "fallback": "초안의 현재상태 서술을 발행하지 않고 확인된 원문만 보존",
-      "result": "failed",
-      "next_action": "선정 출처를 공식 경로로 재수집하고 final-state를 다시 판정"
-    },
     {
       "cause": "ohmynews: 결정론적 수집에 없는 검색 후보 이재준 수원시장, '생활비 절감' 생애주기별 확대… 교통비부터 양육·... (https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CMPT_CD=P0010&CNTN_CD=A0003296161)",
       "fallback": "검색 결과 URL을 provenance에 보존하되 본문 확인 근거로 사용하지 않음",
