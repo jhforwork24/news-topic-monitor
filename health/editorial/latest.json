@@ -1,24 +1,24 @@
 {
   "prompt_version": 1,
-  "report_date": "2026-12-22",
+  "report_date": "2026-12-23",
   "status": "completed",
   "model": "connected_claude_editor",
   "auditor_model": "connected_claude_independent_auditor",
-  "candidate_count": 360,
+  "candidate_count": 180,
   "included_after_first_pass": 0,
-  "published_issue_count": 16,
+  "published_issue_count": 13,
   "validator_fatal_errors": 0,
   "phase_durations_seconds": {
-    "api_preflight": 2.257,
-    "assurance": 0.004,
-    "bridge_import_validation": 9.575,
+    "api_preflight": 1.421,
+    "assurance": 0.002,
+    "bridge_import_validation": 5.551,
     "census_retry": 0.0,
-    "final_state_recrawl": 62.166,
-    "gap_reverse_search": 135.001,
+    "final_state_recrawl": 72.321,
+    "gap_reverse_search": 107.021,
     "late_recovered_sources": 0.0,
-    "render_briefing": 27.443,
-    "total": 262.896
+    "render_briefing": 27.457,
+    "total": 239.645
   },
   "error": null,
-  "completed_at": "2026-12-21T23:16:08.311356Z"
+  "completed_at": "2026-12-22T22:55:42.593604Z"
 }
