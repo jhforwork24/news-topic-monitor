@@ -1,24 +1,17 @@
 {
   "prompt_version": 1,
-  "report_date": "2026-12-24",
-  "status": "completed",
-  "model": "connected_claude_editor",
-  "auditor_model": "connected_claude_independent_auditor",
-  "candidate_count": 180,
-  "included_after_first_pass": 0,
-  "published_issue_count": 11,
-  "validator_fatal_errors": 0,
+  "report_date": "2026-12-25",
+  "status": "failed",
   "phase_durations_seconds": {
-    "api_preflight": 1.658,
-    "assurance": 0.002,
-    "bridge_import_validation": 5.52,
+    "api_preflight": 1.842,
+    "assurance": 0.001,
+    "bridge_import_validation": 5.711,
     "census_retry": 0.0,
-    "final_state_recrawl": 284.761,
-    "gap_reverse_search": 93.382,
+    "final_state_recrawl": 34.678,
+    "gap_reverse_search": 95.943,
     "late_recovered_sources": 0.0,
-    "render_briefing": 17.344,
-    "total": 421.768
+    "total": 175.936
   },
-  "error": null,
-  "completed_at": "2026-12-23T23:04:12.864797Z"
+  "error": "브리핑 발행 검증 실패: II. 빈곤·돌봄·소수자·노동 / 의료혁신위 조사, 미래 의료 최대 걱정은 간병으로 일·삶을 잃는 것: 요약에 인용·말줄임 표지가 있음",
+  "completed_at": "2026-12-24T22:55:26.079408Z"
 }
