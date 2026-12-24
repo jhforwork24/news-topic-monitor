@@ -38,13 +38,13 @@
       "last_complete_at": "2026-12-24T22:39:49.300420Z"
     },
     "khan": {
-      "last_run_at": "2026-12-24T22:53:12.402042Z",
+      "last_run_at": "2026-12-24T22:58:26.982222Z",
       "success": true,
       "discovered": 256,
       "errors": [],
-      "last_success_at": "2026-12-24T22:53:12.402042Z",
+      "last_success_at": "2026-12-24T22:58:26.982222Z",
       "discovery_status": "complete",
-      "last_complete_at": "2026-12-24T22:53:12.402042Z"
+      "last_complete_at": "2026-12-24T22:58:26.982222Z"
     },
     "ohmynews": {
       "last_run_at": "2026-12-24T22:40:00.122713Z",
@@ -56,12 +56,14 @@
       "last_complete_at": "2026-12-24T22:40:00.122713Z"
     },
     "pressian": {
-      "last_run_at": "2026-12-24T22:52:52.931079Z",
-      "success": true,
-      "discovered": 470,
-      "errors": [],
+      "last_run_at": "2026-12-24T22:58:23.907660Z",
+      "success": false,
+      "discovered": 0,
+      "errors": [
+        "all discovery paths failed: https://www.pressian.com/api/v3/site/rss/news: robots.txt unavailable for www.pressian.com: GET failed after retries: https://www.pressian.com/robots.txt: timed out; https://www.pressian.com/sitemap/news.xml: robots.txt unavailable for www.pressian.com: GET failed after retries: https://www.pressian.com/robots.txt: timed out"
+      ],
       "last_success_at": "2026-12-24T22:52:52.931079Z",
-      "discovery_status": "complete",
+      "discovery_status": "unavailable",
       "last_complete_at": "2026-12-24T22:52:52.931079Z"
     },
     "newscham": {
@@ -74,39 +76,41 @@
       "last_complete_at": "2026-12-24T22:40:37.002652Z"
     },
     "labortoday": {
-      "last_run_at": "2026-12-24T22:52:40.708388Z",
+      "last_run_at": "2026-12-24T22:57:53.022067Z",
       "success": true,
       "discovered": 100,
       "errors": [],
-      "last_success_at": "2026-12-24T22:52:40.708388Z",
+      "last_success_at": "2026-12-24T22:57:53.022067Z",
       "discovery_status": "complete",
-      "last_complete_at": "2026-12-24T22:52:40.708388Z"
+      "last_complete_at": "2026-12-24T22:57:53.022067Z"
     },
     "beminor": {
-      "last_run_at": "2026-12-24T22:52:40.600712Z",
+      "last_run_at": "2026-12-24T22:57:52.959917Z",
       "success": true,
       "discovered": 100,
       "errors": [],
-      "last_success_at": "2026-12-24T22:52:40.600712Z",
+      "last_success_at": "2026-12-24T22:57:52.959917Z",
       "discovery_status": "complete",
-      "last_complete_at": "2026-12-24T22:52:40.600712Z"
+      "last_complete_at": "2026-12-24T22:57:52.959917Z"
     },
     "ablenews": {
-      "last_run_at": "2026-12-24T22:52:52.898708Z",
+      "last_run_at": "2026-12-24T22:58:05.827474Z",
       "success": true,
       "discovered": 100,
       "errors": [],
-      "last_success_at": "2026-12-24T22:52:52.898708Z",
+      "last_success_at": "2026-12-24T22:58:05.827474Z",
       "discovery_status": "complete",
-      "last_complete_at": "2026-12-24T22:52:52.898708Z"
+      "last_complete_at": "2026-12-24T22:58:05.827474Z"
     },
     "theindigo": {
-      "last_run_at": "2026-12-24T22:52:51.670792Z",
-      "success": true,
+      "last_run_at": "2026-12-24T22:57:55.189669Z",
+      "success": false,
       "discovered": 0,
-      "errors": [],
+      "errors": [
+        "all discovery paths failed: https://theindigo.co.kr/wp-json/wp/v2/posts?per_page=100&after=2026-12-24T20%3A00%3A00Z&before=2026-12-24T22%3A57%3A50Z&orderby=date&order=desc&_fields=id%2Cdate_gmt%2Cmodified_gmt%2Clink%2Ctitle%2Cexcerpt%2Ccategories: GET failed: https://theindigo.co.kr/wp-json/wp/v2/posts?per_page=100&after=2026-12-24T20%3A00%3A00Z&before=2026-12-24T22%3A57%3A50Z&orderby=date&order=desc&_fields=id%2Cdate_gmt%2Cmodified_gmt%2Clink%2Ctitle%2Cexcerpt%2Ccategories: HTTP 415"
+      ],
       "last_success_at": "2026-12-24T22:52:51.670792Z",
-      "discovery_status": "complete",
+      "discovery_status": "unavailable",
       "last_complete_at": "2026-12-24T22:52:51.670792Z"
     },
     "kbs": {
