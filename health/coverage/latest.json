@@ -4,7 +4,7 @@
     "chosun": {
       "schema_version": 1,
       "scope": "chosun",
-      "generated_at": "2026-12-23T01:48:24.113557Z",
+      "generated_at": "2026-12-24T01:58:36.459841Z",
       "check_hours": 48.0,
       "targets": {
         "specialist": 1.0,
@@ -16,17 +16,23 @@
         "chosun": {
           "status": "pass",
           "target": 0.99,
-          "rate": 1.0,
-          "listed": 847,
-          "captured": 847,
+          "rate": 0.9988,
+          "listed": 849,
+          "captured": 848,
           "undated": 0,
-          "judged_from": "2026-12-21T01:48:24.113557Z",
-          "judged_until": "2026-12-22T22:48:24.113557Z",
+          "judged_from": "2026-12-22T01:58:36.459841Z",
+          "judged_until": "2026-12-23T22:58:36.459841Z",
           "paths_attempted": 25,
           "paths_succeeded": 25,
           "errors": [],
-          "missing_total": 0,
-          "missing": [],
+          "missing_total": 1,
+          "missing": [
+            {
+              "url": "https://www.chosun.com/economy/startup_story/2026/03/31/XWTK5QM3TJFVZNLSC4R3ZOCODQ",
+              "title": "겨울 골칫거리 배수구 냄새 완벽 차단, 화제의 ‘하수구 트랩’ 조선몰 단독 특가 공동구매",
+              "published_at": "2026-12-23T22:46:47.689000Z"
+            }
+          ],
           "notes": []
         }
       }
