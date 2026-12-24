@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "rule_version": 1,
+  "mode": "shadow",
+  "applied": false,
+  "mode_note": null,
+  "report_date": "2026-12-25",
+  "queue_id": "f93c825fbe4f2f724dac541697daee1e559079bdfd17c3558fc45fdc8b502de2",
+  "generated_at": "2026-12-24T22:43:07.242383Z",
+  "candidate_count": 180,
+  "would_exclude_count": 36,
+  "keep_reason_counts": {
+    "keep:designated_or_specialist_source": 76,
+    "keep:full_reading_tier": 5,
+    "keep:recall_clue": 42,
+    "keep:rule_signal": 21
+  },
+  "would_exclude_by_source": {
+    "chosun": 6,
+    "donga": 5,
+    "hani": 4,
+    "joongang": 5,
+    "khan": 7,
+    "ohmynews": 4,
+    "pressian": 2,
+    "sisain": 3
+  },
+  "clue_count": 226,
+  "clue_set_sha256": "769c8b32cdf38a59a8edbd06ca31b44f933453d9417f52322016a27d096a1d64",
+  "would_exclude": [
+    {
+      "candidate_id": "6cd904776bfedd3f70d2e790a59e0b3d775760ab545ac8e224b015fd39f9c3ee",
+      "source": "joongang"
+    },
+    {
+      "candidate_id": "b7d02faa04d349c5b0f6c43180c8addf4c5348fcba6942e4f8b57af98711e155",
+      "source": "khan"
+    },
+    {
+      "candidate_id": "55308f0d2bf8f98f1e0da3256438e498d2841a0b816a7a7240e84b22ee8c4145",
+      "source": "pressian"
+    },
+    {
+      "candidate_id": "49956b9c3645c5ad73f59c29502215252cbb60941222326c697331cfc6e32bba",
+      "source": "sisain"
+    },
+    {
+      "candidate_id": "2ac1d9a7089cf8885a9e7fc934cce6df62f2aa8f8910530f063752eaeb14ec69",
+      "source": "khan"
+    },
+    {
+      "candidate_id": "b813e9f55f2f1eff0e32bd77c7973972d6c4b325bd958973d812b7a93a827c45",
+      "source": "sisain"
+    },
+    {
+      "candidate_id": "b4a98e6874e0652f428c12f71164fe9bc95b16c3be7a0f3f03da29a6584f6df7",
+      "source": "chosun"
+    },
+    {
+      "candidate_id": "6da67072d774e8c7c1e59ef17362fe98c2e4d5d0ad1260deee8e1a0a9daf0bd8",
+      "source": "donga"
+    },
+    {
+      "candidate_id": "9d2a03e5b94f365304124c10b7b9188b5e6ff8c784d9e6ce0b541ec379ab274c",
+      "source": "hani"
+    },
+    {
+      "candidate_id": "2eaac443312591b168fcaf7a20f2dbfb29df01abdc142ae91cb80d18679d402b",
+      "source": "khan"
+    },
+    {
+      "candidate_id": "8ffc403a8e7ea6bcdc2f59b4e108b1b22bd775cdaff5f7788149d21075bd750b",
+      "source": "sisain"
+    },
+    {
+      "candidate_id": "10ec1855af433b06ff0eb341569923c07a354da5d5c9c4598a4ba01e219b25d9",
+      "source": "chosun"
+    },
+    {
+      "candidate_id": "989b5a9bf9bbfcbb16c115623b8940358758828d35b2ffc755c34a4c4c94f712",
+      "source": "hani"
+    },
+    {
+      "candidate_id": "fe08aa6fba90f41687a5601d15b22f80a99cfcd34f6ecc163958e641f0474be9",
+      "source": "khan"
+    },
+    {
+      "candidate_id": "68bac1e02482d27806ca0c3ee74c2fed8e46dbfa9699811f480aef3e1189d1e1",
+      "source": "ohmynews"
+    },
+    {
+      "candidate_id": "cff3b4b8e54c09bb6d12e410a788ee7ed073c6e517982ea43b4f7ddeb52e22b3",
+      "source": "donga"
+    },
+    {
+      "candidate_id": "9c595338df379b350d62f5319f3420814630bba451ea2c16490c74957d6a2483",
+      "source": "hani"
+    },
+    {
+      "candidate_id": "254ff298478c843fcc91c147750d3eab73c0eb26609685b9a4ee9623d7ed0c47",
+      "source": "khan"
+    },
+    {
+      "candidate_id": "d1ba6211d743a3b83e51163d356395e57135bb3aed71714c902308cf8bdcf374",
+      "source": "ohmynews"
+    },
+    {
+      "candidate_id": "fb784729205d1d8537d8dec967c7abdfd3816029a12bed84f6ad3f34f58aece0",
+      "source": "chosun"
+    },
+    {
+      "candidate_id": "d680c84fb3b3be299d7b1c65293a805fb6c86e0a79ac4cdcc56f9a6eadedc44a",
+      "source": "donga"
+    },
+    {
+      "candidate_id": "39acc332bb2b2ab8eabf7de6585347f33f3c51b845ac1eccf1ab3af4e6acc8ab",
+      "source": "joongang"
+    },
+    {
+      "candidate_id": "1a25044d07a29a9ab3d67f45b52f0a69512a5bc8501ce18876f0651d84ce5b4c",
+      "source": "khan"
+    },
+    {
+      "candidate_id": "f4b3bb59b4bf773b9a11ac8bbca1645695e3254b7f437669370905d89e44271f",
+      "source": "hani"
+    },
+    {
+      "candidate_id": "482d42bcf747f6db2d6f7e26accd6c26302e2bb110fdb502a3f35f55c51065b7",
+      "source": "joongang"
+    },
+    {
+      "candidate_id": "0499d450c5ff452be62d9895326eb568e8d61c2024fa9e77a2d4aea45e487539",
+      "source": "pressian"
+    },
+    {
+      "candidate_id": "1e2e35153bf9c471023cf995d7f79f268900d8fb35b9085f1443805359ad0c63",
+      "source": "chosun"
+    },
+    {
+      "candidate_id": "92a6f00fa8da020ffa55b29b8b56ff1475bf35d9285caa07d25885916c3e65c5",
+      "source": "ohmynews"
+    },
+    {
+      "candidate_id": "0140bc9d3af0d463655bcca994526290a7c6abd76965b7ec71e057e6586427a8",
+      "source": "donga"
+    },
+    {
+      "candidate_id": "791a83daa908232f24bc4bb923d905c9db020092a8494eddb2990ba421956863",
+      "source": "joongang"
+    },
+    {
+      "candidate_id": "c102bac9d1c40618981ec00915b613e460a0edb5acc0b675a5585262688a3571",
+      "source": "chosun"
+    },
+    {
+      "candidate_id": "7f7fcda3a741150ce9e16b42c35c7d0db8860c6ddb5feca57908a900bd125896",
+      "source": "joongang"
+    },
+    {
+      "candidate_id": "376c70f2e46a1c8a68b474890ee6df2a322df622a3876e6dd5976315cbca074f",
+      "source": "khan"
+    },
+    {
+      "candidate_id": "9a94cc611c091efbd1612aec9b20f1fba5b4f38d622ab2835f359a5fab9a0645",
+      "source": "ohmynews"
+    },
+    {
+      "candidate_id": "fd9513a50e5190e47f648985a7d1b5c9fa7c57e0c301c1cde6f2ac53fde93d65",
+      "source": "chosun"
+    },
+    {
+      "candidate_id": "9d82180a59a94637c55cfaa6cca791ad664d4873218703e155b9848efb63fbc8",
+      "source": "donga"
+    }
+  ]
+}
