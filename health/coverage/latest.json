@@ -4,7 +4,7 @@
     "chosun": {
       "schema_version": 1,
       "scope": "chosun",
-      "generated_at": "2026-12-24T01:58:36.459841Z",
+      "generated_at": "2026-12-25T01:55:01.601988Z",
       "check_hours": 48.0,
       "targets": {
         "specialist": 1.0,
@@ -16,21 +16,31 @@
         "chosun": {
           "status": "pass",
           "target": 0.99,
-          "rate": 0.9988,
-          "listed": 849,
-          "captured": 848,
+          "rate": 0.996,
+          "listed": 755,
+          "captured": 752,
           "undated": 0,
-          "judged_from": "2026-12-22T01:58:36.459841Z",
-          "judged_until": "2026-12-23T22:58:36.459841Z",
-          "paths_attempted": 25,
-          "paths_succeeded": 25,
+          "judged_from": "2026-12-23T01:55:01.601988Z",
+          "judged_until": "2026-12-24T22:55:01.601988Z",
+          "paths_attempted": 23,
+          "paths_succeeded": 23,
           "errors": [],
-          "missing_total": 1,
+          "missing_total": 3,
           "missing": [
+            {
+              "url": "https://www.chosun.com/economy/startup_story/2026/07/03/JHYQQWPLKNE2NBXOJVTN5X2N3E",
+              "title": "혹한기는 집에서 따뜻하게 황톳길, 10분이면 땀 뻘뻘",
+              "published_at": "2026-12-24T20:00:02.481000Z"
+            },
             {
               "url": "https://www.chosun.com/economy/startup_story/2026/03/31/XWTK5QM3TJFVZNLSC4R3ZOCODQ",
               "title": "겨울 골칫거리 배수구 냄새 완벽 차단, 화제의 ‘하수구 트랩’ 조선몰 단독 특가 공동구매",
-              "published_at": "2026-12-23T22:46:47.689000Z"
+              "published_at": "2026-12-24T09:19:18.692000Z"
+            },
+            {
+              "url": "https://www.chosun.com/economy/realty/2026/05/27/DRNXJ5TTUJGPLFQH6HOY7ZPXL4",
+              "title": "땅집고·위캔지, 하이엔드 주방·가구 공동구매 행사",
+              "published_at": "2026-12-24T07:53:29.830000Z"
             }
           ],
           "notes": []
