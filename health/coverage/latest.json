@@ -52,40 +52,52 @@
     "all": {
       "schema_version": 1,
       "scope": "all",
-      "generated_at": "2026-12-20T18:14:45.810989Z",
+      "generated_at": "2026-12-27T18:48:15.336479Z",
       "check_hours": 168.0,
       "targets": {
         "specialist": 1.0,
         "general": 0.99
       },
-      "failing_sources": [],
-      "errored_sources": [],
+      "failing_sources": [
+        "ablenews",
+        "mediaus",
+        "ohmynews"
+      ],
+      "errored_sources": [
+        "theindigo"
+      ],
       "sources": {
         "ablenews": {
-          "status": "pass",
+          "status": "fail",
           "target": 1.0,
-          "rate": 1.0,
-          "listed": 100,
-          "captured": 100,
+          "rate": 0.989,
+          "listed": 91,
+          "captured": 90,
           "undated": 0,
-          "judged_from": "2026-12-14T08:26:20Z",
-          "judged_until": "2026-12-20T11:22:19.681263Z",
+          "judged_from": "2026-12-20T18:48:15.336479Z",
+          "judged_until": "2026-12-27T12:23:03.927792Z",
           "paths_attempted": 2,
           "paths_succeeded": 2,
           "errors": [],
-          "missing_total": 0,
-          "missing": [],
+          "missing_total": 1,
+          "missing": [
+            {
+              "url": "https://www.ablenews.co.kr/news/articleView.html?idxno=235494",
+              "title": "모바일 장애인등록증으로 고속도로 통행료 감면",
+              "published_at": "2026-12-20T23:00:00Z"
+            }
+          ],
           "notes": []
         },
         "beminor": {
           "status": "pass",
           "target": 1.0,
           "rate": 1.0,
-          "listed": 21,
-          "captured": 21,
+          "listed": 17,
+          "captured": 17,
           "undated": 0,
-          "judged_from": "2026-12-13T18:14:45.810989Z",
-          "judged_until": "2026-12-20T11:22:16.907155Z",
+          "judged_from": "2026-12-20T18:48:15.336479Z",
+          "judged_until": "2026-12-27T12:22:59.433044Z",
           "paths_attempted": 1,
           "paths_succeeded": 1,
           "errors": [],
@@ -96,26 +108,26 @@
         "chosun": {
           "status": "pass",
           "target": 0.99,
-          "rate": 0.9991,
-          "listed": 2250,
-          "captured": 2248,
+          "rate": 0.999,
+          "listed": 2063,
+          "captured": 2061,
           "undated": 0,
-          "judged_from": "2026-12-13T18:14:45.810989Z",
-          "judged_until": "2026-12-20T11:22:34.748694Z",
-          "paths_attempted": 37,
-          "paths_succeeded": 37,
+          "judged_from": "2026-12-20T18:48:15.336479Z",
+          "judged_until": "2026-12-27T12:23:18.157332Z",
+          "paths_attempted": 36,
+          "paths_succeeded": 36,
           "errors": [],
           "missing_total": 2,
           "missing": [
             {
-              "url": "https://www.chosun.com/economy/science/2026/12/20/GQ3TGYLGMZTDKYLCGQ4WEM3BMY",
-              "title": "비대면진료 24일 본격 시행…초진 처방 7일 제한·의료기관 진료 비중 30% 이내",
-              "published_at": "2026-12-20T06:19:48.395000Z"
+              "url": "https://www.chosun.com/economy/stock-finance/2026/12/27/GNSGCZTEMZQTGNJVGE3WEYRSGQ",
+              "title": "연말 맞아 ‘세테크’ 분주… “절세 한도·자산 증여 등 점검해야”",
+              "published_at": "2026-12-26T21:00:00Z"
             },
             {
-              "url": "https://www.chosun.com/international/us/2026/12/10/WFGRKPURWRCRPGDXPBONR2OUDI",
-              "title": "北 8700t급 핵잠 외형 완성단계… 美 ‘저위력 전술핵’ 딜레마",
-              "published_at": "2026-12-17T18:00:00.815000Z"
+              "url": "https://www.chosun.com/economy/tech_it/2026/12/23/MVSDAOLCMEZDMYTEMRRTGMBRG4",
+              "title": "넥슨 ‘아크 레이더스’, 동시 접속자 24만명→3만명대로 뚝… 장기 흥행 시험대",
+              "published_at": "2026-12-23T07:53:54Z"
             }
           ],
           "notes": []
@@ -124,11 +136,11 @@
           "status": "pass",
           "target": 0.99,
           "rate": 1.0,
-          "listed": 121,
-          "captured": 121,
+          "listed": 106,
+          "captured": 106,
           "undated": 0,
-          "judged_from": "2026-12-19T21:00:00Z",
-          "judged_until": "2026-12-20T11:22:02.346257Z",
+          "judged_from": "2026-12-26T22:07:03Z",
+          "judged_until": "2026-12-27T12:22:47.092833Z",
           "paths_attempted": 2,
           "paths_succeeded": 2,
           "errors": [],
@@ -143,26 +155,26 @@
           "listed": 750,
           "captured": 747,
           "undated": 30,
-          "judged_from": "2026-12-15T08:11:00Z",
-          "judged_until": "2026-12-20T11:22:16.646577Z",
+          "judged_from": "2026-12-22T04:43:00Z",
+          "judged_until": "2026-12-27T12:22:53.658301Z",
           "paths_attempted": 51,
           "paths_succeeded": 51,
           "errors": [],
           "missing_total": 3,
           "missing": [
             {
-              "url": "https://www.hani.co.kr/arti/society/society_general/1292868.html",
-              "title": "전국대학 총학 “23일 총궐기 집회…신촌서 국회로 행진”",
+              "url": "https://www.hani.co.kr/arti/politics/politics_general/1293877.html",
+              "title": "이 대통령 “국힘, 독재 비난 전에 반성부터 하시기 바란다”",
               "published_at": null
             },
             {
-              "url": "https://www.hani.co.kr/arti/international/arabafrica/1292867.html",
-              "title": "이란 테헤란서 차량 폭발로 기업 연구원 사망…“표적 암살”",
+              "url": "https://www.hani.co.kr/arti/society/schooling/1293876.html",
+              "title": "약물중독 위험 청소년, 절반이 “자살 생각해봤다”",
               "published_at": null
             },
             {
-              "url": "https://www.hani.co.kr/arti/society/labor/1292866.html",
-              "title": "국가직무능력표준·직무능력은행 회원 8만여명 휴대전화번호 등 유출",
+              "url": "https://www.hani.co.kr/arti/international/international_general/1293875.html",
+              "title": "카메룬서 프랑스 래퍼 공연 시작 전 압사 참사…“최소 21명 사망”",
               "published_at": null
             }
           ],
@@ -171,21 +183,26 @@
         "joongang": {
           "status": "pass",
           "target": 0.99,
-          "rate": 0.9994,
-          "listed": 1813,
-          "captured": 1812,
+          "rate": 0.9988,
+          "listed": 1692,
+          "captured": 1690,
           "undated": 0,
-          "judged_from": "2026-12-13T18:14:45.810989Z",
-          "judged_until": "2026-12-20T11:22:03.922331Z",
+          "judged_from": "2026-12-20T18:48:15.336479Z",
+          "judged_until": "2026-12-27T12:22:45.341585Z",
           "paths_attempted": 9,
           "paths_succeeded": 9,
           "errors": [],
-          "missing_total": 1,
+          "missing_total": 2,
           "missing": [
             {
-              "url": "https://www.joongang.co.kr/article/25488379",
-              "title": "日어부 칼에 참수당했다…모슬포 바닷가 ‘다섯 의사’ 비석",
-              "published_at": "2026-12-17T01:13:57Z"
+              "url": "https://www.joongang.co.kr/article/25490242",
+              "title": "2월인데도 녹색잎 천지다…제주에 숨겨진 ‘아바타의 숲’",
+              "published_at": "2026-12-23T07:11:48Z"
+            },
+            {
+              "url": "https://www.joongang.co.kr/article/25490239",
+              "title": "“고춧가루 풀 거면 딴데 가세요” 맑은 닭한마리 사장님의 뚝심",
+              "published_at": "2026-12-23T07:09:51Z"
             }
           ],
           "notes": []
@@ -194,11 +211,11 @@
           "status": "pass",
           "target": 0.99,
           "rate": 1.0,
-          "listed": 107,
-          "captured": 107,
+          "listed": 161,
+          "captured": 161,
           "undated": 0,
-          "judged_from": "2026-12-19T21:00:04Z",
-          "judged_until": "2026-12-20T11:22:04.964484Z",
+          "judged_from": "2026-12-26T22:00:00Z",
+          "judged_until": "2026-12-27T12:22:53.948205Z",
           "paths_attempted": 1,
           "paths_succeeded": 1,
           "errors": [],
@@ -210,11 +227,11 @@
           "status": "pass",
           "target": 1.0,
           "rate": 1.0,
-          "listed": 100,
-          "captured": 100,
+          "listed": 82,
+          "captured": 82,
           "undated": 0,
-          "judged_from": "2026-12-13T21:30:04Z",
-          "judged_until": "2026-12-20T11:22:11.937849Z",
+          "judged_from": "2026-12-20T18:48:15.336479Z",
+          "judged_until": "2026-12-27T12:22:56.694325Z",
           "paths_attempted": 1,
           "paths_succeeded": 1,
           "errors": [],
@@ -223,62 +240,74 @@
           "notes": []
         },
         "mediaus": {
-          "status": "pass",
+          "status": "fail",
           "target": 0.99,
-          "rate": 1.0,
-          "listed": 100,
-          "captured": 100,
+          "rate": 0.9898,
+          "listed": 98,
+          "captured": 97,
           "undated": 0,
-          "judged_from": "2026-12-14T07:56:31Z",
-          "judged_until": "2026-12-20T11:22:14.122922Z",
+          "judged_from": "2026-12-20T18:48:15.336479Z",
+          "judged_until": "2026-12-27T12:23:00.273718Z",
           "paths_attempted": 1,
           "paths_succeeded": 1,
           "errors": [],
-          "missing_total": 0,
-          "missing": [],
+          "missing_total": 1,
+          "missing": [
+            {
+              "url": "https://www.mediaus.co.kr/news/articleView.html?idxno=319796",
+              "title": "KT&G 차기 사장 선임 착수…공정한 경쟁의 문은 열려 있는가",
+              "published_at": "2026-12-26T00:00:00Z"
+            }
+          ],
           "notes": []
         },
         "newscham": {
           "status": "pass",
           "target": 1.0,
           "rate": 1.0,
-          "listed": 32,
-          "captured": 32,
+          "listed": 23,
+          "captured": 23,
           "undated": 0,
-          "judged_from": "2026-12-13T18:14:45.810989Z",
-          "judged_until": "2026-12-20T11:22:15.225107Z",
+          "judged_from": "2026-12-20T18:48:15.336479Z",
+          "judged_until": "2026-12-27T12:23:01.328482Z",
           "paths_attempted": 22,
-          "paths_succeeded": 6,
+          "paths_succeeded": 5,
           "errors": [],
           "missing_total": 0,
           "missing": [],
           "notes": []
         },
         "ohmynews": {
-          "status": "pass",
+          "status": "fail",
           "target": 0.99,
-          "rate": 1.0,
-          "listed": 98,
-          "captured": 98,
+          "rate": 0.9859,
+          "listed": 71,
+          "captured": 70,
           "undated": 0,
-          "judged_from": "2026-12-18T21:43:52Z",
-          "judged_until": "2026-12-20T11:22:06.112909Z",
+          "judged_from": "2026-12-26T01:30:04Z",
+          "judged_until": "2026-12-27T12:22:49.300540Z",
           "paths_attempted": 1,
           "paths_succeeded": 1,
           "errors": [],
-          "missing_total": 0,
-          "missing": [],
+          "missing_total": 1,
+          "missing": [
+            {
+              "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296627",
+              "title": "안타까운 현실... 이게 정부가 말하는 '모두의OO'이 맞나",
+              "published_at": "2026-12-26T01:59:49Z"
+            }
+          ],
           "notes": []
         },
         "pressian": {
           "status": "pass",
           "target": 0.99,
           "rate": 1.0,
-          "listed": 92,
-          "captured": 92,
+          "listed": 52,
+          "captured": 52,
           "undated": 0,
-          "judged_from": "2026-12-18T23:39:07Z",
-          "judged_until": "2026-12-20T11:22:09.139840Z",
+          "judged_from": "2026-12-25T23:24:23Z",
+          "judged_until": "2026-12-27T12:22:53.670386Z",
           "paths_attempted": 2,
           "paths_succeeded": 2,
           "errors": [],
@@ -290,11 +319,11 @@
           "status": "pass",
           "target": 0.99,
           "rate": 1.0,
-          "listed": 62,
-          "captured": 62,
+          "listed": 49,
+          "captured": 49,
           "undated": 0,
-          "judged_from": "2026-12-13T18:14:45.810989Z",
-          "judged_until": "2026-12-20T11:22:08.250500Z",
+          "judged_from": "2026-12-20T18:48:15.336479Z",
+          "judged_until": "2026-12-27T12:22:55.857853Z",
           "paths_attempted": 1,
           "paths_succeeded": 1,
           "errors": [],
@@ -303,20 +332,25 @@
           "notes": []
         },
         "theindigo": {
-          "status": "pass",
+          "status": "error",
           "target": 1.0,
-          "rate": 1.0,
-          "listed": 23,
-          "captured": 23,
+          "rate": null,
+          "listed": 0,
+          "captured": 0,
           "undated": 0,
-          "judged_from": "2026-12-13T22:00:00Z",
-          "judged_until": "2026-12-20T11:22:19.155044Z",
+          "judged_from": null,
+          "judged_until": "2026-12-27T12:23:04.690937Z",
           "paths_attempted": 1,
-          "paths_succeeded": 1,
-          "errors": [],
+          "paths_succeeded": 0,
+          "errors": [
+            "/wp-json/wp/v2/posts: HttpRequestError: GET failed: https://theindigo.co.kr/wp-json/wp/v2/posts?per_page=100&after=2026-12-20T18%3A48%3A15Z&before=2026-12-27T18"
+          ],
           "missing_total": 0,
           "missing": [],
-          "notes": []
+          "notes": [
+            "발행 시각이 있는 목록 항목이 없어 구간을 판정할 수 없음",
+            "모든 목록 경로가 실패해 판정하지 않음"
+          ]
         }
       }
     }
