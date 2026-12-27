@@ -4,38 +4,45 @@
     "chosun": {
       "schema_version": 1,
       "scope": "chosun",
-      "generated_at": "2026-12-26T01:50:15.607586Z",
+      "generated_at": "2026-12-27T01:03:37.631944Z",
       "check_hours": 48.0,
       "targets": {
         "specialist": 1.0,
         "general": 0.99
       },
-      "failing_sources": [],
+      "failing_sources": [
+        "chosun"
+      ],
       "errored_sources": [],
       "sources": {
         "chosun": {
-          "status": "pass",
+          "status": "fail",
           "target": 0.99,
-          "rate": 0.9958,
-          "listed": 475,
-          "captured": 473,
+          "rate": 0.989,
+          "listed": 273,
+          "captured": 270,
           "undated": 0,
-          "judged_from": "2026-12-24T01:50:15.607586Z",
-          "judged_until": "2026-12-25T22:50:15.607586Z",
-          "paths_attempted": 21,
-          "paths_succeeded": 21,
+          "judged_from": "2026-12-25T01:03:37.631944Z",
+          "judged_until": "2026-12-26T22:03:37.631944Z",
+          "paths_attempted": 19,
+          "paths_succeeded": 19,
           "errors": [],
-          "missing_total": 2,
+          "missing_total": 3,
           "missing": [
+            {
+              "url": "https://www.chosun.com/economy/startup_story/2025/10/21/JRDENJFXKRHBPBU4JWOEMUT3EU",
+              "title": "이게 진짜 원조, 1975년 문 연 ‘큰아들집’ 양평특해장국 1인분 4700원 초특가",
+              "published_at": "2026-12-26T20:19:00.467000Z"
+            },
+            {
+              "url": "https://www.chosun.com/economy/startup_story/2026/01/19/SI4XCG2GGBF6NLNOLBOBPUR2L4",
+              "title": "매일 8시간 써도 전기요금 월 2만원대, 난방비 확 줄이는 카본 히터 5만원대 특가",
+              "published_at": "2026-12-26T20:10:00.524000Z"
+            },
             {
               "url": "https://www.chosun.com/economy/startup_story/2026/03/31/XWTK5QM3TJFVZNLSC4R3ZOCODQ",
               "title": "겨울 골칫거리 배수구 냄새 완벽 차단, 화제의 ‘하수구 트랩’ 조선몰 단독 특가 공동구매",
-              "published_at": "2026-12-25T05:28:11.135000Z"
-            },
-            {
-              "url": "https://www.chosun.com/economy/startup_story/2026/07/03/JHYQQWPLKNE2NBXOJVTN5X2N3E",
-              "title": "혹한기는 집에서 따뜻하게 황톳길, 10분이면 땀 뻘뻘",
-              "published_at": "2026-12-24T20:00:02.481000Z"
+              "published_at": "2026-12-26T20:05:00.681000Z"
             }
           ],
           "notes": []
