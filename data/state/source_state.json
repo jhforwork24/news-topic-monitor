@@ -2,69 +2,67 @@
   "version": 1,
   "sources": {
     "chosun": {
-      "last_run_at": "2026-12-28T23:01:55.804493Z",
+      "last_run_at": "2026-12-28T23:11:31.389177Z",
       "success": true,
-      "discovered": 1029,
+      "discovered": 1025,
       "errors": [],
-      "last_success_at": "2026-12-28T23:01:55.804493Z",
+      "last_success_at": "2026-12-28T23:11:31.389177Z",
       "discovery_status": "complete",
-      "last_complete_at": "2026-12-28T23:01:55.804493Z"
+      "last_complete_at": "2026-12-28T23:11:31.389177Z"
     },
     "joongang": {
-      "last_run_at": "2026-12-28T22:58:13.260180Z",
+      "last_run_at": "2026-12-28T23:07:35.628484Z",
       "success": true,
-      "discovered": 286,
+      "discovered": 287,
       "errors": [],
-      "last_success_at": "2026-12-28T22:58:13.260180Z",
+      "last_success_at": "2026-12-28T23:07:35.628484Z",
       "discovery_status": "complete",
-      "last_complete_at": "2026-12-28T22:58:13.260180Z"
+      "last_complete_at": "2026-12-28T23:07:35.628484Z"
     },
     "donga": {
-      "last_run_at": "2026-12-28T22:57:50.409214Z",
+      "last_run_at": "2026-12-28T23:07:26.953321Z",
       "success": true,
-      "discovered": 531,
+      "discovered": 533,
       "errors": [],
-      "last_success_at": "2026-12-28T22:57:50.409214Z",
+      "last_success_at": "2026-12-28T23:07:26.953321Z",
       "discovery_status": "complete",
-      "last_complete_at": "2026-12-28T22:57:50.409214Z"
+      "last_complete_at": "2026-12-28T23:07:26.953321Z"
     },
     "hani": {
-      "last_run_at": "2026-12-28T22:57:50.260077Z",
+      "last_run_at": "2026-12-28T23:07:11.220437Z",
       "success": true,
       "discovered": 30,
       "errors": [],
-      "last_success_at": "2026-12-28T22:57:50.260077Z",
+      "last_success_at": "2026-12-28T23:07:11.220437Z",
       "discovery_status": "complete",
-      "last_complete_at": "2026-12-28T22:57:50.260077Z"
+      "last_complete_at": "2026-12-28T23:07:11.220437Z"
     },
     "khan": {
-      "last_run_at": "2026-12-28T22:58:18.973366Z",
+      "last_run_at": "2026-12-28T23:07:43.797704Z",
       "success": true,
-      "discovered": 255,
+      "discovered": 257,
       "errors": [],
-      "last_success_at": "2026-12-28T22:58:18.973366Z",
+      "last_success_at": "2026-12-28T23:07:43.797704Z",
       "discovery_status": "complete",
-      "last_complete_at": "2026-12-28T22:58:18.973366Z"
+      "last_complete_at": "2026-12-28T23:07:43.797704Z"
     },
     "ohmynews": {
-      "last_run_at": "2026-12-28T22:58:03.121850Z",
+      "last_run_at": "2026-12-28T23:07:39.262944Z",
       "success": true,
       "discovered": 165,
       "errors": [],
-      "last_success_at": "2026-12-28T22:58:03.121850Z",
+      "last_success_at": "2026-12-28T23:07:39.262944Z",
       "discovery_status": "complete",
-      "last_complete_at": "2026-12-28T22:58:03.121850Z"
+      "last_complete_at": "2026-12-28T23:07:39.262944Z"
     },
     "pressian": {
-      "last_run_at": "2026-12-28T22:58:36.931160Z",
-      "success": false,
-      "discovered": 0,
-      "errors": [
-        "all discovery paths failed: https://www.pressian.com/api/v3/site/rss/news: robots.txt unavailable for www.pressian.com: GET failed after retries: https://www.pressian.com/robots.txt: timed out; https://www.pressian.com/sitemap/news.xml: robots.txt unavailable for www.pressian.com: GET failed after retries: https://www.pressian.com/robots.txt: timed out"
-      ],
-      "last_success_at": "2026-12-28T22:43:55.925885Z",
-      "discovery_status": "unavailable",
-      "last_complete_at": "2026-12-28T22:43:55.925885Z"
+      "last_run_at": "2026-12-28T23:07:51.872050Z",
+      "success": true,
+      "discovered": 268,
+      "errors": [],
+      "last_success_at": "2026-12-28T23:07:51.872050Z",
+      "discovery_status": "complete",
+      "last_complete_at": "2026-12-28T23:07:51.872050Z"
     },
     "newscham": {
       "last_run_at": "2026-12-28T22:43:43.651543Z",
@@ -76,39 +74,41 @@
       "last_complete_at": "2026-12-28T22:43:43.651543Z"
     },
     "labortoday": {
-      "last_run_at": "2026-12-28T22:59:04.813232Z",
+      "last_run_at": "2026-12-28T23:08:30.063517Z",
       "success": true,
       "discovered": 100,
       "errors": [],
-      "last_success_at": "2026-12-28T22:59:04.813232Z",
+      "last_success_at": "2026-12-28T23:08:30.063517Z",
       "discovery_status": "complete",
-      "last_complete_at": "2026-12-28T22:59:04.813232Z"
+      "last_complete_at": "2026-12-28T23:08:30.063517Z"
     },
     "beminor": {
-      "last_run_at": "2026-12-28T22:58:21.736694Z",
+      "last_run_at": "2026-12-28T23:07:46.361949Z",
       "success": true,
       "discovered": 100,
       "errors": [],
-      "last_success_at": "2026-12-28T22:58:21.736694Z",
+      "last_success_at": "2026-12-28T23:07:46.361949Z",
       "discovery_status": "complete",
-      "last_complete_at": "2026-12-28T22:58:21.736694Z"
+      "last_complete_at": "2026-12-28T23:07:46.361949Z"
     },
     "ablenews": {
-      "last_run_at": "2026-12-28T22:58:26.171741Z",
+      "last_run_at": "2026-12-28T23:07:50.757240Z",
       "success": true,
       "discovered": 100,
       "errors": [],
-      "last_success_at": "2026-12-28T22:58:26.171741Z",
+      "last_success_at": "2026-12-28T23:07:50.757240Z",
       "discovery_status": "complete",
-      "last_complete_at": "2026-12-28T22:58:26.171741Z"
+      "last_complete_at": "2026-12-28T23:07:50.757240Z"
     },
     "theindigo": {
-      "last_run_at": "2026-12-28T22:58:28.450112Z",
-      "success": true,
+      "last_run_at": "2026-12-28T23:07:52.918159Z",
+      "success": false,
       "discovered": 0,
-      "errors": [],
+      "errors": [
+        "all discovery paths failed: https://theindigo.co.kr/wp-json/wp/v2/posts?per_page=100&after=2026-12-28T20%3A00%3A00Z&before=2026-12-28T23%3A06%3A32Z&orderby=date&order=desc&_fields=id%2Cdate_gmt%2Cmodified_gmt%2Clink%2Ctitle%2Cexcerpt%2Ccategories: GET failed: https://theindigo.co.kr/wp-json/wp/v2/posts?per_page=100&after=2026-12-28T20%3A00%3A00Z&before=2026-12-28T23%3A06%3A32Z&orderby=date&order=desc&_fields=id%2Cdate_gmt%2Cmodified_gmt%2Clink%2Ctitle%2Cexcerpt%2Ccategories: HTTP 415"
+      ],
       "last_success_at": "2026-12-28T22:58:28.450112Z",
-      "discovery_status": "complete",
+      "discovery_status": "unavailable",
       "last_complete_at": "2026-12-28T22:58:28.450112Z"
     },
     "kbs": {

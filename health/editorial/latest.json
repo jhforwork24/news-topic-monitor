@@ -9,15 +9,15 @@
   "published_issue_count": 17,
   "validator_fatal_errors": 0,
   "phase_durations_seconds": {
-    "api_preflight": 1.457,
+    "api_preflight": 1.095,
     "assurance": 0.004,
-    "bridge_import_validation": 8.64,
+    "bridge_import_validation": 8.363,
     "census_retry": 0.0,
-    "final_state_recrawl": 287.482,
-    "gap_reverse_search": 142.25,
+    "final_state_recrawl": 299.238,
+    "gap_reverse_search": 136.241,
     "late_recovered_sources": 0.0,
-    "total": 469.642
+    "total": 467.087
   },
   "error": "publish gate blocked publication: final-state revalidation이 COMPLETE가 아님",
-  "completed_at": "2026-12-28T23:04:48.634987Z"
+  "completed_at": "2026-12-28T23:14:12.486559Z"
 }
