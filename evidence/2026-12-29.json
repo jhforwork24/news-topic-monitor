@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "report_date": "2026-12-29",
-  "generated_at": "2026-12-28T23:14:09.730623Z",
+  "generated_at": "2026-12-28T23:27:16.377048Z",
   "articles": [
     {
       "candidate_id": "530401eaf37799501356f618c3c693517a2b71f5abde44545cda572a0810c148",
@@ -70894,27 +70894,6 @@
       "primary_source_validation": "pending"
     },
     {
-      "candidate_id": "adaeb9de21d138b895db616a6e5d2ff5b171d2bba29a9ebee10345af8b99ae37",
-      "canonical_url": "https://www.chosun.com/sports/world-football/2026/12/29/GV2LWU7MXBADNJUWDBK47MMWY4",
-      "title": "래시퍼드 쐐기골… 맨유 강등권 벗어나",
-      "outlet": "chosun",
-      "reporter": "장민석 기자",
-      "published_at": "2026-12-28T04:30:30.804000Z",
-      "modified_at": "2026-12-28T22:24:42.536000Z",
-      "discovered_at": "2026-12-28T22:31:52.999668Z",
-      "last_checked_at": "2026-12-28T23:08:42.407125Z",
-      "discovery_route": [
-        "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
-        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
-        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/sports/?outputType=xml"
-      ],
-      "full_body_status": "fetched",
-      "body_hash": "6c461bd1ad49126d4c56f9ada54f507b6d33503afaa4243eded4e549687fcff2",
-      "verification_grade": "A",
-      "issue_id": null,
-      "primary_source_validation": "not_required"
-    },
-    {
       "candidate_id": "b5e03b90ed960d5dc2fccb8dafb707297fbe69b817702f95583092771ace9a58",
       "canonical_url": "https://www.chosun.com/sports/sports_general/2026/12/25/AWVPVLK2QZDFBIIIIVJ45QNBIA",
       "title": "[제31회 LG배 조선일보 기왕전] 방향 착오",
@@ -90734,7 +90713,7 @@
       "published_at": "2026-12-28T11:20:39.261000Z",
       "modified_at": "2026-12-28T23:04:51.970000Z",
       "discovered_at": "2026-12-28T11:36:51.646249Z",
-      "last_checked_at": "2026-12-28T23:07:22.540856Z",
+      "last_checked_at": "2026-12-28T23:20:47.702210Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
@@ -90847,19 +90826,19 @@
     {
       "candidate_id": "8e441ae806866cecbc99a3a57df4860770a96b1edb152536602bfc9bd3c250a5",
       "canonical_url": "https://www.chosun.com/english/kpop-culture-en/2026/12/28/BO2BKSLC2NF7PH2KH4GZZYYILE",
-      "title": "Hwasa's Reported 400 Million Won Performance Fee at Taiwanese Company Party Draws Attention",
+      "title": "Hwasa Performs at Taiwanese Company Year-End Party for Reported 400 Million Won",
       "outlet": "chosun",
-      "reporter": null,
-      "published_at": "2026-12-28T11:22:10.639000Z",
-      "modified_at": "2026-12-28T11:22:10.639000Z",
+      "reporter": "OSEN",
+      "published_at": "2026-12-28T11:22:10.426000Z",
+      "modified_at": "2026-12-28T23:17:05.680000Z",
       "discovered_at": "2026-12-28T11:36:53.938855Z",
-      "last_checked_at": "2026-12-28T11:36:53.938855Z",
+      "last_checked_at": "2026-12-28T23:23:11.058180Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
       ],
-      "full_body_status": "skipped_irrelevant",
-      "body_hash": null,
-      "verification_grade": "B",
+      "full_body_status": "fetched",
+      "body_hash": "200e7f011462d549e3ef4199f4c6b9604042075852e1e1e6cd9dbec156225404",
+      "verification_grade": "A",
       "issue_id": null,
       "primary_source_validation": "not_required"
     },
@@ -92811,7 +92790,7 @@
       "published_at": "2026-12-28T12:06:00Z",
       "modified_at": "2026-12-28T12:13:00Z",
       "discovered_at": "2026-12-28T22:31:11.350256Z",
-      "last_checked_at": "2026-12-28T23:07:11.218887Z",
+      "last_checked_at": "2026-12-28T23:20:14.978317Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=2"
@@ -93963,7 +93942,7 @@
       "published_at": "2026-12-28T12:38:00Z",
       "modified_at": "2026-12-28T12:43:00Z",
       "discovered_at": "2026-12-28T22:31:11.350010Z",
-      "last_checked_at": "2026-12-28T23:07:11.218210Z",
+      "last_checked_at": "2026-12-28T23:20:14.977373Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=2"
@@ -94136,7 +94115,7 @@
       "published_at": "2026-12-28T12:48:00Z",
       "modified_at": "2026-12-28T14:18:00Z",
       "discovered_at": "2026-12-28T22:31:11.349757Z",
-      "last_checked_at": "2026-12-28T23:07:11.217371Z",
+      "last_checked_at": "2026-12-28T23:20:14.976385Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=2"
@@ -94519,7 +94498,7 @@
       "published_at": "2026-12-28T13:10:00Z",
       "modified_at": "2026-12-28T13:14:00Z",
       "discovered_at": "2026-12-28T22:31:11.349411Z",
-      "last_checked_at": "2026-12-28T23:07:11.216697Z",
+      "last_checked_at": "2026-12-28T23:20:14.975210Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=2"
@@ -94596,7 +94575,7 @@
       "published_at": "2026-12-28T13:14:00Z",
       "modified_at": "2026-12-28T16:01:00Z",
       "discovered_at": "2026-12-28T22:31:11.349170Z",
-      "last_checked_at": "2026-12-28T23:07:11.215962Z",
+      "last_checked_at": "2026-12-28T23:20:14.974213Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=2"
@@ -94675,7 +94654,7 @@
       "published_at": "2026-12-28T13:16:00Z",
       "modified_at": "2026-12-28T14:18:00Z",
       "discovered_at": "2026-12-28T22:31:11.348925Z",
-      "last_checked_at": "2026-12-28T23:07:11.215119Z",
+      "last_checked_at": "2026-12-28T23:20:14.973007Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=2"
@@ -94715,7 +94694,7 @@
       "published_at": "2026-12-28T13:17:00Z",
       "modified_at": "2026-12-28T15:17:00Z",
       "discovered_at": "2026-12-28T22:31:11.348646Z",
-      "last_checked_at": "2026-12-28T23:07:11.214497Z",
+      "last_checked_at": "2026-12-28T23:20:14.887659Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=2"
@@ -94735,7 +94714,7 @@
       "published_at": "2026-12-28T13:18:00Z",
       "modified_at": "2026-12-28T14:18:00Z",
       "discovered_at": "2026-12-28T22:31:11.348403Z",
-      "last_checked_at": "2026-12-28T23:07:11.213828Z",
+      "last_checked_at": "2026-12-28T23:20:14.886646Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=2"
@@ -94986,7 +94965,7 @@
       "published_at": "2026-12-28T13:33:00Z",
       "modified_at": "2026-12-28T13:57:00Z",
       "discovered_at": "2026-12-28T22:31:11.348160Z",
-      "last_checked_at": "2026-12-28T23:07:11.212950Z",
+      "last_checked_at": "2026-12-28T23:20:14.885621Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=2"
@@ -95084,7 +95063,7 @@
       "published_at": "2026-12-28T13:40:00Z",
       "modified_at": "2026-12-28T13:59:00Z",
       "discovered_at": "2026-12-28T22:31:11.347915Z",
-      "last_checked_at": "2026-12-28T23:07:11.212258Z",
+      "last_checked_at": "2026-12-28T23:20:14.884393Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=2"
@@ -97513,7 +97492,7 @@
       "published_at": "2026-12-28T15:04:58.557000Z",
       "modified_at": "2026-12-28T22:45:45.830000Z",
       "discovered_at": "2026-12-28T22:31:55.154095Z",
-      "last_checked_at": "2026-12-28T23:08:09.985881Z",
+      "last_checked_at": "2026-12-28T23:21:35.588957Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/entertainments/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
@@ -97613,7 +97592,7 @@
       "published_at": "2026-12-28T15:06:58.740000Z",
       "modified_at": "2026-12-28T22:56:39.194000Z",
       "discovered_at": "2026-12-28T22:31:55.148249Z",
-      "last_checked_at": "2026-12-28T23:07:45.085120Z",
+      "last_checked_at": "2026-12-28T23:21:11.635978Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/sports/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
@@ -97674,7 +97653,7 @@
       "published_at": "2026-12-28T15:08:57.658000Z",
       "modified_at": "2026-12-28T23:01:57.709000Z",
       "discovered_at": "2026-12-28T23:10:00.611458Z",
-      "last_checked_at": "2026-12-28T23:10:00.611458Z",
+      "last_checked_at": "2026-12-28T23:23:39.063740Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
       ],
@@ -97703,6 +97682,25 @@
       "verification_grade": "A",
       "issue_id": null,
       "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "2157e57e1e1e442fae836e3db99303d3ba4b7316bff18fc8ca7a45f40b49efda",
+      "canonical_url": "https://www.chosun.com/english/kpop-culture-en/2026/12/29/STY76OJJS5D7VNB4XE3YWWCISM",
+      "title": "KBS Comedians Confirm Military Discipline Culture Has Disappeared",
+      "outlet": "chosun",
+      "reporter": "OSEN",
+      "published_at": "2026-12-28T15:09:33.203000Z",
+      "modified_at": "2026-12-28T23:04:56.476000Z",
+      "discovered_at": "2026-12-28T23:24:07.593597Z",
+      "last_checked_at": "2026-12-28T23:24:07.593597Z",
+      "discovery_route": [
+        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "3b2324f37cf485114988c700bea8253d64680779d474f58bfba4874c88aa9283",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "not_required"
     },
     {
       "candidate_id": "dbaa85b78828743ec4fea3b7bfa98b22ffa5cefa9c4818143903151820bff917",
@@ -99215,25 +99213,6 @@
       "primary_source_validation": "pending"
     },
     {
-      "candidate_id": "aec3afecfb788df7ee771e39d1e58bf3356310cceadbaacdc26267b0519524ba",
-      "canonical_url": "https://www.chosun.com/english/market-money-en/2026/12/29/ZCFQHKFQKJDSDB56WDB6TZHHSM",
-      "title": "Local Governments With Weak Finances Plan Up to 300,000 Won Per-Person Lunar New Year Payments",
-      "outlet": "chosun",
-      "reporter": "Kim Eun-jeong",
-      "published_at": "2026-12-28T15:32:52.582000Z",
-      "modified_at": "2026-12-28T22:15:15.094000Z",
-      "discovered_at": "2026-12-28T22:31:53.021310Z",
-      "last_checked_at": "2026-12-28T23:11:18.471853Z",
-      "discovery_route": [
-        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
-      ],
-      "full_body_status": "fetched",
-      "body_hash": "8c331573a07472ca471436fba7191a8441ba8a7610e1d21de232e588cd596462",
-      "verification_grade": "A",
-      "issue_id": null,
-      "primary_source_validation": "pending"
-    },
-    {
       "candidate_id": "8c51ad5224b3285922c377be4fc832428a7f51cdb3febe6f3974867157242fd2",
       "canonical_url": "https://www.chosun.com/economy/industry-company/2026/12/29/GNDLSG53ERAFHLZSYPV5S7ZJGI",
       "title": "친환경 선박 급증… ‘바다 위 충전소’ LNG 벙커링선 뜬다",
@@ -99530,25 +99509,6 @@
       "full_body_status": "skipped_irrelevant",
       "body_hash": null,
       "verification_grade": "B",
-      "issue_id": null,
-      "primary_source_validation": "not_required"
-    },
-    {
-      "candidate_id": "61757200295a9b3b1bc87625c83afbe3147e8a5073b047c851bd233d6c09e4bf",
-      "canonical_url": "https://www.chosun.com/english/industry-en/2026/12/29/W7J5K3IOSVHYRB5QNPFILGZX6A",
-      "title": "BYD to Offer Free City Autonomous Driving on 3 Million Vehicles",
-      "outlet": "chosun",
-      "reporter": "Cho Jaehyun",
-      "published_at": "2026-12-28T15:34:39.064000Z",
-      "modified_at": "2026-12-28T22:14:14.460000Z",
-      "discovered_at": "2026-12-28T22:31:53.021486Z",
-      "last_checked_at": "2026-12-28T23:11:21.980051Z",
-      "discovery_route": [
-        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
-      ],
-      "full_body_status": "fetched",
-      "body_hash": "14a62cb8569c922958dc922612d2bc53ee85ae78d161dba821675d15cbd1053d",
-      "verification_grade": "A",
       "issue_id": null,
       "primary_source_validation": "not_required"
     },
@@ -99872,25 +99832,6 @@
       "primary_source_validation": "not_required"
     },
     {
-      "candidate_id": "af415229049738553cc72ad8d5c954a404be1d76081b378055a6bf4a8d337eea",
-      "canonical_url": "https://www.chosun.com/english/market-money-en/2026/12/29/3WH6CGT77NCBTEATGW7IL3CMQ4",
-      "title": "Daishin Securities Researcher Says AI Revolution Will Continue for Nine More Years",
-      "outlet": "chosun",
-      "reporter": "Kwak Chang-yeol",
-      "published_at": "2026-12-28T15:39:28.046000Z",
-      "modified_at": "2026-12-28T22:26:22.144000Z",
-      "discovered_at": "2026-12-28T22:31:53.020539Z",
-      "last_checked_at": "2026-12-28T23:11:02.109957Z",
-      "discovery_route": [
-        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
-      ],
-      "full_body_status": "fetched",
-      "body_hash": "800d1f112bbdfbaf9b8276cd29a7cd796cc1c5a85a3d305bf60425c9c5653967",
-      "verification_grade": "A",
-      "issue_id": null,
-      "primary_source_validation": "pending"
-    },
-    {
       "candidate_id": "fe4623182005970d5f0579d0ac4dadf9f1eb7df12d1c491207eeffa1a4e636b3",
       "canonical_url": "https://www.joongang.co.kr/article/25491494",
       "title": "[사진] 트럼프가 SNS에 공개한 쿠바 무기들",
@@ -100191,25 +100132,6 @@
       "primary_source_validation": "pending"
     },
     {
-      "candidate_id": "944d540aad14ed85fc05b3ff8f34b9582daad9799aa48e8580f60e1586b365b2",
-      "canonical_url": "https://www.chosun.com/english/sports-en/2026/12/29/BNSPWAG4BJE4NP6SYFW7CHTKGA",
-      "title": "Rashford Seals Win as Manchester United Escapes Relegation Zone",
-      "outlet": "chosun",
-      "reporter": "Chang Min-seok",
-      "published_at": "2026-12-28T15:46:41.309000Z",
-      "modified_at": "2026-12-28T22:25:58.476000Z",
-      "discovered_at": "2026-12-28T22:31:53.020184Z",
-      "last_checked_at": "2026-12-28T23:10:52.965969Z",
-      "discovery_route": [
-        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
-      ],
-      "full_body_status": "fetched",
-      "body_hash": "1bc945d8a872816183223086c5428f6f3b8709f844ec5ee6fcce97162d54936b",
-      "verification_grade": "A",
-      "issue_id": null,
-      "primary_source_validation": "not_required"
-    },
-    {
       "candidate_id": "09d7b9975022394fa0fd93fb7cb6fa95e9e50abeaf43d908df88ce6fea247174",
       "canonical_url": "https://www.khan.co.kr/article/202612290050001",
       "title": "트럼프, 쿠바 공습 정당화하며 “미국에 직접적 위협”…무기 제공국은 함구",
@@ -100246,25 +100168,6 @@
       "verification_grade": "A",
       "issue_id": null,
       "primary_source_validation": "not_required"
-    },
-    {
-      "candidate_id": "ae2dc3552ee8aed61d335cd645f8b239878639e2a93f60a8f06a49e1237898ef",
-      "canonical_url": "https://www.chosun.com/english/world-en/2026/12/29/PS7BYVZO35FBVAWWDIJ7RLNFNM",
-      "title": "U.S. Screen Golf Population Hits 10.6 Million, 80% Under 40",
-      "outlet": "chosun",
-      "reporter": "Kang Woo-seok",
-      "published_at": "2026-12-28T15:51:56.177000Z",
-      "modified_at": "2026-12-28T22:25:15.393000Z",
-      "discovered_at": "2026-12-28T22:31:53.020366Z",
-      "last_checked_at": "2026-12-28T23:10:57.915518Z",
-      "discovery_route": [
-        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
-      ],
-      "full_body_status": "fetched",
-      "body_hash": "a798ec0cab4398a7f1dcbd1bf096cbf27e73cc4a04c509809dab57e7a0304100",
-      "verification_grade": "A",
-      "issue_id": null,
-      "primary_source_validation": "pending"
     },
     {
       "candidate_id": "3f43a9baf1c790fe161e97241ab7dd86fb2dcb93b95ee57959a7f551573250a1",
@@ -100429,7 +100332,7 @@
       "published_at": "2026-12-28T16:00:24.851000Z",
       "modified_at": "2026-12-28T22:53:25.034000Z",
       "discovered_at": "2026-12-28T22:31:53.020867Z",
-      "last_checked_at": "2026-12-28T23:10:21.577311Z",
+      "last_checked_at": "2026-12-28T23:23:55.062338Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
       ],
@@ -100717,7 +100620,7 @@
       "published_at": "2026-12-28T16:20:00Z",
       "modified_at": "2026-12-28T16:44:00Z",
       "discovered_at": "2026-12-28T22:31:11.347622Z",
-      "last_checked_at": "2026-12-28T23:07:11.211374Z",
+      "last_checked_at": "2026-12-28T23:20:14.883425Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=2"
@@ -100794,7 +100697,7 @@
       "published_at": "2026-12-28T16:38:00Z",
       "modified_at": "2026-12-28T16:43:00Z",
       "discovered_at": "2026-12-28T22:31:11.347366Z",
-      "last_checked_at": "2026-12-28T23:07:11.210285Z",
+      "last_checked_at": "2026-12-28T23:20:14.882423Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=2"
@@ -100933,7 +100836,7 @@
       "published_at": "2026-12-28T16:59:00Z",
       "modified_at": "2026-12-28T17:03:00Z",
       "discovered_at": "2026-12-28T22:31:11.347120Z",
-      "last_checked_at": "2026-12-28T23:07:11.209647Z",
+      "last_checked_at": "2026-12-28T23:20:14.881230Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=2"
@@ -100992,7 +100895,7 @@
       "published_at": "2026-12-28T17:52:00Z",
       "modified_at": "2026-12-28T22:00:00Z",
       "discovered_at": "2026-12-28T22:31:11.346860Z",
-      "last_checked_at": "2026-12-28T23:07:11.208876Z",
+      "last_checked_at": "2026-12-28T23:20:14.878726Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=1"
@@ -101012,16 +100915,16 @@
       "published_at": "2026-12-28T17:54:00Z",
       "modified_at": "2026-12-28T22:15:00Z",
       "discovered_at": "2026-12-28T22:31:11.346552Z",
-      "last_checked_at": "2026-12-28T22:38:48.082356Z",
+      "last_checked_at": "2026-12-28T23:20:14.876096Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=1"
       ],
-      "full_body_status": "fetched",
-      "body_hash": "a92229c540b07a7de7688d9f2bc642d460e983ce532658d4998059f1c52c8ef3",
-      "verification_grade": "A",
+      "full_body_status": "skipped_irrelevant",
+      "body_hash": null,
+      "verification_grade": "B",
       "issue_id": null,
-      "primary_source_validation": "pending"
+      "primary_source_validation": "not_required"
     },
     {
       "candidate_id": "4744d43947b0afbb4127a4aa05cad9b8a26ad633226e084fa1bf5afcd1f41a91",
@@ -101073,7 +100976,7 @@
       "published_at": "2026-12-28T18:53:05.681000Z",
       "modified_at": "2026-12-28T23:09:10.735000Z",
       "discovered_at": "2026-12-28T23:00:20.327805Z",
-      "last_checked_at": "2026-12-28T23:10:16.530644Z",
+      "last_checked_at": "2026-12-28T23:23:03.058670Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
       ],
@@ -103500,7 +103403,7 @@
       "published_at": "2026-12-28T20:00:00Z",
       "modified_at": "2026-12-28T20:00:01.492000Z",
       "discovered_at": "2026-12-28T22:31:55.144864Z",
-      "last_checked_at": "2026-12-28T23:11:31.384351Z",
+      "last_checked_at": "2026-12-28T23:24:27.674211Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/medical/?outputType=xml",
         "official:https://www.chosun.com/pf/api/v3/content/fetch/story-feed?query=%7B%22includeContentTypes%22%3A%22story%22%2C%22excludeContentTypes%22%3A%22gallery%2C%20video%22%2C%22includeSections%22%3A%22/medical%22%2C%22size%22%3A100%2C%22offset%22%3A0%7D&_website=chosun&filter=%7Bcontent_elements%7Bcanonical_url%2Cfirst_publish_date%2Cdisplay_date%2Clast_updated_date%2Cheadlines%7Bbasic%7D%7D%2Ccount%7D"
@@ -103520,7 +103423,7 @@
       "published_at": "2026-12-28T20:00:00Z",
       "modified_at": "2026-12-28T21:14:30.821000Z",
       "discovered_at": "2026-12-28T22:31:53.006831Z",
-      "last_checked_at": "2026-12-28T23:09:49.465647Z",
+      "last_checked_at": "2026-12-28T23:22:35.719531Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
@@ -103540,15 +103443,15 @@
       "outlet": "hani",
       "reporter": "이우연",
       "published_at": "2026-12-28T20:00:00Z",
-      "modified_at": "2026-12-28T21:42:00Z",
+      "modified_at": "2026-12-28T23:09:00Z",
       "discovered_at": "2026-12-28T22:31:11.344339Z",
-      "last_checked_at": "2026-12-28T23:07:00.922564Z",
+      "last_checked_at": "2026-12-28T23:20:04.556791Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=1"
       ],
       "full_body_status": "fetched",
-      "body_hash": "f0a2007d19f32b1f7b541a26b79bba64f05abd022d5f0d37bc34d4b6125917a0",
+      "body_hash": "dae78de8623c8ac85b131b5e5b6bbeef8af15540bb2b3f935da024c5f132fa1b",
       "verification_grade": "A",
       "issue_id": null,
       "primary_source_validation": "pending"
@@ -103562,7 +103465,7 @@
       "published_at": "2026-12-28T20:00:00Z",
       "modified_at": "2026-12-28T22:44:00Z",
       "discovered_at": "2026-12-28T22:31:11.344589Z",
-      "last_checked_at": "2026-12-28T23:07:02.918977Z",
+      "last_checked_at": "2026-12-28T23:20:06.719033Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=1"
@@ -103582,7 +103485,7 @@
       "published_at": "2026-12-28T20:00:00Z",
       "modified_at": "2026-12-28T22:08:00Z",
       "discovered_at": "2026-12-28T22:31:11.345713Z",
-      "last_checked_at": "2026-12-28T23:07:07.218554Z",
+      "last_checked_at": "2026-12-28T23:20:10.560043Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=1"
@@ -103602,7 +103505,7 @@
       "published_at": "2026-12-28T20:00:00Z",
       "modified_at": "2026-12-28T22:38:00Z",
       "discovered_at": "2026-12-28T22:31:11.344862Z",
-      "last_checked_at": "2026-12-28T23:07:04.916102Z",
+      "last_checked_at": "2026-12-28T23:20:08.556569Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=1"
@@ -103622,7 +103525,7 @@
       "published_at": "2026-12-28T20:00:00Z",
       "modified_at": "2026-12-28T22:28:00Z",
       "discovered_at": "2026-12-28T22:31:11.345990Z",
-      "last_checked_at": "2026-12-28T23:07:09.205916Z",
+      "last_checked_at": "2026-12-28T23:20:12.917949Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=1"
@@ -103642,7 +103545,7 @@
       "published_at": "2026-12-28T20:00:00Z",
       "modified_at": "2026-12-28T20:00:00Z",
       "discovered_at": "2026-12-28T22:31:09.119338Z",
-      "last_checked_at": "2026-12-28T23:07:33.624366Z",
+      "last_checked_at": "2026-12-28T23:20:34.795081Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261229"
@@ -103662,7 +103565,7 @@
       "published_at": "2026-12-28T20:00:00Z",
       "modified_at": "2026-12-28T20:00:00Z",
       "discovered_at": "2026-12-28T22:31:09.118592Z",
-      "last_checked_at": "2026-12-28T23:07:31.637180Z",
+      "last_checked_at": "2026-12-28T23:20:33.138059Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261229"
@@ -103682,7 +103585,7 @@
       "published_at": "2026-12-28T20:00:00Z",
       "modified_at": "2026-12-28T20:00:00Z",
       "discovered_at": "2026-12-28T22:31:09.116467Z",
-      "last_checked_at": "2026-12-28T23:07:26.480176Z",
+      "last_checked_at": "2026-12-28T23:20:26.822097Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261229"
@@ -103702,7 +103605,7 @@
       "published_at": "2026-12-28T20:00:00Z",
       "modified_at": "2026-12-28T20:00:00Z",
       "discovered_at": "2026-12-28T22:31:09.117883Z",
-      "last_checked_at": "2026-12-28T23:07:29.662822Z",
+      "last_checked_at": "2026-12-28T23:20:30.847476Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261229"
@@ -103722,7 +103625,7 @@
       "published_at": "2026-12-28T20:00:00Z",
       "modified_at": "2026-12-28T20:00:00Z",
       "discovered_at": "2026-12-28T22:31:09.117185Z",
-      "last_checked_at": "2026-12-28T23:07:27.612391Z",
+      "last_checked_at": "2026-12-28T23:20:28.851924Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261229"
@@ -103742,7 +103645,7 @@
       "published_at": "2026-12-28T20:00:00Z",
       "modified_at": "2026-12-28T22:07:00Z",
       "discovered_at": "2026-12-28T22:31:11.384800Z",
-      "last_checked_at": "2026-12-28T23:07:41.381953Z",
+      "last_checked_at": "2026-12-28T23:20:49.120746Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
@@ -103761,7 +103664,7 @@
       "published_at": "2026-12-28T20:00:01Z",
       "modified_at": "2026-12-28T20:00:01Z",
       "discovered_at": "2026-12-28T22:31:09.114303Z",
-      "last_checked_at": "2026-12-28T23:07:19.621906Z",
+      "last_checked_at": "2026-12-28T23:20:20.786360Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261229"
@@ -103781,7 +103684,7 @@
       "published_at": "2026-12-28T20:00:01Z",
       "modified_at": "2026-12-28T20:00:01Z",
       "discovered_at": "2026-12-28T22:31:09.113575Z",
-      "last_checked_at": "2026-12-28T23:07:17.614234Z",
+      "last_checked_at": "2026-12-28T23:20:18.924144Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261229"
@@ -103801,7 +103704,7 @@
       "published_at": "2026-12-28T20:00:01Z",
       "modified_at": "2026-12-28T20:00:01Z",
       "discovered_at": "2026-12-28T22:31:09.112750Z",
-      "last_checked_at": "2026-12-28T23:07:15.626198Z",
+      "last_checked_at": "2026-12-28T23:20:18.213490Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261229"
@@ -103821,7 +103724,7 @@
       "published_at": "2026-12-28T20:00:01Z",
       "modified_at": "2026-12-28T20:00:01Z",
       "discovered_at": "2026-12-28T22:31:09.115770Z",
-      "last_checked_at": "2026-12-28T23:07:23.637514Z",
+      "last_checked_at": "2026-12-28T23:20:24.939367Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261229"
@@ -103841,7 +103744,7 @@
       "published_at": "2026-12-28T20:00:01Z",
       "modified_at": "2026-12-28T20:00:01Z",
       "discovered_at": "2026-12-28T22:31:09.115040Z",
-      "last_checked_at": "2026-12-28T23:07:21.616404Z",
+      "last_checked_at": "2026-12-28T23:20:22.815352Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261229"
@@ -103861,7 +103764,7 @@
       "published_at": "2026-12-28T20:00:02Z",
       "modified_at": "2026-12-28T20:00:02Z",
       "discovered_at": "2026-12-28T22:31:09.110478Z",
-      "last_checked_at": "2026-12-28T23:07:09.547120Z",
+      "last_checked_at": "2026-12-28T23:20:10.760746Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261229"
@@ -103881,7 +103784,7 @@
       "published_at": "2026-12-28T20:00:02Z",
       "modified_at": "2026-12-28T20:00:02Z",
       "discovered_at": "2026-12-28T22:31:09.111818Z",
-      "last_checked_at": "2026-12-28T23:07:13.644727Z",
+      "last_checked_at": "2026-12-28T23:20:14.877602Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261229"
@@ -103901,7 +103804,7 @@
       "published_at": "2026-12-28T20:00:02Z",
       "modified_at": "2026-12-28T20:00:02Z",
       "discovered_at": "2026-12-28T22:31:09.111112Z",
-      "last_checked_at": "2026-12-28T23:07:11.562567Z",
+      "last_checked_at": "2026-12-28T23:20:12.919834Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261229"
@@ -103921,7 +103824,7 @@
       "published_at": "2026-12-28T20:00:02Z",
       "modified_at": "2026-12-28T20:00:02Z",
       "discovered_at": "2026-12-28T22:31:09.109868Z",
-      "last_checked_at": "2026-12-28T23:07:07.609189Z",
+      "last_checked_at": "2026-12-28T23:20:08.808764Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261229"
@@ -103941,7 +103844,7 @@
       "published_at": "2026-12-28T20:00:03Z",
       "modified_at": "2026-12-28T20:00:03Z",
       "discovered_at": "2026-12-28T22:31:09.109315Z",
-      "last_checked_at": "2026-12-28T23:07:05.320435Z",
+      "last_checked_at": "2026-12-28T23:20:06.844799Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261229"
@@ -103961,7 +103864,7 @@
       "published_at": "2026-12-28T20:00:03Z",
       "modified_at": "2026-12-28T20:00:03Z",
       "discovered_at": "2026-12-28T22:31:09.108706Z",
-      "last_checked_at": "2026-12-28T23:07:03.259956Z",
+      "last_checked_at": "2026-12-28T23:20:04.808926Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261229"
@@ -103981,7 +103884,7 @@
       "published_at": "2026-12-28T20:05:00Z",
       "modified_at": "2026-12-28T21:15:53.675000Z",
       "discovered_at": "2026-12-28T22:31:53.006316Z",
-      "last_checked_at": "2026-12-28T23:09:49.464035Z",
+      "last_checked_at": "2026-12-28T23:22:35.717608Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
@@ -104003,7 +103906,7 @@
       "published_at": "2026-12-28T20:06:26.077000Z",
       "modified_at": "2026-12-28T20:06:26.077000Z",
       "discovered_at": "2026-12-28T22:31:55.151439Z",
-      "last_checked_at": "2026-12-28T23:11:31.387418Z",
+      "last_checked_at": "2026-12-28T23:24:27.678348Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/entertainments/?outputType=xml"
       ],
@@ -104022,7 +103925,7 @@
       "published_at": "2026-12-28T20:06:27Z",
       "modified_at": "2026-12-28T20:06:27Z",
       "discovered_at": "2026-12-28T22:31:15.724148Z",
-      "last_checked_at": "2026-12-28T23:07:49.874240Z",
+      "last_checked_at": "2026-12-28T23:20:49.357840Z",
       "discovery_route": [
         "official:https://www.pressian.com/api/v3/site/rss/news",
         "official:https://www.pressian.com/sitemap/news.xml"
@@ -104042,7 +103945,7 @@
       "published_at": "2026-12-28T20:10:00Z",
       "modified_at": "2026-12-28T20:59:54.306000Z",
       "discovered_at": "2026-12-28T22:31:53.019154Z",
-      "last_checked_at": "2026-12-28T23:11:31.382754Z",
+      "last_checked_at": "2026-12-28T23:24:27.671663Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/economy/?outputType=xml",
@@ -104063,7 +103966,7 @@
       "published_at": "2026-12-28T20:15:00Z",
       "modified_at": "2026-12-28T20:15:00.587000Z",
       "discovered_at": "2026-12-28T22:31:53.034256Z",
-      "last_checked_at": "2026-12-28T23:11:31.383603Z",
+      "last_checked_at": "2026-12-28T23:24:27.672717Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/economy/?outputType=xml",
         "official:https://www.chosun.com/pf/api/v3/content/fetch/story-feed?query=%7B%22includeContentTypes%22%3A%22story%22%2C%22excludeContentTypes%22%3A%22gallery%2C%20video%22%2C%22includeSections%22%3A%22/economy%22%2C%22size%22%3A100%2C%22offset%22%3A0%7D&_website=chosun&filter=%7Bcontent_elements%7Bcanonical_url%2Cfirst_publish_date%2Cdisplay_date%2Clast_updated_date%2Cheadlines%7Bbasic%7D%7D%2Ccount%7D"
@@ -104083,7 +103986,7 @@
       "published_at": "2026-12-28T20:21:06Z",
       "modified_at": "2026-12-28T20:40:49Z",
       "discovered_at": "2026-12-28T22:31:09.108055Z",
-      "last_checked_at": "2026-12-28T23:07:01.313532Z",
+      "last_checked_at": "2026-12-28T23:20:02.796063Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261229"
@@ -104103,7 +104006,7 @@
       "published_at": "2026-12-28T20:24:00Z",
       "modified_at": "2026-12-28T20:47:00Z",
       "discovered_at": "2026-12-28T22:31:11.384621Z",
-      "last_checked_at": "2026-12-28T23:07:40.321637Z",
+      "last_checked_at": "2026-12-28T23:20:47.700739Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
@@ -104122,7 +104025,7 @@
       "published_at": "2026-12-28T20:24:38.154000Z",
       "modified_at": "2026-12-28T20:24:38.154000Z",
       "discovered_at": "2026-12-28T22:31:55.146408Z",
-      "last_checked_at": "2026-12-28T23:11:31.386727Z",
+      "last_checked_at": "2026-12-28T23:24:27.677426Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/sports/?outputType=xml"
       ],
@@ -104141,7 +104044,7 @@
       "published_at": "2026-12-28T20:28:00Z",
       "modified_at": "2026-12-28T21:17:32.188000Z",
       "discovered_at": "2026-12-28T22:31:53.006136Z",
-      "last_checked_at": "2026-12-28T23:09:49.463363Z",
+      "last_checked_at": "2026-12-28T23:22:35.716705Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
@@ -104163,7 +104066,7 @@
       "published_at": "2026-12-28T20:33:34.837000Z",
       "modified_at": "2026-12-28T20:33:34.837000Z",
       "discovered_at": "2026-12-28T22:31:53.019481Z",
-      "last_checked_at": "2026-12-28T23:11:31.385939Z",
+      "last_checked_at": "2026-12-28T23:24:27.676386Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/sports/?outputType=xml"
@@ -104183,7 +104086,7 @@
       "published_at": "2026-12-28T20:48:42Z",
       "modified_at": "2026-12-28T20:48:42Z",
       "discovered_at": "2026-12-28T22:31:09.107418Z",
-      "last_checked_at": "2026-12-28T23:06:59.325291Z",
+      "last_checked_at": "2026-12-28T23:20:00.793815Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261229"
@@ -104203,7 +104106,7 @@
       "published_at": "2026-12-28T20:50:00Z",
       "modified_at": "2026-12-28T22:55:00Z",
       "discovered_at": "2026-12-28T22:31:11.344085Z",
-      "last_checked_at": "2026-12-28T23:06:58.915034Z",
+      "last_checked_at": "2026-12-28T23:20:02.649155Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=1"
@@ -104242,7 +104145,7 @@
       "published_at": "2026-12-28T20:54:43.647000Z",
       "modified_at": "2026-12-28T21:40:46.044000Z",
       "discovered_at": "2026-12-28T22:31:53.004486Z",
-      "last_checked_at": "2026-12-28T23:09:45.095245Z",
+      "last_checked_at": "2026-12-28T23:22:35.707575Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
@@ -104262,15 +104165,15 @@
       "outlet": "hani",
       "reporter": "곽진산",
       "published_at": "2026-12-28T20:59:00Z",
-      "modified_at": "2026-12-28T20:59:00Z",
+      "modified_at": "2026-12-28T23:16:00Z",
       "discovered_at": "2026-12-28T22:31:11.343829Z",
-      "last_checked_at": "2026-12-28T23:06:56.914442Z",
+      "last_checked_at": "2026-12-28T23:20:00.631340Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=1"
       ],
       "full_body_status": "fetched",
-      "body_hash": "3cef91379203fbcf87537fc30d3faf4c4a3e1a58ff586e8c0e4e9c8f353b8aa3",
+      "body_hash": "be18429d209d132472138291b646785608a6884ce34bdfe48c502d3035a75ee9",
       "verification_grade": "A",
       "issue_id": null,
       "primary_source_validation": "pending"
@@ -104284,7 +104187,7 @@
       "published_at": "2026-12-28T21:00:00Z",
       "modified_at": "2026-12-28T21:08:55.048000Z",
       "discovered_at": "2026-12-28T22:31:53.016486Z",
-      "last_checked_at": "2026-12-28T23:11:31.377375Z",
+      "last_checked_at": "2026-12-28T23:24:27.670774Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/economy/?outputType=xml",
@@ -104305,7 +104208,7 @@
       "published_at": "2026-12-28T21:00:00Z",
       "modified_at": "2026-12-28T21:09:00.621000Z",
       "discovered_at": "2026-12-28T22:31:53.017941Z",
-      "last_checked_at": "2026-12-28T23:11:31.381093Z",
+      "last_checked_at": "2026-12-28T23:24:27.669625Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/economy/?outputType=xml",
@@ -104326,7 +104229,7 @@
       "published_at": "2026-12-28T21:00:00Z",
       "modified_at": "2026-12-28T21:07:02.828000Z",
       "discovered_at": "2026-12-28T22:31:53.016750Z",
-      "last_checked_at": "2026-12-28T23:11:31.381955Z",
+      "last_checked_at": "2026-12-28T23:24:27.664699Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/economy/?outputType=xml",
@@ -104347,7 +104250,7 @@
       "published_at": "2026-12-28T21:00:00Z",
       "modified_at": "2026-12-28T21:06:57.088000Z",
       "discovered_at": "2026-12-28T22:31:53.017219Z",
-      "last_checked_at": "2026-12-28T23:11:31.379560Z",
+      "last_checked_at": "2026-12-28T23:24:27.667620Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/economy/?outputType=xml",
@@ -104368,7 +104271,7 @@
       "published_at": "2026-12-28T21:00:00Z",
       "modified_at": "2026-12-28T21:07:08.815000Z",
       "discovered_at": "2026-12-28T22:31:53.018532Z",
-      "last_checked_at": "2026-12-28T23:11:31.376513Z",
+      "last_checked_at": "2026-12-28T23:24:27.663688Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/economy/?outputType=xml",
@@ -104389,7 +104292,7 @@
       "published_at": "2026-12-28T21:00:00Z",
       "modified_at": "2026-12-28T21:07:05.820000Z",
       "discovered_at": "2026-12-28T22:31:53.015533Z",
-      "last_checked_at": "2026-12-28T23:11:31.378111Z",
+      "last_checked_at": "2026-12-28T23:24:27.665642Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/economy/?outputType=xml",
@@ -104410,7 +104313,7 @@
       "published_at": "2026-12-28T21:00:00Z",
       "modified_at": "2026-12-28T21:06:59.752000Z",
       "discovered_at": "2026-12-28T22:31:53.016989Z",
-      "last_checked_at": "2026-12-28T23:11:31.378923Z",
+      "last_checked_at": "2026-12-28T23:24:27.666758Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/economy/?outputType=xml",
@@ -104431,7 +104334,7 @@
       "published_at": "2026-12-28T21:00:00Z",
       "modified_at": "2026-12-28T21:08:57.580000Z",
       "discovered_at": "2026-12-28T22:31:53.017708Z",
-      "last_checked_at": "2026-12-28T23:11:31.380431Z",
+      "last_checked_at": "2026-12-28T23:24:27.668726Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/economy/?outputType=xml",
@@ -104452,7 +104355,7 @@
       "published_at": "2026-12-28T21:00:00Z",
       "modified_at": "2026-12-28T21:00:02.217000Z",
       "discovered_at": "2026-12-28T22:31:53.018338Z",
-      "last_checked_at": "2026-12-28T23:11:31.375854Z",
+      "last_checked_at": "2026-12-28T23:24:27.662806Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/economy/?outputType=xml",
@@ -104568,7 +104471,7 @@
       "published_at": "2026-12-28T21:00:00Z",
       "modified_at": "2026-12-28T21:00:00Z",
       "discovered_at": "2026-12-28T22:31:11.343535Z",
-      "last_checked_at": "2026-12-28T23:06:54.914282Z",
+      "last_checked_at": "2026-12-28T23:19:58.805437Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=1"
@@ -104588,7 +104491,7 @@
       "published_at": "2026-12-28T21:00:00Z",
       "modified_at": "2026-12-28T21:00:00Z",
       "discovered_at": "2026-12-28T22:31:11.343279Z",
-      "last_checked_at": "2026-12-28T23:06:52.914116Z",
+      "last_checked_at": "2026-12-28T23:19:56.545346Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=1"
@@ -104608,7 +104511,7 @@
       "published_at": "2026-12-28T21:00:00Z",
       "modified_at": "2026-12-28T21:00:00Z",
       "discovered_at": "2026-12-28T22:31:09.106797Z",
-      "last_checked_at": "2026-12-28T23:06:57.316117Z",
+      "last_checked_at": "2026-12-28T23:19:58.814979Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261229"
@@ -104628,7 +104531,7 @@
       "published_at": "2026-12-28T21:00:00Z",
       "modified_at": "2026-12-28T21:00:00Z",
       "discovered_at": "2026-12-28T22:31:09.105994Z",
-      "last_checked_at": "2026-12-28T23:06:55.307016Z",
+      "last_checked_at": "2026-12-28T23:19:56.785591Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261229"
@@ -104648,7 +104551,7 @@
       "published_at": "2026-12-28T21:00:00Z",
       "modified_at": "2026-12-28T21:00:02Z",
       "discovered_at": "2026-12-28T22:31:11.384487Z",
-      "last_checked_at": "2026-12-28T23:07:38.228280Z",
+      "last_checked_at": "2026-12-28T23:20:45.732865Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
@@ -104667,7 +104570,7 @@
       "published_at": "2026-12-28T21:00:00Z",
       "modified_at": "2026-12-28T21:00:08Z",
       "discovered_at": "2026-12-28T22:31:11.384343Z",
-      "last_checked_at": "2026-12-28T23:07:36.119756Z",
+      "last_checked_at": "2026-12-28T23:20:44.346728Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
@@ -104686,7 +104589,7 @@
       "published_at": "2026-12-28T21:00:00Z",
       "modified_at": "2026-12-28T21:01:00Z",
       "discovered_at": "2026-12-28T22:31:11.384190Z",
-      "last_checked_at": "2026-12-28T23:07:34.054588Z",
+      "last_checked_at": "2026-12-28T23:20:42.387155Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
@@ -104705,7 +104608,7 @@
       "published_at": "2026-12-28T21:00:00Z",
       "modified_at": "2026-12-28T21:02:00Z",
       "discovered_at": "2026-12-28T22:31:11.384027Z",
-      "last_checked_at": "2026-12-28T23:07:31.752707Z",
+      "last_checked_at": "2026-12-28T23:20:40.222004Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
@@ -104724,7 +104627,7 @@
       "published_at": "2026-12-28T21:00:01Z",
       "modified_at": "2026-12-28T21:08:27.332000Z",
       "discovered_at": "2026-12-28T22:31:53.010414Z",
-      "last_checked_at": "2026-12-28T23:09:49.479136Z",
+      "last_checked_at": "2026-12-28T23:24:27.658886Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/economy/?outputType=xml",
@@ -104745,7 +104648,7 @@
       "published_at": "2026-12-28T21:00:01Z",
       "modified_at": "2026-12-28T21:08:18.246000Z",
       "discovered_at": "2026-12-28T22:31:53.014848Z",
-      "last_checked_at": "2026-12-28T23:09:49.483109Z",
+      "last_checked_at": "2026-12-28T23:22:35.727787Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/economy/?outputType=xml",
@@ -104766,7 +104669,7 @@
       "published_at": "2026-12-28T21:00:01Z",
       "modified_at": "2026-12-28T21:08:37.525000Z",
       "discovered_at": "2026-12-28T22:31:53.015090Z",
-      "last_checked_at": "2026-12-28T23:09:49.482156Z",
+      "last_checked_at": "2026-12-28T23:22:35.729017Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/economy/?outputType=xml",
@@ -104787,7 +104690,7 @@
       "published_at": "2026-12-28T21:00:01Z",
       "modified_at": "2026-12-28T21:08:48.635000Z",
       "discovered_at": "2026-12-28T22:31:53.009978Z",
-      "last_checked_at": "2026-12-28T23:09:49.478226Z",
+      "last_checked_at": "2026-12-28T23:24:27.656894Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/economy/?outputType=xml",
@@ -104808,28 +104711,7 @@
       "published_at": "2026-12-28T21:00:01Z",
       "modified_at": "2026-12-28T21:08:52.253000Z",
       "discovered_at": "2026-12-28T22:31:53.009751Z",
-      "last_checked_at": "2026-12-28T23:09:49.480211Z",
-      "discovery_route": [
-        "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
-        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/economy/?outputType=xml",
-        "official:https://www.chosun.com/pf/api/v3/content/fetch/story-feed?query=%7B%22includeContentTypes%22%3A%22story%22%2C%22excludeContentTypes%22%3A%22gallery%2C%20video%22%2C%22includeSections%22%3A%22/economy%22%2C%22size%22%3A100%2C%22offset%22%3A0%7D&_website=chosun&filter=%7Bcontent_elements%7Bcanonical_url%2Cfirst_publish_date%2Cdisplay_date%2Clast_updated_date%2Cheadlines%7Bbasic%7D%7D%2Ccount%7D"
-      ],
-      "full_body_status": "skipped_irrelevant",
-      "body_hash": null,
-      "verification_grade": "B",
-      "issue_id": null,
-      "primary_source_validation": "pending"
-    },
-    {
-      "candidate_id": "10a7fa5da1885c39886b0f7aa37ef84831ba59df198b1e3f92a4c7a6a931947c",
-      "canonical_url": "https://www.chosun.com/economy/science/2026/12/29/GI3WEMZSHFQTIYTEG42DGNZZMU",
-      "title": "[뉴테크] 다리 대신 바퀴 휴머노이드… 내년 승부수는 ‘안 넘어지는 로봇’",
-      "outlet": "chosun",
-      "reporter": "이영완 기자(조선비즈)",
-      "published_at": "2026-12-28T21:00:01Z",
-      "modified_at": "2026-12-28T21:08:40.034000Z",
-      "discovered_at": "2026-12-28T22:31:53.013480Z",
-      "last_checked_at": "2026-12-28T23:11:31.374391Z",
+      "last_checked_at": "2026-12-28T23:24:27.655817Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/economy/?outputType=xml",
@@ -104842,15 +104724,15 @@
       "primary_source_validation": "not_required"
     },
     {
-      "candidate_id": "44a9e98a706891450781572ed40e73f70a233d2cda5ec2d0a83817ca8b244cba",
-      "canonical_url": "https://www.chosun.com/economy/science/2026/12/29/ME2GCMBZMYYTONRWGY4TMMBQMQ",
-      "title": "[줌인] 故 조석래 효성그룹 회장 사망 수사…말기 환자 통증 치료와 살인의 경계는",
+      "candidate_id": "10a7fa5da1885c39886b0f7aa37ef84831ba59df198b1e3f92a4c7a6a931947c",
+      "canonical_url": "https://www.chosun.com/economy/science/2026/12/29/GI3WEMZSHFQTIYTEG42DGNZZMU",
+      "title": "[뉴테크] 다리 대신 바퀴 휴머노이드… 내년 승부수는 ‘안 넘어지는 로봇’",
       "outlet": "chosun",
-      "reporter": "허지윤 기자(조선비즈)",
+      "reporter": "이영완 기자(조선비즈)",
       "published_at": "2026-12-28T21:00:01Z",
-      "modified_at": "2026-12-28T22:33:46.286000Z",
-      "discovered_at": "2026-12-28T22:31:53.011793Z",
-      "last_checked_at": "2026-12-28T23:09:49.475569Z",
+      "modified_at": "2026-12-28T21:08:40.034000Z",
+      "discovered_at": "2026-12-28T22:31:53.013480Z",
+      "last_checked_at": "2026-12-28T23:22:35.732531Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/economy/?outputType=xml",
@@ -104863,6 +104745,27 @@
       "primary_source_validation": "pending"
     },
     {
+      "candidate_id": "44a9e98a706891450781572ed40e73f70a233d2cda5ec2d0a83817ca8b244cba",
+      "canonical_url": "https://www.chosun.com/economy/science/2026/12/29/ME2GCMBZMYYTONRWGY4TMMBQMQ",
+      "title": "[줌인] 故 조석래 효성그룹 회장 사망 수사…말기 환자 통증 치료와 살인의 경계는",
+      "outlet": "chosun",
+      "reporter": "허지윤 기자(조선비즈)",
+      "published_at": "2026-12-28T21:00:01Z",
+      "modified_at": "2026-12-28T22:33:46.286000Z",
+      "discovered_at": "2026-12-28T22:31:53.011793Z",
+      "last_checked_at": "2026-12-28T23:24:27.661699Z",
+      "discovery_route": [
+        "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
+        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/economy/?outputType=xml",
+        "official:https://www.chosun.com/pf/api/v3/content/fetch/story-feed?query=%7B%22includeContentTypes%22%3A%22story%22%2C%22excludeContentTypes%22%3A%22gallery%2C%20video%22%2C%22includeSections%22%3A%22/economy%22%2C%22size%22%3A100%2C%22offset%22%3A0%7D&_website=chosun&filter=%7Bcontent_elements%7Bcanonical_url%2Cfirst_publish_date%2Cdisplay_date%2Clast_updated_date%2Cheadlines%7Bbasic%7D%7D%2Ccount%7D"
+      ],
+      "full_body_status": "skipped_irrelevant",
+      "body_hash": null,
+      "verification_grade": "B",
+      "issue_id": null,
+      "primary_source_validation": "not_required"
+    },
+    {
       "candidate_id": "6f0a579fe23acf9c1c4c3918cc75010ea9f3819f50dbb1a8a29bf0f929a95b94",
       "canonical_url": "https://www.chosun.com/economy/smb-venture/2026/12/29/GA4WMZJSMY4GGZLDGU2WKZLGGM",
       "title": "[Why] ‘중통령’ 선거 홍보물 제작 놓고 신경전 벌이는 이유",
@@ -104871,7 +104774,7 @@
       "published_at": "2026-12-28T21:00:01Z",
       "modified_at": "2026-12-28T21:08:45.753000Z",
       "discovered_at": "2026-12-28T22:31:53.010196Z",
-      "last_checked_at": "2026-12-28T23:09:49.477299Z",
+      "last_checked_at": "2026-12-28T23:24:27.657804Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/economy/?outputType=xml",
@@ -104892,7 +104795,7 @@
       "published_at": "2026-12-28T21:00:01Z",
       "modified_at": "2026-12-28T21:08:12.262000Z",
       "discovered_at": "2026-12-28T22:31:53.013248Z",
-      "last_checked_at": "2026-12-28T23:09:49.487702Z",
+      "last_checked_at": "2026-12-28T23:22:35.731321Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/economy/?outputType=xml",
@@ -104913,7 +104816,7 @@
       "published_at": "2026-12-28T21:00:01Z",
       "modified_at": "2026-12-28T21:08:33.730000Z",
       "discovered_at": "2026-12-28T22:31:53.013755Z",
-      "last_checked_at": "2026-12-28T23:11:31.375051Z",
+      "last_checked_at": "2026-12-28T23:22:35.733812Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/economy/?outputType=xml",
@@ -104934,7 +104837,7 @@
       "published_at": "2026-12-28T21:00:01Z",
       "modified_at": "2026-12-28T21:08:15.337000Z",
       "discovered_at": "2026-12-28T22:31:53.010890Z",
-      "last_checked_at": "2026-12-28T23:09:49.485015Z",
+      "last_checked_at": "2026-12-28T23:24:27.659786Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/economy/?outputType=xml",
@@ -104944,7 +104847,7 @@
       "body_hash": null,
       "verification_grade": "B",
       "issue_id": null,
-      "primary_source_validation": "pending"
+      "primary_source_validation": "not_required"
     },
     {
       "candidate_id": "5ec37ce61bb0cdf92abff4efd5db8c4bf093230fc6f078389c018929269cfffe",
@@ -104955,7 +104858,7 @@
       "published_at": "2026-12-28T21:00:01Z",
       "modified_at": "2026-12-28T21:08:22.322000Z",
       "discovered_at": "2026-12-28T22:31:53.011528Z",
-      "last_checked_at": "2026-12-28T23:09:49.471796Z",
+      "last_checked_at": "2026-12-28T23:24:27.660847Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/economy/?outputType=xml",
@@ -104976,7 +104879,7 @@
       "published_at": "2026-12-28T21:00:01Z",
       "modified_at": null,
       "discovered_at": "2026-12-28T22:31:53.014404Z",
-      "last_checked_at": "2026-12-28T23:00:07.808141Z",
+      "last_checked_at": "2026-12-28T23:22:35.738336Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml"
       ],
@@ -104995,7 +104898,7 @@
       "published_at": "2026-12-28T21:00:01Z",
       "modified_at": null,
       "discovered_at": "2026-12-28T22:31:53.014590Z",
-      "last_checked_at": "2026-12-28T23:00:07.809575Z",
+      "last_checked_at": "2026-12-28T23:22:35.739544Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml"
       ],
@@ -105090,7 +104993,7 @@
       "published_at": "2026-12-28T21:00:01Z",
       "modified_at": null,
       "discovered_at": "2026-12-28T22:31:53.014013Z",
-      "last_checked_at": "2026-12-28T23:00:07.812314Z",
+      "last_checked_at": "2026-12-28T23:22:35.734957Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml"
       ],
@@ -105109,7 +105012,7 @@
       "published_at": "2026-12-28T21:00:01Z",
       "modified_at": null,
       "discovered_at": "2026-12-28T22:31:53.014212Z",
-      "last_checked_at": "2026-12-28T23:00:07.810920Z",
+      "last_checked_at": "2026-12-28T23:22:35.736534Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml"
       ],
@@ -105185,7 +105088,7 @@
       "published_at": "2026-12-28T21:00:01Z",
       "modified_at": null,
       "discovered_at": "2026-12-28T22:31:53.015331Z",
-      "last_checked_at": "2026-12-28T23:09:49.484010Z",
+      "last_checked_at": "2026-12-28T23:22:35.730172Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml"
       ],
@@ -105204,7 +105107,7 @@
       "published_at": "2026-12-28T21:00:25Z",
       "modified_at": "2026-12-28T21:00:25Z",
       "discovered_at": "2026-12-28T22:31:15.723920Z",
-      "last_checked_at": "2026-12-28T23:07:47.882600Z",
+      "last_checked_at": "2026-12-28T23:20:47.649174Z",
       "discovery_route": [
         "official:https://www.pressian.com/api/v3/site/rss/news",
         "official:https://www.pressian.com/sitemap/news.xml"
@@ -105224,7 +105127,7 @@
       "published_at": "2026-12-28T21:01:13Z",
       "modified_at": "2026-12-28T21:01:13Z",
       "discovered_at": "2026-12-28T22:31:15.723670Z",
-      "last_checked_at": "2026-12-28T23:07:45.874087Z",
+      "last_checked_at": "2026-12-28T23:20:45.275728Z",
       "discovery_route": [
         "official:https://www.pressian.com/api/v3/site/rss/news",
         "official:https://www.pressian.com/sitemap/news.xml"
@@ -105244,7 +105147,7 @@
       "published_at": "2026-12-28T21:02:08.008000Z",
       "modified_at": "2026-12-28T21:02:08.008000Z",
       "discovered_at": "2026-12-28T22:31:53.017453Z",
-      "last_checked_at": "2026-12-28T23:11:31.385283Z",
+      "last_checked_at": "2026-12-28T23:24:27.675430Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/sports/?outputType=xml"
@@ -105302,7 +105205,7 @@
       "published_at": "2026-12-28T21:10:00Z",
       "modified_at": "2026-12-28T21:43:46.846000Z",
       "discovered_at": "2026-12-28T22:31:53.008130Z",
-      "last_checked_at": "2026-12-28T23:09:49.470069Z",
+      "last_checked_at": "2026-12-28T23:22:35.725481Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
@@ -105398,7 +105301,7 @@
       "published_at": "2026-12-28T21:11:00Z",
       "modified_at": "2026-12-28T21:43:53.835000Z",
       "discovered_at": "2026-12-28T22:31:53.007807Z",
-      "last_checked_at": "2026-12-28T23:09:49.468282Z",
+      "last_checked_at": "2026-12-28T23:22:35.723090Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
@@ -105475,7 +105378,7 @@
       "published_at": "2026-12-28T21:12:09.251000Z",
       "modified_at": "2026-12-28T21:12:09.251000Z",
       "discovered_at": "2026-12-28T22:31:53.008319Z",
-      "last_checked_at": "2026-12-28T23:09:49.470900Z",
+      "last_checked_at": "2026-12-28T23:22:35.726602Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
@@ -105591,7 +105494,7 @@
       "published_at": "2026-12-28T21:12:39.266000Z",
       "modified_at": "2026-12-28T21:12:39.266000Z",
       "discovered_at": "2026-12-28T22:31:53.007555Z",
-      "last_checked_at": "2026-12-28T23:09:49.469133Z",
+      "last_checked_at": "2026-12-28T23:22:35.724330Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
@@ -105669,7 +105572,7 @@
       "published_at": "2026-12-28T21:13:45Z",
       "modified_at": "2026-12-28T21:18:42Z",
       "discovered_at": "2026-12-28T22:31:09.104966Z",
-      "last_checked_at": "2026-12-28T23:06:53.483214Z",
+      "last_checked_at": "2026-12-28T23:19:55.491521Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261229"
@@ -105708,7 +105611,7 @@
       "published_at": "2026-12-28T21:14:00Z",
       "modified_at": "2026-12-28T21:46:48.152000Z",
       "discovered_at": "2026-12-28T22:31:53.007189Z",
-      "last_checked_at": "2026-12-28T23:09:49.467389Z",
+      "last_checked_at": "2026-12-28T23:22:35.721925Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
@@ -105728,7 +105631,7 @@
       "published_at": "2026-12-28T21:14:00Z",
       "modified_at": "2026-12-28T21:14:00Z",
       "discovered_at": "2026-12-28T22:31:11.342975Z",
-      "last_checked_at": "2026-12-28T23:06:50.917390Z",
+      "last_checked_at": "2026-12-28T23:19:54.545163Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=1"
@@ -105786,7 +105689,7 @@
       "published_at": "2026-12-28T21:15:00Z",
       "modified_at": "2026-12-28T22:11:26Z",
       "discovered_at": "2026-12-28T22:31:09.102582Z",
-      "last_checked_at": "2026-12-28T23:07:24.293883Z",
+      "last_checked_at": "2026-12-28T23:20:16.700414Z",
       "discovery_route": [
         "official:https://rss.donga.com/total.xml",
         "official:https://www.donga.com/sitemap/donga-newsmap.xml"
@@ -105825,7 +105728,7 @@
       "published_at": "2026-12-28T21:15:38.890000Z",
       "modified_at": "2026-12-28T21:15:38.890000Z",
       "discovered_at": "2026-12-28T22:31:53.006968Z",
-      "last_checked_at": "2026-12-28T23:09:49.466467Z",
+      "last_checked_at": "2026-12-28T23:22:35.720696Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
@@ -105846,7 +105749,7 @@
       "published_at": "2026-12-28T21:15:48Z",
       "modified_at": "2026-12-28T21:49:08.330000Z",
       "discovered_at": "2026-12-28T22:31:53.006494Z",
-      "last_checked_at": "2026-12-28T23:09:49.464903Z",
+      "last_checked_at": "2026-12-28T23:22:35.718652Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
@@ -105866,7 +105769,7 @@
       "published_at": "2026-12-28T21:15:48.839000Z",
       "modified_at": "2026-12-28T21:18:01.609000Z",
       "discovered_at": "2026-12-28T22:31:53.005961Z",
-      "last_checked_at": "2026-12-28T23:09:49.462487Z",
+      "last_checked_at": "2026-12-28T23:22:35.715641Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
@@ -105964,7 +105867,7 @@
       "published_at": "2026-12-28T21:21:00Z",
       "modified_at": "2026-12-28T22:12:07Z",
       "discovered_at": "2026-12-28T22:31:09.102145Z",
-      "last_checked_at": "2026-12-28T23:07:22.286864Z",
+      "last_checked_at": "2026-12-28T23:20:14.879991Z",
       "discovery_route": [
         "official:https://rss.donga.com/total.xml",
         "official:https://www.donga.com/sitemap/donga-newsmap.xml"
@@ -105976,6 +105879,46 @@
       "primary_source_validation": "pending"
     },
     {
+      "candidate_id": "109f72b0413b1d778b60d932d318f394c39b27f166a0722029a2ff35d6771b5f",
+      "canonical_url": "https://www.chosun.com/jp-entame/entame-topics/2026/12/29/SNK53IWHFFHKJNQUSNMAGIX75M",
+      "title": "ユ・インナ、撮影中『何がいけなかった？』…キム・ソヨン『現場で騒ぎ』",
+      "outlet": "chosun",
+      "reporter": "OSEN",
+      "published_at": "2026-12-28T21:29:00Z",
+      "modified_at": "2026-12-28T22:02:00.971000Z",
+      "discovered_at": "2026-12-28T22:31:53.005528Z",
+      "last_checked_at": "2026-12-28T23:22:35.714444Z",
+      "discovery_route": [
+        "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
+        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
+      ],
+      "full_body_status": "skipped_irrelevant",
+      "body_hash": null,
+      "verification_grade": "B",
+      "issue_id": null,
+      "primary_source_validation": "not_required"
+    },
+    {
+      "candidate_id": "6972481046811cb8d295cc11e82bb3348531c28fd0a8fe950196de14d70a93e5",
+      "canonical_url": "https://www.chosun.com/jp-entame/entame-topics/2026/12/29/STL3RGH4MZC4JAB33HZXTVCNNA",
+      "title": "チョ・ジヌン引退作『二番目のシグナル』、有終の美？シーズン3の余韻",
+      "outlet": "chosun",
+      "reporter": "OSEN",
+      "published_at": "2026-12-28T21:30:00Z",
+      "modified_at": "2026-12-28T22:03:17.486000Z",
+      "discovered_at": "2026-12-28T22:31:53.005338Z",
+      "last_checked_at": "2026-12-28T23:22:35.711015Z",
+      "discovery_route": [
+        "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
+        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
+      ],
+      "full_body_status": "skipped_irrelevant",
+      "body_hash": null,
+      "verification_grade": "B",
+      "issue_id": null,
+      "primary_source_validation": "not_required"
+    },
+    {
       "candidate_id": "60b7b8fe4db11742d3dc5af3d050abf990f69b52b787100e00382da39cbc4ded",
       "canonical_url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238446",
       "title": "50명 이상 사업장 위험성평가 미실시 과태료 ‘최대 1천만원’",
@@ -105984,7 +105927,7 @@
       "published_at": "2026-12-28T21:30:03Z",
       "modified_at": null,
       "discovered_at": "2026-12-28T22:31:18.371501Z",
-      "last_checked_at": "2026-12-28T23:08:28.059974Z",
+      "last_checked_at": "2026-12-28T23:21:25.997006Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -106003,7 +105946,7 @@
       "published_at": "2026-12-28T21:30:04Z",
       "modified_at": null,
       "discovered_at": "2026-12-28T22:31:18.371341Z",
-      "last_checked_at": "2026-12-28T23:08:26.056747Z",
+      "last_checked_at": "2026-12-28T23:21:23.992990Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -106022,7 +105965,7 @@
       "published_at": "2026-12-28T21:30:04Z",
       "modified_at": null,
       "discovered_at": "2026-12-28T22:31:18.371179Z",
-      "last_checked_at": "2026-12-28T23:08:24.045125Z",
+      "last_checked_at": "2026-12-28T23:21:21.755478Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -106041,7 +105984,7 @@
       "published_at": "2026-12-28T21:30:04Z",
       "modified_at": null,
       "discovered_at": "2026-12-28T22:31:18.371016Z",
-      "last_checked_at": "2026-12-28T23:08:22.127407Z",
+      "last_checked_at": "2026-12-28T23:21:19.819477Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -106060,7 +106003,7 @@
       "published_at": "2026-12-28T21:30:04Z",
       "modified_at": null,
       "discovered_at": "2026-12-28T22:31:18.370855Z",
-      "last_checked_at": "2026-12-28T23:08:20.147992Z",
+      "last_checked_at": "2026-12-28T23:21:18.020080Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -106079,7 +106022,7 @@
       "published_at": "2026-12-28T21:30:04Z",
       "modified_at": null,
       "discovered_at": "2026-12-28T22:31:18.370672Z",
-      "last_checked_at": "2026-12-28T23:08:18.029404Z",
+      "last_checked_at": "2026-12-28T23:21:15.816919Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -106098,7 +106041,7 @@
       "published_at": "2026-12-28T21:30:04Z",
       "modified_at": null,
       "discovered_at": "2026-12-28T22:31:18.370509Z",
-      "last_checked_at": "2026-12-28T23:08:16.018046Z",
+      "last_checked_at": "2026-12-28T23:21:14.041472Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -106117,7 +106060,7 @@
       "published_at": "2026-12-28T21:30:04Z",
       "modified_at": null,
       "discovered_at": "2026-12-28T22:31:18.370340Z",
-      "last_checked_at": "2026-12-28T23:08:14.056161Z",
+      "last_checked_at": "2026-12-28T23:21:11.903671Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -106136,7 +106079,7 @@
       "published_at": "2026-12-28T21:30:04Z",
       "modified_at": null,
       "discovered_at": "2026-12-28T22:31:18.370177Z",
-      "last_checked_at": "2026-12-28T23:08:12.064730Z",
+      "last_checked_at": "2026-12-28T23:21:10.226636Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -106155,7 +106098,7 @@
       "published_at": "2026-12-28T21:30:04Z",
       "modified_at": null,
       "discovered_at": "2026-12-28T22:31:18.370021Z",
-      "last_checked_at": "2026-12-28T23:08:10.045582Z",
+      "last_checked_at": "2026-12-28T23:21:08.005572Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -106174,7 +106117,7 @@
       "published_at": "2026-12-28T21:30:04Z",
       "modified_at": null,
       "discovered_at": "2026-12-28T22:31:18.369856Z",
-      "last_checked_at": "2026-12-28T23:08:08.028154Z",
+      "last_checked_at": "2026-12-28T23:21:06.052377Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -106193,7 +106136,7 @@
       "published_at": "2026-12-28T21:30:05Z",
       "modified_at": null,
       "discovered_at": "2026-12-28T22:31:18.369659Z",
-      "last_checked_at": "2026-12-28T23:08:06.144657Z",
+      "last_checked_at": "2026-12-28T23:21:04.895466Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -106212,7 +106155,7 @@
       "published_at": "2026-12-28T21:30:05Z",
       "modified_at": null,
       "discovered_at": "2026-12-28T22:31:18.369483Z",
-      "last_checked_at": "2026-12-28T23:08:04.604479Z",
+      "last_checked_at": "2026-12-28T23:21:01.946932Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -106231,7 +106174,7 @@
       "published_at": "2026-12-28T21:30:05Z",
       "modified_at": null,
       "discovered_at": "2026-12-28T22:31:18.369312Z",
-      "last_checked_at": "2026-12-28T23:08:02.030943Z",
+      "last_checked_at": "2026-12-28T23:21:00.059102Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -106250,7 +106193,7 @@
       "published_at": "2026-12-28T21:30:05Z",
       "modified_at": null,
       "discovered_at": "2026-12-28T22:31:18.369154Z",
-      "last_checked_at": "2026-12-28T23:08:00.054597Z",
+      "last_checked_at": "2026-12-28T23:20:57.924692Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -106269,7 +106212,7 @@
       "published_at": "2026-12-28T21:30:05Z",
       "modified_at": null,
       "discovered_at": "2026-12-28T22:31:18.368989Z",
-      "last_checked_at": "2026-12-28T23:07:58.140444Z",
+      "last_checked_at": "2026-12-28T23:20:56.039928Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -106288,7 +106231,7 @@
       "published_at": "2026-12-28T21:30:05Z",
       "modified_at": null,
       "discovered_at": "2026-12-28T22:31:18.368822Z",
-      "last_checked_at": "2026-12-28T23:07:56.929105Z",
+      "last_checked_at": "2026-12-28T23:20:53.836944Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -106307,7 +106250,7 @@
       "published_at": "2026-12-28T21:30:05Z",
       "modified_at": null,
       "discovered_at": "2026-12-28T22:31:18.368632Z",
-      "last_checked_at": "2026-12-28T23:07:54.074653Z",
+      "last_checked_at": "2026-12-28T23:20:52.053977Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -106326,7 +106269,7 @@
       "published_at": "2026-12-28T21:30:05Z",
       "modified_at": null,
       "discovered_at": "2026-12-28T22:31:18.368464Z",
-      "last_checked_at": "2026-12-28T23:07:52.013401Z",
+      "last_checked_at": "2026-12-28T23:20:49.942469Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -106345,7 +106288,7 @@
       "published_at": "2026-12-28T21:30:05Z",
       "modified_at": null,
       "discovered_at": "2026-12-28T22:31:18.368302Z",
-      "last_checked_at": "2026-12-28T23:07:50.022445Z",
+      "last_checked_at": "2026-12-28T23:20:47.957916Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -106364,7 +106307,7 @@
       "published_at": "2026-12-28T21:30:05Z",
       "modified_at": null,
       "discovered_at": "2026-12-28T22:31:18.368134Z",
-      "last_checked_at": "2026-12-28T23:07:48.075529Z",
+      "last_checked_at": "2026-12-28T23:20:46.239829Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -106383,7 +106326,7 @@
       "published_at": "2026-12-28T21:30:05Z",
       "modified_at": null,
       "discovered_at": "2026-12-28T22:31:18.367969Z",
-      "last_checked_at": "2026-12-28T23:07:46.036543Z",
+      "last_checked_at": "2026-12-28T23:20:44.811991Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -106402,7 +106345,7 @@
       "published_at": "2026-12-28T21:30:05Z",
       "modified_at": null,
       "discovered_at": "2026-12-28T22:31:18.367794Z",
-      "last_checked_at": "2026-12-28T23:07:44.042016Z",
+      "last_checked_at": "2026-12-28T23:20:42.373583Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -106421,7 +106364,7 @@
       "published_at": "2026-12-28T21:30:06Z",
       "modified_at": null,
       "discovered_at": "2026-12-28T22:31:18.367506Z",
-      "last_checked_at": "2026-12-28T23:07:41.921789Z",
+      "last_checked_at": "2026-12-28T23:20:39.845132Z",
       "discovery_route": [
         "official:https://www.labortoday.co.kr/sitemap.xml"
       ],
@@ -106440,7 +106383,7 @@
       "published_at": "2026-12-28T21:30:40.488000Z",
       "modified_at": "2026-12-28T21:30:40.488000Z",
       "discovered_at": "2026-12-28T22:31:53.005735Z",
-      "last_checked_at": "2026-12-28T23:09:49.461562Z",
+      "last_checked_at": "2026-12-28T23:22:35.713269Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
@@ -106461,7 +106404,7 @@
       "published_at": "2026-12-28T21:31:55.455000Z",
       "modified_at": "2026-12-28T21:31:55.455000Z",
       "discovered_at": "2026-12-28T22:31:53.005116Z",
-      "last_checked_at": "2026-12-28T23:09:49.458728Z",
+      "last_checked_at": "2026-12-28T23:22:35.712121Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
@@ -106501,7 +106444,7 @@
       "published_at": "2026-12-28T21:32:46Z",
       "modified_at": "2026-12-28T21:32:46Z",
       "discovered_at": "2026-12-28T22:31:15.723443Z",
-      "last_checked_at": "2026-12-28T23:07:43.864902Z",
+      "last_checked_at": "2026-12-28T23:20:44.274346Z",
       "discovery_route": [
         "official:https://www.pressian.com/api/v3/site/rss/news",
         "official:https://www.pressian.com/sitemap/news.xml"
@@ -106627,6 +106570,26 @@
       "primary_source_validation": "not_required"
     },
     {
+      "candidate_id": "d1d00e31f4915b79fc68ee841c3cef969d789f382c78ac9116ea3030e149bdf2",
+      "canonical_url": "https://www.chosun.com/jp-entame/entame-topics/2026/12/29/4DNETGS3UBAPHPEHKNQ4TMSUXY",
+      "title": "クララ、離婚から1年で母が再婚勧める「見る目が変わったでしょう」",
+      "outlet": "chosun",
+      "reporter": "OSEN",
+      "published_at": "2026-12-28T21:39:00Z",
+      "modified_at": "2026-12-28T22:11:47.574000Z",
+      "discovered_at": "2026-12-28T22:31:53.004925Z",
+      "last_checked_at": "2026-12-28T23:22:35.708678Z",
+      "discovery_route": [
+        "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
+        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
+      ],
+      "full_body_status": "skipped_irrelevant",
+      "body_hash": null,
+      "verification_grade": "B",
+      "issue_id": null,
+      "primary_source_validation": "not_required"
+    },
+    {
       "candidate_id": "7c8d94f5384de48dc9403de98ecbacf02995a91930eb81b92b98a0b9c3c7eeb3",
       "canonical_url": "https://www.chosun.com/entertainments/broadcast/2026/12/29/MM2DKNJUHEZDKNDDGM2DSOBZGE",
       "title": "클라라, 이혼 1년 만에 재혼 권유 \"경험해 봤으니 보는 눈 달라졌을 것\"",
@@ -106635,7 +106598,7 @@
       "published_at": "2026-12-28T21:40:41.062000Z",
       "modified_at": "2026-12-28T21:40:41.062000Z",
       "discovered_at": "2026-12-28T22:31:53.004668Z",
-      "last_checked_at": "2026-12-28T23:09:45.096123Z",
+      "last_checked_at": "2026-12-28T23:22:35.709808Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
@@ -106694,7 +106657,7 @@
       "published_at": "2026-12-28T21:43:44.611000Z",
       "modified_at": "2026-12-28T21:43:44.611000Z",
       "discovered_at": "2026-12-28T22:31:53.004085Z",
-      "last_checked_at": "2026-12-28T23:09:45.094300Z",
+      "last_checked_at": "2026-12-28T23:22:35.706322Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
@@ -106772,7 +106735,7 @@
       "published_at": "2026-12-28T21:48:28Z",
       "modified_at": "2026-12-28T21:53:42.780000Z",
       "discovered_at": "2026-12-28T22:31:53.003068Z",
-      "last_checked_at": "2026-12-28T23:09:41.464980Z",
+      "last_checked_at": "2026-12-28T23:22:35.702631Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
@@ -106794,7 +106757,7 @@
       "published_at": "2026-12-28T21:49:00Z",
       "modified_at": "2026-12-28T21:50:47Z",
       "discovered_at": "2026-12-28T22:31:09.101670Z",
-      "last_checked_at": "2026-12-28T23:07:20.293484Z",
+      "last_checked_at": "2026-12-28T23:20:12.921168Z",
       "discovery_route": [
         "official:https://rss.donga.com/total.xml",
         "official:https://www.donga.com/sitemap/donga-newsmap.xml"
@@ -106814,7 +106777,7 @@
       "published_at": "2026-12-28T21:49:44.890000Z",
       "modified_at": "2026-12-28T21:49:44.890000Z",
       "discovered_at": "2026-12-28T22:31:53.003668Z",
-      "last_checked_at": "2026-12-28T23:09:45.092841Z",
+      "last_checked_at": "2026-12-28T23:22:35.703853Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
@@ -106835,7 +106798,7 @@
       "published_at": "2026-12-28T21:50:53.117000Z",
       "modified_at": "2026-12-28T21:50:53.117000Z",
       "discovered_at": "2026-12-28T22:31:53.022742Z",
-      "last_checked_at": "2026-12-28T23:11:31.366703Z",
+      "last_checked_at": "2026-12-28T23:24:27.654888Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
       ],
@@ -106854,7 +106817,7 @@
       "published_at": "2026-12-28T21:52:00Z",
       "modified_at": "2026-12-28T21:52:00Z",
       "discovered_at": "2026-12-28T22:31:11.383883Z",
-      "last_checked_at": "2026-12-28T23:07:29.359357Z",
+      "last_checked_at": "2026-12-28T23:20:38.048341Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
@@ -106873,7 +106836,7 @@
       "published_at": "2026-12-28T21:52:41.033000Z",
       "modified_at": "2026-12-28T21:52:41.033000Z",
       "discovered_at": "2026-12-28T22:31:53.002896Z",
-      "last_checked_at": "2026-12-28T23:09:37.262103Z",
+      "last_checked_at": "2026-12-28T23:22:35.700468Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
@@ -106894,7 +106857,7 @@
       "published_at": "2026-12-28T21:54:38.180000Z",
       "modified_at": "2026-12-28T21:54:38.180000Z",
       "discovered_at": "2026-12-28T22:31:53.022553Z",
-      "last_checked_at": "2026-12-28T23:11:31.366059Z",
+      "last_checked_at": "2026-12-28T23:24:27.653935Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
       ],
@@ -106913,7 +106876,7 @@
       "published_at": "2026-12-28T21:55:50.502000Z",
       "modified_at": "2026-12-28T21:55:50.502000Z",
       "discovered_at": "2026-12-28T22:31:53.022417Z",
-      "last_checked_at": "2026-12-28T23:11:31.365437Z",
+      "last_checked_at": "2026-12-28T23:24:27.652897Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
       ],
@@ -106932,7 +106895,7 @@
       "published_at": "2026-12-28T22:00:00Z",
       "modified_at": "2026-12-28T22:55:53.958000Z",
       "discovered_at": "2026-12-28T22:31:53.002008Z",
-      "last_checked_at": "2026-12-28T23:07:53.445574Z",
+      "last_checked_at": "2026-12-28T23:21:19.095159Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
@@ -106954,7 +106917,7 @@
       "published_at": "2026-12-28T22:00:00Z",
       "modified_at": "2026-12-28T22:00:00Z",
       "discovered_at": "2026-12-28T22:31:11.342674Z",
-      "last_checked_at": "2026-12-28T23:06:49.378602Z",
+      "last_checked_at": "2026-12-28T23:19:52.827243Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=1"
@@ -106974,7 +106937,7 @@
       "published_at": "2026-12-28T22:00:00Z",
       "modified_at": "2026-12-28T22:00:00Z",
       "discovered_at": "2026-12-28T22:31:11.342320Z",
-      "last_checked_at": "2026-12-28T23:06:48.848813Z",
+      "last_checked_at": "2026-12-28T23:19:50.733792Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=1"
@@ -106994,7 +106957,7 @@
       "published_at": "2026-12-28T22:00:40.088000Z",
       "modified_at": "2026-12-28T22:48:28.533000Z",
       "discovered_at": "2026-12-28T22:31:53.002651Z",
-      "last_checked_at": "2026-12-28T23:08:05.353938Z",
+      "last_checked_at": "2026-12-28T23:21:31.044973Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
@@ -107015,33 +106978,13 @@
       "published_at": "2026-12-28T22:01:50.521000Z",
       "modified_at": "2026-12-28T22:58:21.311000Z",
       "discovered_at": "2026-12-28T22:31:53.021982Z",
-      "last_checked_at": "2026-12-28T23:10:08.534720Z",
+      "last_checked_at": "2026-12-28T23:23:47.130197Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
       ],
       "full_body_status": "fetched",
       "body_hash": "fee040a7b6658b81350d50a44fac35e18fa16a150981d805de33f578ce482bb9",
       "verification_grade": "A",
-      "issue_id": null,
-      "primary_source_validation": "not_required"
-    },
-    {
-      "candidate_id": "109f72b0413b1d778b60d932d318f394c39b27f166a0722029a2ff35d6771b5f",
-      "canonical_url": "https://www.chosun.com/jp-entame/entame-topics/2026/12/29/SNK53IWHFFHKJNQUSNMAGIX75M",
-      "title": "ユ・インナ、撮影中『何がいけなかった？』…キム・ソヨン『現場で騒ぎ』",
-      "outlet": "chosun",
-      "reporter": "OSEN",
-      "published_at": "2026-12-28T22:02:00.971000Z",
-      "modified_at": "2026-12-28T22:02:00.971000Z",
-      "discovered_at": "2026-12-28T22:31:53.005528Z",
-      "last_checked_at": "2026-12-28T23:09:49.460696Z",
-      "discovery_route": [
-        "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
-        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
-      ],
-      "full_body_status": "skipped_irrelevant",
-      "body_hash": null,
-      "verification_grade": "B",
       "issue_id": null,
       "primary_source_validation": "not_required"
     },
@@ -107054,7 +106997,7 @@
       "published_at": "2026-12-28T22:02:10Z",
       "modified_at": "2026-12-28T22:02:10Z",
       "discovered_at": "2026-12-28T22:31:09.104090Z",
-      "last_checked_at": "2026-12-28T23:06:51.453056Z",
+      "last_checked_at": "2026-12-28T23:19:52.812697Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261229"
@@ -107074,7 +107017,7 @@
       "published_at": "2026-12-28T22:02:52Z",
       "modified_at": "2026-12-28T22:06:13.426000Z",
       "discovered_at": "2026-12-28T22:31:53.002185Z",
-      "last_checked_at": "2026-12-28T23:09:28.592013Z",
+      "last_checked_at": "2026-12-28T23:22:23.649593Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
@@ -107088,26 +107031,6 @@
       "primary_source_validation": "pending"
     },
     {
-      "candidate_id": "6972481046811cb8d295cc11e82bb3348531c28fd0a8fe950196de14d70a93e5",
-      "canonical_url": "https://www.chosun.com/jp-entame/entame-topics/2026/12/29/STL3RGH4MZC4JAB33HZXTVCNNA",
-      "title": "チョ・ジヌン引退作『二番目のシグナル』、有終の美？シーズン3の余韻",
-      "outlet": "chosun",
-      "reporter": "OSEN",
-      "published_at": "2026-12-28T22:03:17.486000Z",
-      "modified_at": "2026-12-28T22:03:17.486000Z",
-      "discovered_at": "2026-12-28T22:31:53.005338Z",
-      "last_checked_at": "2026-12-28T23:09:49.459750Z",
-      "discovery_route": [
-        "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
-        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
-      ],
-      "full_body_status": "skipped_irrelevant",
-      "body_hash": null,
-      "verification_grade": "B",
-      "issue_id": null,
-      "primary_source_validation": "not_required"
-    },
-    {
       "candidate_id": "e79f2dfc0e2f84dcb6f68ae010eed1083cc6ee64d5fa540083b1941ddeb34d9b",
       "canonical_url": "https://www.chosun.com/english/kpop-culture-en/2026/12/29/IZPXUYB5BBGDPO2HJKVSDGQX2I",
       "title": "Hwasa's Gigabyte Performance Sparks 400 Million Won Fee Speculation",
@@ -107116,7 +107039,7 @@
       "published_at": "2026-12-28T22:03:23.644000Z",
       "modified_at": "2026-12-28T23:03:39.905000Z",
       "discovered_at": "2026-12-28T22:31:53.022288Z",
-      "last_checked_at": "2026-12-28T23:10:25.640639Z",
+      "last_checked_at": "2026-12-28T23:23:59.057248Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
       ],
@@ -107135,7 +107058,7 @@
       "published_at": "2026-12-28T22:03:25.272000Z",
       "modified_at": "2026-12-28T22:03:25.272000Z",
       "discovered_at": "2026-12-28T22:31:53.002433Z",
-      "last_checked_at": "2026-12-28T23:09:28.593095Z",
+      "last_checked_at": "2026-12-28T23:22:27.096110Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
@@ -107156,7 +107079,7 @@
       "published_at": "2026-12-28T22:04:23.163000Z",
       "modified_at": "2026-12-28T22:04:23.163000Z",
       "discovered_at": "2026-12-28T22:31:53.022150Z",
-      "last_checked_at": "2026-12-28T23:11:31.364590Z",
+      "last_checked_at": "2026-12-28T23:24:27.652038Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
       ],
@@ -107175,9 +107098,10 @@
       "published_at": "2026-12-28T22:06:00Z",
       "modified_at": "2026-12-28T22:19:00Z",
       "discovered_at": "2026-12-28T22:31:09.089141Z",
-      "last_checked_at": "2026-12-28T23:07:18.511034Z",
+      "last_checked_at": "2026-12-28T23:20:10.690898Z",
       "discovery_route": [
-        "official:https://rss.donga.com/total.xml"
+        "official:https://rss.donga.com/total.xml",
+        "official:https://www.donga.com/sitemap/donga-newsmap.xml"
       ],
       "full_body_status": "fetched",
       "body_hash": "28b27bfa33b764d237fc8db025cd7b4dd86ede967c19d24afde27b5bb979c8e4",
@@ -107194,7 +107118,7 @@
       "published_at": "2026-12-28T22:07:49Z",
       "modified_at": "2026-12-28T22:07:49Z",
       "discovered_at": "2026-12-28T22:31:15.723165Z",
-      "last_checked_at": "2026-12-28T23:07:41.869999Z",
+      "last_checked_at": "2026-12-28T23:20:41.259159Z",
       "discovery_route": [
         "official:https://www.pressian.com/api/v3/site/rss/news"
       ],
@@ -107213,7 +107137,7 @@
       "published_at": "2026-12-28T22:08:43.466000Z",
       "modified_at": "2026-12-28T22:08:43.466000Z",
       "discovered_at": "2026-12-28T22:31:53.021820Z",
-      "last_checked_at": "2026-12-28T23:11:31.363628Z",
+      "last_checked_at": "2026-12-28T23:24:27.651136Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
       ],
@@ -107232,7 +107156,7 @@
       "published_at": "2026-12-28T22:09:00Z",
       "modified_at": "2026-12-28T22:09:00Z",
       "discovered_at": "2026-12-28T22:31:11.383724Z",
-      "last_checked_at": "2026-12-28T23:07:27.817347Z",
+      "last_checked_at": "2026-12-28T23:20:35.133796Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
@@ -107248,18 +107172,18 @@
       "title": "이수근 첫째 아들, 오늘(29일) 한림예고 졸업 “일박이라 부르던 아이가 어느덧 졸업”[핫피플]",
       "outlet": "chosun",
       "reporter": "OSEN",
-      "published_at": "2026-12-28T22:10:40.780000Z",
+      "published_at": "2026-12-28T22:10:43.442000Z",
       "modified_at": "2026-12-28T22:10:43.442000Z",
       "discovered_at": "2026-12-28T22:31:53.001776Z",
-      "last_checked_at": "2026-12-28T23:09:17.086239Z",
+      "last_checked_at": "2026-12-28T23:22:23.648201Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/entertainments/?outputType=xml"
       ],
-      "full_body_status": "fetched",
-      "body_hash": "090e95a5a3fc36900647b6932010dcd69f59378c9b6a6fd154b0a63c9e281103",
-      "verification_grade": "A",
+      "full_body_status": "skipped_irrelevant",
+      "body_hash": null,
+      "verification_grade": "B",
       "issue_id": null,
       "primary_source_validation": "not_required"
     },
@@ -107272,7 +107196,7 @@
       "published_at": "2026-12-28T22:11:00Z",
       "modified_at": "2026-12-28T22:12:00Z",
       "discovered_at": "2026-12-28T22:31:13.574550Z",
-      "last_checked_at": "2026-12-28T23:07:37.235675Z",
+      "last_checked_at": "2026-12-28T23:20:33.139861Z",
       "discovery_route": [
         "official:https://www.ohmynews.com/NWS_Web/View/latestnews.aspx"
       ],
@@ -107288,36 +107212,16 @@
       "title": "Comedian Lee Su-geun's Eldest Son Graduates From High School",
       "outlet": "chosun",
       "reporter": "OSEN",
-      "published_at": "2026-12-28T22:11:22.963000Z",
+      "published_at": "2026-12-28T22:11:23.246000Z",
       "modified_at": "2026-12-28T22:11:23.246000Z",
       "discovered_at": "2026-12-28T22:31:53.021657Z",
-      "last_checked_at": "2026-12-28T23:11:25.831164Z",
+      "last_checked_at": "2026-12-28T23:24:27.650029Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
       ],
-      "full_body_status": "fetched",
-      "body_hash": "6481b657a2e44e69b99adf02f9701a1bc97c0f3b3bad46f7172f2d007f286789",
-      "verification_grade": "A",
-      "issue_id": null,
-      "primary_source_validation": "not_required"
-    },
-    {
-      "candidate_id": "d1d00e31f4915b79fc68ee841c3cef969d789f382c78ac9116ea3030e149bdf2",
-      "canonical_url": "https://www.chosun.com/jp-entame/entame-topics/2026/12/29/4DNETGS3UBAPHPEHKNQ4TMSUXY",
-      "title": "クララ、離婚から1年で母が再婚勧める「見る目が変わったでしょう」",
-      "outlet": "chosun",
-      "reporter": "OSEN",
-      "published_at": "2026-12-28T22:11:47.325000Z",
-      "modified_at": "2026-12-28T22:11:47.574000Z",
-      "discovered_at": "2026-12-28T22:31:53.004925Z",
-      "last_checked_at": "2026-12-28T23:09:45.097171Z",
-      "discovery_route": [
-        "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
-        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
-      ],
-      "full_body_status": "fetched",
-      "body_hash": "c9a4dd182dd8779e1b82973912f554364ddb61f3fd558a637ee15505a8544458",
-      "verification_grade": "A",
+      "full_body_status": "skipped_irrelevant",
+      "body_hash": null,
+      "verification_grade": "B",
       "issue_id": null,
       "primary_source_validation": "not_required"
     },
@@ -107327,41 +107231,39 @@
       "title": "SF 전문 매체가 소환한 한화 새 외인의 흑역사…“5G 8타석 무안타, 출루조차 못했다”",
       "outlet": "chosun",
       "reporter": "OSEN",
-      "published_at": "2026-12-28T22:12:10.890000Z",
+      "published_at": "2026-12-28T22:12:14.243000Z",
       "modified_at": "2026-12-28T22:12:14.243000Z",
       "discovered_at": "2026-12-28T22:31:53.001530Z",
-      "last_checked_at": "2026-12-28T23:09:13.200952Z",
+      "last_checked_at": "2026-12-28T23:22:15.652326Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/sports/?outputType=xml"
       ],
-      "full_body_status": "fetched",
-      "body_hash": "dee27550e30ff19ec111fcba11fe91bcf74058b66b8fb467d5ac55d884d26c86",
-      "verification_grade": "A",
+      "full_body_status": "skipped_irrelevant",
+      "body_hash": null,
+      "verification_grade": "B",
       "issue_id": null,
-      "primary_source_validation": "pending"
+      "primary_source_validation": "not_required"
     },
     {
-      "candidate_id": "f8bc5295a47c1e9562abb1244c2bfb2f06468ca1612cb13e532355abbacaf011",
-      "canonical_url": "https://www.chosun.com/entertainments/broadcast/2026/12/29/HA3TCNJRHBSTIOLCG5QWKYTGGU",
-      "title": "'친일 후손 논란' 하영 다 찍은 '승산', 2027 하반기 편성될까..기대작 등극 [Oh!쎈 이슈]",
+      "candidate_id": "61757200295a9b3b1bc87625c83afbe3147e8a5073b047c851bd233d6c09e4bf",
+      "canonical_url": "https://www.chosun.com/english/industry-en/2026/12/29/W7J5K3IOSVHYRB5QNPFILGZX6A",
+      "title": "BYD to Offer Free City Autonomous Driving on 3 Million Vehicles",
       "outlet": "chosun",
-      "reporter": "OSEN",
-      "published_at": "2026-12-28T22:14:41.915000Z",
-      "modified_at": "2026-12-28T22:14:45.537000Z",
-      "discovered_at": "2026-12-28T22:31:53.001292Z",
-      "last_checked_at": "2026-12-28T23:08:58.042716Z",
+      "reporter": "Cho Jaehyun",
+      "published_at": "2026-12-28T22:14:14.460000Z",
+      "modified_at": "2026-12-28T22:14:14.460000Z",
+      "discovered_at": "2026-12-28T22:31:53.021486Z",
+      "last_checked_at": "2026-12-28T23:24:27.649102Z",
       "discovery_route": [
-        "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
-        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
-        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/entertainments/?outputType=xml"
+        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
       ],
-      "full_body_status": "fetched",
-      "body_hash": "c2aa3c1267692a252d1ad60916a251e3674b117eb76c0daa279cc51ce4bf8468",
-      "verification_grade": "A",
+      "full_body_status": "skipped_irrelevant",
+      "body_hash": null,
+      "verification_grade": "B",
       "issue_id": null,
-      "primary_source_validation": "pending"
+      "primary_source_validation": "not_required"
     },
     {
       "candidate_id": "f96c02e66b483de2b689da2a9947ad32c3802940d97183d5a3a3cd9b3533841b",
@@ -107372,7 +107274,7 @@
       "published_at": "2026-12-28T22:14:45Z",
       "modified_at": "2026-12-28T22:14:45Z",
       "discovered_at": "2026-12-28T22:31:15.722827Z",
-      "last_checked_at": "2026-12-28T23:07:39.818921Z",
+      "last_checked_at": "2026-12-28T23:20:39.213947Z",
       "discovery_route": [
         "official:https://www.pressian.com/api/v3/site/rss/news",
         "official:https://www.pressian.com/sitemap/news.xml"
@@ -107384,6 +107286,27 @@
       "primary_source_validation": "pending"
     },
     {
+      "candidate_id": "f8bc5295a47c1e9562abb1244c2bfb2f06468ca1612cb13e532355abbacaf011",
+      "canonical_url": "https://www.chosun.com/entertainments/broadcast/2026/12/29/HA3TCNJRHBSTIOLCG5QWKYTGGU",
+      "title": "'친일 후손 논란' 하영 다 찍은 '승산', 2027 하반기 편성될까..기대작 등극 [Oh!쎈 이슈]",
+      "outlet": "chosun",
+      "reporter": "OSEN",
+      "published_at": "2026-12-28T22:14:45.537000Z",
+      "modified_at": "2026-12-28T22:14:45.537000Z",
+      "discovered_at": "2026-12-28T22:31:53.001292Z",
+      "last_checked_at": "2026-12-28T23:22:15.650943Z",
+      "discovery_route": [
+        "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
+        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
+        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/entertainments/?outputType=xml"
+      ],
+      "full_body_status": "skipped_irrelevant",
+      "body_hash": null,
+      "verification_grade": "B",
+      "issue_id": null,
+      "primary_source_validation": "not_required"
+    },
+    {
       "candidate_id": "f634563a9d95bbd8c023064901e0ed5c2fe91f3e4f61bc8d5b73518e02e1cef1",
       "canonical_url": "https://www.joongang.co.kr/article/25491540",
       "title": "한은 “정부 발표 전 ‘지방 이전 부적절’ 의견 두 차례 전달”",
@@ -107392,7 +107315,7 @@
       "published_at": "2026-12-28T22:14:59Z",
       "modified_at": "2026-12-28T22:14:59Z",
       "discovered_at": "2026-12-28T22:31:09.100014Z",
-      "last_checked_at": "2026-12-28T23:06:50.577565Z",
+      "last_checked_at": "2026-12-28T23:19:52.011361Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261229"
@@ -107404,21 +107327,40 @@
       "primary_source_validation": "not_required"
     },
     {
+      "candidate_id": "aec3afecfb788df7ee771e39d1e58bf3356310cceadbaacdc26267b0519524ba",
+      "canonical_url": "https://www.chosun.com/english/market-money-en/2026/12/29/ZCFQHKFQKJDSDB56WDB6TZHHSM",
+      "title": "Local Governments With Weak Finances Plan Up to 300,000 Won Per-Person Lunar New Year Payments",
+      "outlet": "chosun",
+      "reporter": "Kim Eun-jeong",
+      "published_at": "2026-12-28T22:15:15.094000Z",
+      "modified_at": "2026-12-28T22:15:15.094000Z",
+      "discovered_at": "2026-12-28T22:31:53.021310Z",
+      "last_checked_at": "2026-12-28T23:24:27.648179Z",
+      "discovery_route": [
+        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
+      ],
+      "full_body_status": "skipped_irrelevant",
+      "body_hash": null,
+      "verification_grade": "B",
+      "issue_id": null,
+      "primary_source_validation": "not_required"
+    },
+    {
       "candidate_id": "a8aaa5d128dafbf67b594b0ad348aa517797764f14999f1ce072f9672871e737",
       "canonical_url": "https://www.chosun.com/english/sports-en/2026/12/29/523I7YTIMZG3HIAJ4JCFDAZKMQ",
       "title": "San Francisco Outlet Recalls Hanwha's New Foreign Hitter's Brief Stint",
       "outlet": "chosun",
       "reporter": "OSEN",
-      "published_at": "2026-12-28T22:15:17.055000Z",
+      "published_at": "2026-12-28T22:15:17.330000Z",
       "modified_at": "2026-12-28T22:15:17.330000Z",
       "discovered_at": "2026-12-28T22:31:53.021177Z",
-      "last_checked_at": "2026-12-28T23:11:13.142362Z",
+      "last_checked_at": "2026-12-28T23:24:27.647153Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
       ],
-      "full_body_status": "fetched",
-      "body_hash": "1c6c79a820d28cd91f65c72eef129c6bd49e3a45fa335e5d4e3e51f8b8157cee",
-      "verification_grade": "A",
+      "full_body_status": "skipped_irrelevant",
+      "body_hash": null,
+      "verification_grade": "B",
       "issue_id": null,
       "primary_source_validation": "not_required"
     },
@@ -107428,16 +107370,16 @@
       "title": "Ha Young's 'The Long Shot Trial' Listed as 2027 Expected Hit",
       "outlet": "chosun",
       "reporter": "OSEN",
-      "published_at": "2026-12-28T22:15:39.665000Z",
+      "published_at": "2026-12-28T22:15:39.950000Z",
       "modified_at": "2026-12-28T22:15:39.950000Z",
       "discovered_at": "2026-12-28T22:31:53.021034Z",
-      "last_checked_at": "2026-12-28T23:11:10.021955Z",
+      "last_checked_at": "2026-12-28T23:24:27.646237Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
       ],
-      "full_body_status": "fetched",
-      "body_hash": "d7428fac3a8f389eb971853c09863de1f5f16fd367e56d0badeea50041705311",
-      "verification_grade": "A",
+      "full_body_status": "skipped_irrelevant",
+      "body_hash": null,
+      "verification_grade": "B",
       "issue_id": null,
       "primary_source_validation": "not_required"
     },
@@ -107447,17 +107389,17 @@
       "title": "プロ選手に給与未払い…29クラブに膨らんだKリーグの影",
       "outlet": "chosun",
       "reporter": "OSEN",
-      "published_at": "2026-12-28T22:21:21.646000Z",
+      "published_at": "2026-12-28T22:21:21.885000Z",
       "modified_at": "2026-12-28T22:21:21.885000Z",
       "discovered_at": "2026-12-28T22:31:53.003476Z",
-      "last_checked_at": "2026-12-28T23:09:41.466064Z",
+      "last_checked_at": "2026-12-28T23:22:35.705125Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
       ],
-      "full_body_status": "fetched",
-      "body_hash": "5ba51cf38ab009244bfe3f0b0dd392095a153139d3b2ab71f6981cb2abd3ac10",
-      "verification_grade": "A",
+      "full_body_status": "skipped_irrelevant",
+      "body_hash": null,
+      "verification_grade": "B",
       "issue_id": null,
       "primary_source_validation": "not_required"
     },
@@ -107467,20 +107409,20 @@
       "title": "장원영은 쳐다보지도 않네…등지고 베스티 춤까지, 中유명인 '민폐' 논란",
       "outlet": "chosun",
       "reporter": "스포츠조선",
-      "published_at": "2026-12-28T22:22:42.597000Z",
+      "published_at": "2026-12-28T22:22:45.753000Z",
       "modified_at": "2026-12-28T22:22:45.753000Z",
       "discovered_at": "2026-12-28T22:31:53.000499Z",
-      "last_checked_at": "2026-12-28T23:08:55.737678Z",
+      "last_checked_at": "2026-12-28T23:22:11.146337Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/entertainments/?outputType=xml"
       ],
-      "full_body_status": "fetched",
-      "body_hash": "278e5996b71c4f6f2d6d86c4432d723d59f8770963272c83ae0f4d65cce19c80",
-      "verification_grade": "A",
+      "full_body_status": "skipped_irrelevant",
+      "body_hash": null,
+      "verification_grade": "B",
       "issue_id": null,
-      "primary_source_validation": "pending"
+      "primary_source_validation": "not_required"
     },
     {
       "candidate_id": "f0514a265127d442a082ade5fc426061314b818ebf8e10247f59cbde7523b8f2",
@@ -107488,16 +107430,37 @@
       "title": "Chinese Influencer Wang Jing Sparks Nuisance Controversy at IVE Fan Signing",
       "outlet": "chosun",
       "reporter": "Sports Chosun",
-      "published_at": "2026-12-28T22:24:18.831000Z",
+      "published_at": "2026-12-28T22:24:19.115000Z",
       "modified_at": "2026-12-28T22:24:19.115000Z",
       "discovered_at": "2026-12-28T22:31:53.020735Z",
-      "last_checked_at": "2026-12-28T23:11:05.907065Z",
+      "last_checked_at": "2026-12-28T23:24:27.645261Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
       ],
-      "full_body_status": "fetched",
-      "body_hash": "4202d579cdb093bc31461977559ec3e78e1f277010193d34b086aa1d3c8ba8cb",
-      "verification_grade": "A",
+      "full_body_status": "skipped_irrelevant",
+      "body_hash": null,
+      "verification_grade": "B",
+      "issue_id": null,
+      "primary_source_validation": "not_required"
+    },
+    {
+      "candidate_id": "adaeb9de21d138b895db616a6e5d2ff5b171d2bba29a9ebee10345af8b99ae37",
+      "canonical_url": "https://www.chosun.com/sports/world-football/2026/12/29/GV2LWU7MXBADNJUWDBK47MMWY4",
+      "title": "래시퍼드 쐐기골… 맨유 강등권 벗어나",
+      "outlet": "chosun",
+      "reporter": "장민석 기자",
+      "published_at": "2026-12-28T22:24:42.536000Z",
+      "modified_at": "2026-12-28T22:24:42.536000Z",
+      "discovered_at": "2026-12-28T22:31:52.999668Z",
+      "last_checked_at": "2026-12-28T23:22:03.049768Z",
+      "discovery_route": [
+        "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
+        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
+        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/sports/?outputType=xml"
+      ],
+      "full_body_status": "skipped_irrelevant",
+      "body_hash": null,
+      "verification_grade": "B",
       "issue_id": null,
       "primary_source_validation": "not_required"
     },
@@ -107507,41 +107470,98 @@
       "title": "ニューヨーク株、米対中半導体輸出規制強化・キューバ攻撃で下落",
       "outlet": "chosun",
       "reporter": "ミン・ヨンビン 記者(朝鮮Biz)",
-      "published_at": "2026-12-28T22:24:48.366000Z",
+      "published_at": "2026-12-28T22:24:48.603000Z",
       "modified_at": "2026-12-28T22:24:48.603000Z",
       "discovered_at": "2026-12-28T22:31:53.003281Z",
-      "last_checked_at": "2026-12-28T23:09:37.263160Z",
+      "last_checked_at": "2026-12-28T23:22:35.701693Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
       ],
-      "full_body_status": "fetched",
-      "body_hash": "668fe5731bfc296d10df5c67f13aacb10ee35c047497572a788c29f0a92ee98c",
-      "verification_grade": "A",
+      "full_body_status": "skipped_irrelevant",
+      "body_hash": null,
+      "verification_grade": "B",
       "issue_id": null,
       "primary_source_validation": "not_required"
     },
     {
-      "candidate_id": "1291c53ebac97ac3cd6932c838716f58528b75ba0cef9adaad96477e25c93fd3",
-      "canonical_url": "https://www.chosun.com/international/international_general/2026/12/29/T2NDFJBCRRHOBFYE663GNJB3LY",
-      "title": "트럼프 “1단계...우린 아직 끝내지 않았다”",
+      "candidate_id": "ae2dc3552ee8aed61d335cd645f8b239878639e2a93f60a8f06a49e1237898ef",
+      "canonical_url": "https://www.chosun.com/english/world-en/2026/12/29/PS7BYVZO35FBVAWWDIJ7RLNFNM",
+      "title": "U.S. Screen Golf Population Hits 10.6 Million, 80% Under 40",
       "outlet": "chosun",
-      "reporter": "이철민 기자",
-      "published_at": "2026-12-28T22:25:42.777000Z",
-      "modified_at": "2026-12-28T22:36:58.897000Z",
-      "discovered_at": "2026-12-28T22:31:52.999139Z",
-      "last_checked_at": "2026-12-28T23:08:23.327888Z",
+      "reporter": "Kang Woo-seok",
+      "published_at": "2026-12-28T22:25:15.393000Z",
+      "modified_at": "2026-12-28T22:25:15.393000Z",
+      "discovered_at": "2026-12-28T22:31:53.020366Z",
+      "last_checked_at": "2026-12-28T23:24:27.642926Z",
+      "discovery_route": [
+        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
+      ],
+      "full_body_status": "skipped_irrelevant",
+      "body_hash": null,
+      "verification_grade": "B",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "7ff6942cf9c227968109afa0283c615540473bc66c2f7eea0680f1c0b06ce279",
+      "canonical_url": "https://www.chosun.com/international/international_general/2026/12/29/GQ4TOYRVGEYGGMLDGIYGIODFMQ",
+      "title": "트럼프, 쿠바 공격 비판한 佛·멕시코 정상에 반박… 국제법 위반 지적 일축",
+      "outlet": "chosun",
+      "reporter": "민영빈 기자(조선비즈)",
+      "published_at": "2026-12-28T22:25:34Z",
+      "modified_at": "2026-12-28T22:28:00.666000Z",
+      "discovered_at": "2026-12-28T22:31:52.999387Z",
+      "last_checked_at": "2026-12-28T23:21:59.680663Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/international/?outputType=xml",
         "official:https://www.chosun.com/pf/api/v3/content/fetch/story-feed?query=%7B%22includeContentTypes%22%3A%22story%22%2C%22excludeContentTypes%22%3A%22gallery%2C%20video%22%2C%22includeSections%22%3A%22/international%22%2C%22size%22%3A100%2C%22offset%22%3A0%7D&_website=chosun&filter=%7Bcontent_elements%7Bcanonical_url%2Cfirst_publish_date%2Cdisplay_date%2Clast_updated_date%2Cheadlines%7Bbasic%7D%7D%2Ccount%7D"
       ],
-      "full_body_status": "fetched",
-      "body_hash": "c1a11285cf95893da47ecd974a7b27426f2e7e402170f1892d6a7f0ff236f6b6",
-      "verification_grade": "A",
+      "full_body_status": "skipped_irrelevant",
+      "body_hash": null,
+      "verification_grade": "B",
       "issue_id": null,
       "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "944d540aad14ed85fc05b3ff8f34b9582daad9799aa48e8580f60e1586b365b2",
+      "canonical_url": "https://www.chosun.com/english/sports-en/2026/12/29/BNSPWAG4BJE4NP6SYFW7CHTKGA",
+      "title": "Rashford Seals Win as Manchester United Escapes Relegation Zone",
+      "outlet": "chosun",
+      "reporter": "Chang Min-seok",
+      "published_at": "2026-12-28T22:25:58.476000Z",
+      "modified_at": "2026-12-28T22:25:58.476000Z",
+      "discovered_at": "2026-12-28T22:31:53.020184Z",
+      "last_checked_at": "2026-12-28T23:24:27.641859Z",
+      "discovery_route": [
+        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
+      ],
+      "full_body_status": "skipped_irrelevant",
+      "body_hash": null,
+      "verification_grade": "B",
+      "issue_id": null,
+      "primary_source_validation": "not_required"
+    },
+    {
+      "candidate_id": "af415229049738553cc72ad8d5c954a404be1d76081b378055a6bf4a8d337eea",
+      "canonical_url": "https://www.chosun.com/english/market-money-en/2026/12/29/3WH6CGT77NCBTEATGW7IL3CMQ4",
+      "title": "Daishin Securities Researcher Says AI Revolution Will Continue for Nine More Years",
+      "outlet": "chosun",
+      "reporter": "Kwak Chang-yeol",
+      "published_at": "2026-12-28T22:26:22.144000Z",
+      "modified_at": "2026-12-28T22:26:22.144000Z",
+      "discovered_at": "2026-12-28T22:31:53.020539Z",
+      "last_checked_at": "2026-12-28T23:24:27.643947Z",
+      "discovery_route": [
+        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
+      ],
+      "full_body_status": "skipped_irrelevant",
+      "body_hash": null,
+      "verification_grade": "B",
+      "issue_id": null,
+      "primary_source_validation": "not_required"
     },
     {
       "candidate_id": "a0c6264f4681bd3b091144a568c7ded764721c3b620951b93fd4f0e9b179efb1",
@@ -107552,7 +107572,7 @@
       "published_at": "2026-12-28T22:27:00Z",
       "modified_at": "2026-12-28T22:27:00Z",
       "discovered_at": "2026-12-28T22:31:11.383537Z",
-      "last_checked_at": "2026-12-28T23:07:26.547287Z",
+      "last_checked_at": "2026-12-28T23:20:34.549950Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
@@ -107571,15 +107591,38 @@
       "published_at": "2026-12-28T22:27:04Z",
       "modified_at": "2026-12-28T22:27:04Z",
       "discovered_at": "2026-12-28T22:30:55.507045Z",
-      "last_checked_at": "2026-12-28T23:07:17.103534Z",
+      "last_checked_at": "2026-12-28T23:20:08.692613Z",
       "discovery_route": [
-        "official:https://rss.donga.com/total.xml"
+        "official:https://rss.donga.com/total.xml",
+        "official:https://www.donga.com/sitemap/donga-newsmap.xml"
       ],
       "full_body_status": "fetched",
       "body_hash": "72e154b1f0f4f81b2e855bb003bc2b12ddc5e7171bd2b181dc59dd5f0e6634df",
       "verification_grade": "A",
       "issue_id": null,
       "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "1291c53ebac97ac3cd6932c838716f58528b75ba0cef9adaad96477e25c93fd3",
+      "canonical_url": "https://www.chosun.com/international/international_general/2026/12/29/T2NDFJBCRRHOBFYE663GNJB3LY",
+      "title": "트럼프 “1단계...우린 아직 끝내지 않았다”",
+      "outlet": "chosun",
+      "reporter": "이철민 기자",
+      "published_at": "2026-12-28T22:27:25.063000Z",
+      "modified_at": "2026-12-28T22:36:58.897000Z",
+      "discovered_at": "2026-12-28T22:31:52.999139Z",
+      "last_checked_at": "2026-12-28T23:21:51.070341Z",
+      "discovery_route": [
+        "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
+        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
+        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/international/?outputType=xml",
+        "official:https://www.chosun.com/pf/api/v3/content/fetch/story-feed?query=%7B%22includeContentTypes%22%3A%22story%22%2C%22excludeContentTypes%22%3A%22gallery%2C%20video%22%2C%22includeSections%22%3A%22/international%22%2C%22size%22%3A100%2C%22offset%22%3A0%7D&_website=chosun&filter=%7Bcontent_elements%7Bcanonical_url%2Cfirst_publish_date%2Cdisplay_date%2Clast_updated_date%2Cheadlines%7Bbasic%7D%7D%2Ccount%7D"
+      ],
+      "full_body_status": "skipped_irrelevant",
+      "body_hash": null,
+      "verification_grade": "B",
+      "issue_id": null,
+      "primary_source_validation": "not_required"
     },
     {
       "candidate_id": "400a60e607e5481542427dd521817fe4b4d462e472a9f7941c5fe1bab55c218d",
@@ -107590,7 +107633,7 @@
       "published_at": "2026-12-28T22:27:55.006000Z",
       "modified_at": "2026-12-28T22:37:36.869000Z",
       "discovered_at": "2026-12-28T22:31:53.019907Z",
-      "last_checked_at": "2026-12-28T23:10:36.533501Z",
+      "last_checked_at": "2026-12-28T23:24:15.621118Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
       ],
@@ -107601,28 +107644,6 @@
       "primary_source_validation": "not_required"
     },
     {
-      "candidate_id": "7ff6942cf9c227968109afa0283c615540473bc66c2f7eea0680f1c0b06ce279",
-      "canonical_url": "https://www.chosun.com/international/international_general/2026/12/29/GQ4TOYRVGEYGGMLDGIYGIODFMQ",
-      "title": "트럼프, 쿠바 공격 비판한 佛·멕시코 정상에 반박… 국제법 위반 지적 일축",
-      "outlet": "chosun",
-      "reporter": "민영빈 기자(조선비즈)",
-      "published_at": "2026-12-28T22:27:57.840000Z",
-      "modified_at": "2026-12-28T22:28:00.666000Z",
-      "discovered_at": "2026-12-28T22:31:52.999387Z",
-      "last_checked_at": "2026-12-28T23:08:34.100235Z",
-      "discovery_route": [
-        "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
-        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
-        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/international/?outputType=xml",
-        "official:https://www.chosun.com/pf/api/v3/content/fetch/story-feed?query=%7B%22includeContentTypes%22%3A%22story%22%2C%22excludeContentTypes%22%3A%22gallery%2C%20video%22%2C%22includeSections%22%3A%22/international%22%2C%22size%22%3A100%2C%22offset%22%3A0%7D&_website=chosun&filter=%7Bcontent_elements%7Bcanonical_url%2Cfirst_publish_date%2Cdisplay_date%2Clast_updated_date%2Cheadlines%7Bbasic%7D%7D%2Ccount%7D"
-      ],
-      "full_body_status": "fetched",
-      "body_hash": "90108ae54664747e52568e1e405dfac8a038e9ac008211ee384fab77403a1fb0",
-      "verification_grade": "A",
-      "issue_id": null,
-      "primary_source_validation": "pending"
-    },
-    {
       "candidate_id": "57167c1a5dea1ed3beb8b7ae1330522313bc179696545ce1c9d318d4af91fcd1",
       "canonical_url": "https://www.khan.co.kr/article/202612290728001",
       "title": "외교부, “쿠바 내 우리 국민 20여 명 안전 확인”",
@@ -107631,7 +107652,7 @@
       "published_at": "2026-12-28T22:28:00Z",
       "modified_at": "2026-12-28T22:28:00Z",
       "discovered_at": "2026-12-28T22:31:11.383346Z",
-      "last_checked_at": "2026-12-28T23:07:24.084702Z",
+      "last_checked_at": "2026-12-28T23:20:32.016575Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
@@ -107650,7 +107671,7 @@
       "published_at": "2026-12-28T22:28:27.705000Z",
       "modified_at": "2026-12-28T22:28:30.466000Z",
       "discovered_at": "2026-12-28T22:31:53.000264Z",
-      "last_checked_at": "2026-12-28T23:08:49.972697Z",
+      "last_checked_at": "2026-12-28T23:22:07.047696Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
@@ -107671,7 +107692,7 @@
       "published_at": "2026-12-28T22:28:42.941000Z",
       "modified_at": "2026-12-28T23:01:41.319000Z",
       "discovered_at": "2026-12-28T22:31:53.020044Z",
-      "last_checked_at": "2026-12-28T23:07:28.619433Z",
+      "last_checked_at": "2026-12-28T23:20:55.107773Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
@@ -107692,7 +107713,7 @@
       "published_at": "2026-12-28T22:29:09.126000Z",
       "modified_at": "2026-12-28T22:29:09.405000Z",
       "discovered_at": "2026-12-28T22:31:53.019732Z",
-      "last_checked_at": "2026-12-28T23:10:48.572615Z",
+      "last_checked_at": "2026-12-28T23:24:23.670521Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
       ],
@@ -107711,7 +107732,7 @@
       "published_at": "2026-12-28T22:29:53.180000Z",
       "modified_at": "2026-12-28T22:29:53.470000Z",
       "discovered_at": "2026-12-28T23:00:31.872671Z",
-      "last_checked_at": "2026-12-28T23:10:45.224471Z",
+      "last_checked_at": "2026-12-28T23:24:20.426883Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
       ],
@@ -107724,18 +107745,18 @@
     {
       "candidate_id": "8d3bc5ad2082a1194491a0e80bf1d563cbee7de71a925c9aaa75ae52e1d40403",
       "canonical_url": "https://www.chosun.com/english/sports-en/2026/12/29/DDGCUVAKI5HTNDQDUYPAANKAIA",
-      "title": "Hwang Hee-chan Scores Consecutive Goals, Schalke Eyes Full Transfer",
+      "title": "Hwang Hee-chan's Recent Form Makes 4.3 Billion Won Seem Cheap for Schalke",
       "outlet": "chosun",
       "reporter": "OSEN",
       "published_at": "2026-12-28T22:29:58.991000Z",
-      "modified_at": "2026-12-28T22:29:59.286000Z",
+      "modified_at": "2026-12-28T23:17:46.936000Z",
       "discovered_at": "2026-12-28T23:00:28.440660Z",
-      "last_checked_at": "2026-12-28T23:10:40.581549Z",
+      "last_checked_at": "2026-12-28T23:23:27.563352Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
       ],
       "full_body_status": "fetched",
-      "body_hash": "87aa1934887cc25d455b8c924548622c2c032a9076723cb11f30dadca42aa863",
+      "body_hash": "78da703e27919f94202705e0fb87731a62703da1995adcc8c5b80bcb87cbe470",
       "verification_grade": "A",
       "issue_id": null,
       "primary_source_validation": "not_required"
@@ -107749,7 +107770,7 @@
       "published_at": "2026-12-28T22:30:00Z",
       "modified_at": "2026-12-28T22:30:00Z",
       "discovered_at": "2026-12-28T22:57:58.827897Z",
-      "last_checked_at": "2026-12-28T23:07:21.375413Z",
+      "last_checked_at": "2026-12-28T23:20:30.045964Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
@@ -107768,9 +107789,10 @@
       "published_at": "2026-12-28T22:30:16Z",
       "modified_at": "2026-12-28T22:30:16Z",
       "discovered_at": "2026-12-28T22:57:38.399864Z",
-      "last_checked_at": "2026-12-28T23:07:14.278235Z",
+      "last_checked_at": "2026-12-28T23:20:06.720549Z",
       "discovery_route": [
-        "official:https://rss.donga.com/total.xml"
+        "official:https://rss.donga.com/total.xml",
+        "official:https://www.donga.com/sitemap/donga-newsmap.xml"
       ],
       "full_body_status": "fetched",
       "body_hash": "5a86700da707812b44b86034d706f5f582f5d7627121dc0e5a0bf766aab224f5",
@@ -107787,7 +107809,7 @@
       "published_at": "2026-12-28T22:31:00Z",
       "modified_at": "2026-12-28T22:31:00Z",
       "discovered_at": "2026-12-28T22:57:55.448540Z",
-      "last_checked_at": "2026-12-28T23:07:19.344515Z",
+      "last_checked_at": "2026-12-28T23:20:27.667000Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
@@ -107806,7 +107828,7 @@
       "published_at": "2026-12-28T22:32:10.381000Z",
       "modified_at": "2026-12-28T22:32:10.719000Z",
       "discovered_at": "2026-12-28T22:59:28.400245Z",
-      "last_checked_at": "2026-12-28T23:09:33.481454Z",
+      "last_checked_at": "2026-12-28T23:22:31.080803Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
@@ -107826,9 +107848,10 @@
       "published_at": "2026-12-28T22:34:00Z",
       "modified_at": "2026-12-28T22:47:13Z",
       "discovered_at": "2026-12-28T22:57:36.393591Z",
-      "last_checked_at": "2026-12-28T23:07:12.470869Z",
+      "last_checked_at": "2026-12-28T23:20:04.702005Z",
       "discovery_route": [
-        "official:https://rss.donga.com/total.xml"
+        "official:https://rss.donga.com/total.xml",
+        "official:https://www.donga.com/sitemap/donga-newsmap.xml"
       ],
       "full_body_status": "fetched",
       "body_hash": "b1d0ffe7200f62e59c4766aad8f06eed1349fe61a1a9e73f2612c05b924e3626",
@@ -107845,7 +107868,7 @@
       "published_at": "2026-12-28T22:34:49.266000Z",
       "modified_at": "2026-12-28T22:34:49.515000Z",
       "discovered_at": "2026-12-28T22:59:24.305374Z",
-      "last_checked_at": "2026-12-28T23:09:28.594076Z",
+      "last_checked_at": "2026-12-28T23:22:27.097416Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
@@ -107859,13 +107882,13 @@
     {
       "candidate_id": "723dc035e96655a31c6edc8a614ca368ead98056c2600e16f80ab29ee59a9340",
       "canonical_url": "https://www.joongang.co.kr/article/25491542",
-      "title": "마두로 잡고, 하메네이 제거했지만…쿠바선 ‘핀셋 공습’ 택한 美",
+      "title": "‘쿠바 수뇌부’ 노린게 아니다…‘핀셋 공습’ 뒤 숨은 트럼프 속셈",
       "outlet": "joongang",
       "reporter": "김기환",
       "published_at": "2026-12-28T22:35:26Z",
-      "modified_at": "2026-12-28T22:51:45Z",
+      "modified_at": "2026-12-28T23:18:28Z",
       "discovered_at": "2026-12-28T22:57:12.809637Z",
-      "last_checked_at": "2026-12-28T23:06:48.844038Z",
+      "last_checked_at": "2026-12-28T23:19:50.324667Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261229"
@@ -107885,7 +107908,7 @@
       "published_at": "2026-12-28T22:37:00Z",
       "modified_at": "2026-12-28T22:37:00Z",
       "discovered_at": "2026-12-28T22:57:56.877586Z",
-      "last_checked_at": "2026-12-28T23:07:33.258055Z",
+      "last_checked_at": "2026-12-28T23:20:29.098262Z",
       "discovery_route": [
         "official:https://www.ohmynews.com/NWS_Web/View/latestnews.aspx"
       ],
@@ -107904,7 +107927,7 @@
       "published_at": "2026-12-28T22:37:36.866000Z",
       "modified_at": "2026-12-28T22:37:37.108000Z",
       "discovered_at": "2026-12-28T22:59:11.764521Z",
-      "last_checked_at": "2026-12-28T23:09:24.822139Z",
+      "last_checked_at": "2026-12-28T23:22:23.650810Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
@@ -107924,9 +107947,10 @@
       "published_at": "2026-12-28T22:38:00Z",
       "modified_at": "2026-12-28T22:49:21Z",
       "discovered_at": "2026-12-28T22:57:34.400254Z",
-      "last_checked_at": "2026-12-28T23:07:10.280891Z",
+      "last_checked_at": "2026-12-28T23:20:02.723010Z",
       "discovery_route": [
-        "official:https://rss.donga.com/total.xml"
+        "official:https://rss.donga.com/total.xml",
+        "official:https://www.donga.com/sitemap/donga-newsmap.xml"
       ],
       "full_body_status": "fetched",
       "body_hash": "016caa5f2e230a13a994748e03795903246d4db12018c4a1ac64c63008881a32",
@@ -107943,7 +107967,7 @@
       "published_at": "2026-12-28T22:38:00Z",
       "modified_at": "2026-12-28T22:38:00Z",
       "discovered_at": "2026-12-28T22:57:52.655652Z",
-      "last_checked_at": "2026-12-28T23:07:29.196712Z",
+      "last_checked_at": "2026-12-28T23:20:25.026763Z",
       "discovery_route": [
         "official:https://www.ohmynews.com/NWS_Web/View/latestnews.aspx"
       ],
@@ -107962,7 +107986,7 @@
       "published_at": "2026-12-28T22:41:46.763000Z",
       "modified_at": "2026-12-28T22:41:46.996000Z",
       "discovered_at": "2026-12-28T22:59:04.395445Z",
-      "last_checked_at": "2026-12-28T23:09:20.958207Z",
+      "last_checked_at": "2026-12-28T23:22:19.032569Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
@@ -107982,9 +108006,10 @@
       "published_at": "2026-12-28T22:42:18Z",
       "modified_at": "2026-12-28T22:42:18Z",
       "discovered_at": "2026-12-28T22:57:32.408807Z",
-      "last_checked_at": "2026-12-28T23:07:08.295043Z",
+      "last_checked_at": "2026-12-28T23:20:00.701936Z",
       "discovery_route": [
-        "official:https://rss.donga.com/total.xml"
+        "official:https://rss.donga.com/total.xml",
+        "official:https://www.donga.com/sitemap/donga-newsmap.xml"
       ],
       "full_body_status": "fetched",
       "body_hash": "5eb4ae609ae413ed93529262edf69aae3318fec68602f71ab6965df88ff61166",
@@ -108001,7 +108026,7 @@
       "published_at": "2026-12-28T22:42:43.329000Z",
       "modified_at": "2026-12-28T22:42:47.210000Z",
       "discovered_at": "2026-12-28T22:58:15.115819Z",
-      "last_checked_at": "2026-12-28T23:08:19.057717Z",
+      "last_checked_at": "2026-12-28T23:21:47.618804Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
@@ -108022,9 +108047,10 @@
       "published_at": "2026-12-28T22:42:45Z",
       "modified_at": "2026-12-28T22:42:45Z",
       "discovered_at": "2026-12-28T22:57:30.390400Z",
-      "last_checked_at": "2026-12-28T23:07:07.211678Z",
+      "last_checked_at": "2026-12-28T23:19:58.721809Z",
       "discovery_route": [
-        "official:https://rss.donga.com/total.xml"
+        "official:https://rss.donga.com/total.xml",
+        "official:https://www.donga.com/sitemap/donga-newsmap.xml"
       ],
       "full_body_status": "fetched",
       "body_hash": "f4264e9629366ee2a4d391822da629b0f0dffa5c1168a14ca897445ab5b80c14",
@@ -108041,9 +108067,10 @@
       "published_at": "2026-12-28T22:43:06Z",
       "modified_at": "2026-12-28T22:43:06Z",
       "discovered_at": "2026-12-28T22:57:29.023935Z",
-      "last_checked_at": "2026-12-28T23:07:04.267437Z",
+      "last_checked_at": "2026-12-28T23:19:56.693705Z",
       "discovery_route": [
-        "official:https://rss.donga.com/total.xml"
+        "official:https://rss.donga.com/total.xml",
+        "official:https://www.donga.com/sitemap/donga-newsmap.xml"
       ],
       "full_body_status": "fetched",
       "body_hash": "89243dfe8ab604cb27538528a9d3eda19db9b5bb5b3c3a168350595568adc61e",
@@ -108060,7 +108087,7 @@
       "published_at": "2026-12-28T22:43:32.538000Z",
       "modified_at": "2026-12-28T22:43:32.871000Z",
       "discovered_at": "2026-12-28T23:00:15.768503Z",
-      "last_checked_at": "2026-12-28T23:10:33.151566Z",
+      "last_checked_at": "2026-12-28T23:24:11.720653Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
       ],
@@ -108079,7 +108106,7 @@
       "published_at": "2026-12-28T22:43:43.763000Z",
       "modified_at": "2026-12-28T22:43:44.003000Z",
       "discovered_at": "2026-12-28T22:58:52.294427Z",
-      "last_checked_at": "2026-12-28T23:09:06.896062Z",
+      "last_checked_at": "2026-12-28T23:22:15.653677Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
@@ -108099,7 +108126,7 @@
       "published_at": "2026-12-28T22:45:00Z",
       "modified_at": "2026-12-28T22:48:00Z",
       "discovered_at": "2026-12-28T22:57:53.218229Z",
-      "last_checked_at": "2026-12-28T23:07:17.372815Z",
+      "last_checked_at": "2026-12-28T23:20:25.169515Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
@@ -108118,7 +108145,7 @@
       "published_at": "2026-12-28T22:45:13.116000Z",
       "modified_at": "2026-12-28T22:56:07.145000Z",
       "discovered_at": "2026-12-28T22:58:03.655352Z",
-      "last_checked_at": "2026-12-28T23:07:49.875627Z",
+      "last_checked_at": "2026-12-28T23:21:15.650789Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
@@ -108140,7 +108167,7 @@
       "published_at": "2026-12-28T22:45:43.456000Z",
       "modified_at": "2026-12-28T22:45:46.685000Z",
       "discovered_at": "2026-12-28T22:58:11.687349Z",
-      "last_checked_at": "2026-12-28T23:08:13.781843Z",
+      "last_checked_at": "2026-12-28T23:21:43.004858Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
@@ -108162,7 +108189,7 @@
       "published_at": "2026-12-28T22:46:15.943000Z",
       "modified_at": "2026-12-28T22:46:16.230000Z",
       "discovered_at": "2026-12-28T22:58:47.750831Z",
-      "last_checked_at": "2026-12-28T23:09:03.342825Z",
+      "last_checked_at": "2026-12-28T23:22:11.147621Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
@@ -108182,7 +108209,7 @@
       "published_at": "2026-12-28T22:46:32.718000Z",
       "modified_at": "2026-12-28T22:46:32.992000Z",
       "discovered_at": "2026-12-28T23:00:12.327635Z",
-      "last_checked_at": "2026-12-28T23:10:28.995245Z",
+      "last_checked_at": "2026-12-28T23:24:03.276463Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
       ],
@@ -108201,9 +108228,10 @@
       "published_at": "2026-12-28T22:49:00Z",
       "modified_at": "2026-12-28T22:49:43Z",
       "discovered_at": "2026-12-28T22:57:28.031911Z",
-      "last_checked_at": "2026-12-28T23:07:02.150965Z",
+      "last_checked_at": "2026-12-28T23:19:55.428372Z",
       "discovery_route": [
-        "official:https://rss.donga.com/total.xml"
+        "official:https://rss.donga.com/total.xml",
+        "official:https://www.donga.com/sitemap/donga-newsmap.xml"
       ],
       "full_body_status": "fetched",
       "body_hash": "474bc250fa2321597b30d2faef0a995294afefde7d0ab2946709949282ebe0df",
@@ -108220,7 +108248,7 @@
       "published_at": "2026-12-28T22:50:19.475000Z",
       "modified_at": "2026-12-28T22:58:47.072000Z",
       "discovered_at": "2026-12-28T23:00:07.823432Z",
-      "last_checked_at": "2026-12-28T23:10:05.314577Z",
+      "last_checked_at": "2026-12-28T23:23:43.794392Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
       ],
@@ -108239,7 +108267,7 @@
       "published_at": "2026-12-28T22:52:00Z",
       "modified_at": "2026-12-28T23:01:00Z",
       "discovered_at": "2026-12-28T23:07:15.869739Z",
-      "last_checked_at": "2026-12-28T23:07:15.869739Z",
+      "last_checked_at": "2026-12-28T23:20:23.108352Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
@@ -108258,7 +108286,7 @@
       "published_at": "2026-12-28T22:52:34.639000Z",
       "modified_at": "2026-12-28T22:52:37.350000Z",
       "discovered_at": "2026-12-28T23:01:52.370621Z",
-      "last_checked_at": "2026-12-28T23:08:02.865833Z",
+      "last_checked_at": "2026-12-28T23:21:27.049033Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/entertainments/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
@@ -108277,15 +108305,15 @@
       "outlet": "hani",
       "reporter": "김미향",
       "published_at": "2026-12-28T22:53:00Z",
-      "modified_at": "2026-12-28T23:03:00Z",
+      "modified_at": "2026-12-28T23:13:00Z",
       "discovered_at": "2026-12-28T22:57:14.785048Z",
-      "last_checked_at": "2026-12-28T23:06:38.615851Z",
+      "last_checked_at": "2026-12-28T23:19:50.332207Z",
       "discovery_route": [
         "official:https://www.hani.co.kr/rss/",
         "official:https://www.hani.co.kr/arti?page=1"
       ],
       "full_body_status": "fetched",
-      "body_hash": "6de24f53e8c4b2a3b8667a60e6e49d831a7fdc0f637e3c106f80bcb6cc030f0a",
+      "body_hash": "1845961d4da970990758cce1650efe89d3d093e2f7f46f1ecd48415b453f5bd8",
       "verification_grade": "A",
       "issue_id": null,
       "primary_source_validation": "pending"
@@ -108299,7 +108327,7 @@
       "published_at": "2026-12-28T22:53:06.312000Z",
       "modified_at": "2026-12-28T22:53:06.595000Z",
       "discovered_at": "2026-12-28T23:10:13.029198Z",
-      "last_checked_at": "2026-12-28T23:10:13.029198Z",
+      "last_checked_at": "2026-12-28T23:23:51.066096Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
       ],
@@ -108318,9 +108346,10 @@
       "published_at": "2026-12-28T22:53:41Z",
       "modified_at": "2026-12-28T22:53:41Z",
       "discovered_at": "2026-12-28T22:57:13.238837Z",
-      "last_checked_at": "2026-12-28T23:07:00.134347Z",
+      "last_checked_at": "2026-12-28T23:19:52.683509Z",
       "discovery_route": [
-        "official:https://rss.donga.com/total.xml"
+        "official:https://rss.donga.com/total.xml",
+        "official:https://www.donga.com/sitemap/donga-newsmap.xml"
       ],
       "full_body_status": "fetched",
       "body_hash": "99b8d43d20192fb5523690e2b8b63d2b04d9b1458567f49c76ec7a19c870dd14",
@@ -108337,11 +108366,12 @@
       "published_at": "2026-12-28T22:54:22.874000Z",
       "modified_at": "2026-12-28T23:02:38.772000Z",
       "discovered_at": "2026-12-28T23:07:24.770786Z",
-      "last_checked_at": "2026-12-28T23:07:24.770786Z",
+      "last_checked_at": "2026-12-28T23:20:51.876445Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
-        "official:https://www.chosun.com/pf/api/v3/content/fetch/story-feed?query=%7B%22includeContentTypes%22%3A%22story%22%2C%22excludeContentTypes%22%3A%22gallery%2C%20video%22%2C%22includeSections%22%3A%22/economy%22%2C%22size%22%3A100%2C%22offset%22%3A0%7D&_website=chosun&filter=%7Bcontent_elements%7Bcanonical_url%2Cfirst_publish_date%2Cdisplay_date%2Clast_updated_date%2Cheadlines%7Bbasic%7D%7D%2Ccount%7D"
+        "official:https://www.chosun.com/pf/api/v3/content/fetch/story-feed?query=%7B%22includeContentTypes%22%3A%22story%22%2C%22excludeContentTypes%22%3A%22gallery%2C%20video%22%2C%22includeSections%22%3A%22/economy%22%2C%22size%22%3A100%2C%22offset%22%3A0%7D&_website=chosun&filter=%7Bcontent_elements%7Bcanonical_url%2Cfirst_publish_date%2Cdisplay_date%2Clast_updated_date%2Cheadlines%7Bbasic%7D%7D%2Ccount%7D",
+        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/economy/?outputType=xml"
       ],
       "full_body_status": "fetched",
       "body_hash": "4c17cc444172be435fa8c0ac9dc50c38739c3a582acd613eb3154d58e77e11a2",
@@ -108358,7 +108388,7 @@
       "published_at": "2026-12-28T22:54:46.685000Z",
       "modified_at": "2026-12-28T22:54:49.605000Z",
       "discovered_at": "2026-12-28T23:01:47.826242Z",
-      "last_checked_at": "2026-12-28T23:07:57.443607Z",
+      "last_checked_at": "2026-12-28T23:21:23.104340Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/entertainments/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
@@ -108379,9 +108409,10 @@
       "published_at": "2026-12-28T22:56:56Z",
       "modified_at": "2026-12-28T22:56:56Z",
       "discovered_at": "2026-12-28T23:06:58.326526Z",
-      "last_checked_at": "2026-12-28T23:06:58.326526Z",
+      "last_checked_at": "2026-12-28T23:19:51.179982Z",
       "discovery_route": [
-        "official:https://rss.donga.com/total.xml"
+        "official:https://rss.donga.com/total.xml",
+        "official:https://www.donga.com/sitemap/donga-newsmap.xml"
       ],
       "full_body_status": "fetched",
       "body_hash": "581d5dda461c9bef7dec947da5a1b73a5fa5934d0d4e51f205c7f8a6501c65fe",
@@ -108398,7 +108429,7 @@
       "published_at": "2026-12-28T22:57:22.610000Z",
       "modified_at": "2026-12-28T22:57:22.951000Z",
       "discovered_at": "2026-12-28T23:09:56.558635Z",
-      "last_checked_at": "2026-12-28T23:09:56.558635Z",
+      "last_checked_at": "2026-12-28T23:23:35.048645Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
       ],
@@ -108417,11 +108448,12 @@
       "published_at": "2026-12-28T22:58:26.880000Z",
       "modified_at": "2026-12-28T22:58:30.675000Z",
       "discovered_at": "2026-12-28T23:07:53.446480Z",
-      "last_checked_at": "2026-12-28T23:07:53.446480Z",
+      "last_checked_at": "2026-12-28T23:21:19.096222Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
-        "official:https://www.chosun.com/pf/api/v3/content/fetch/story-feed?query=%7B%22includeContentTypes%22%3A%22story%22%2C%22excludeContentTypes%22%3A%22gallery%2C%20video%22%2C%22includeSections%22%3A%22/economy%22%2C%22size%22%3A100%2C%22offset%22%3A0%7D&_website=chosun&filter=%7Bcontent_elements%7Bcanonical_url%2Cfirst_publish_date%2Cdisplay_date%2Clast_updated_date%2Cheadlines%7Bbasic%7D%7D%2Ccount%7D"
+        "official:https://www.chosun.com/pf/api/v3/content/fetch/story-feed?query=%7B%22includeContentTypes%22%3A%22story%22%2C%22excludeContentTypes%22%3A%22gallery%2C%20video%22%2C%22includeSections%22%3A%22/economy%22%2C%22size%22%3A100%2C%22offset%22%3A0%7D&_website=chosun&filter=%7Bcontent_elements%7Bcanonical_url%2Cfirst_publish_date%2Cdisplay_date%2Clast_updated_date%2Cheadlines%7Bbasic%7D%7D%2Ccount%7D",
+        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/economy/?outputType=xml"
       ],
       "full_body_status": "fetched",
       "body_hash": "8f6dd4d9f3690b34e2fc0338383125116d55f6e96cf6453a1ea29430066aefa1",
@@ -108438,7 +108470,7 @@
       "published_at": "2026-12-28T22:59:00Z",
       "modified_at": "2026-12-28T23:03:54Z",
       "discovered_at": "2026-12-28T23:06:56.331654Z",
-      "last_checked_at": "2026-12-28T23:06:56.331654Z",
+      "last_checked_at": "2026-12-28T23:19:50.328095Z",
       "discovery_route": [
         "official:https://rss.donga.com/total.xml"
       ],
@@ -108457,7 +108489,7 @@
       "published_at": "2026-12-28T22:59:00Z",
       "modified_at": "2026-12-28T22:59:00Z",
       "discovered_at": "2026-12-28T23:07:13.569487Z",
-      "last_checked_at": "2026-12-28T23:07:13.569487Z",
+      "last_checked_at": "2026-12-28T23:20:21.104884Z",
       "discovery_route": [
         "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
       ],
@@ -108476,7 +108508,7 @@
       "published_at": "2026-12-28T22:59:10.772000Z",
       "modified_at": "2026-12-28T22:59:11.013000Z",
       "discovered_at": "2026-12-28T23:08:29.972871Z",
-      "last_checked_at": "2026-12-28T23:08:29.972871Z",
+      "last_checked_at": "2026-12-28T23:21:55.060026Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
@@ -108496,7 +108528,7 @@
       "published_at": "2026-12-28T22:59:41.555000Z",
       "modified_at": "2026-12-28T22:59:41.814000Z",
       "discovered_at": "2026-12-28T23:08:39.072237Z",
-      "last_checked_at": "2026-12-28T23:08:39.072237Z",
+      "last_checked_at": "2026-12-28T23:21:59.681949Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
@@ -108516,7 +108548,7 @@
       "published_at": "2026-12-28T22:59:49.585000Z",
       "modified_at": "2026-12-28T22:59:49.830000Z",
       "discovered_at": "2026-12-28T23:08:46.073106Z",
-      "last_checked_at": "2026-12-28T23:08:46.073106Z",
+      "last_checked_at": "2026-12-28T23:22:03.051023Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
@@ -108536,7 +108568,7 @@
       "published_at": "2026-12-28T22:59:51.241000Z",
       "modified_at": "2026-12-28T22:59:51.462000Z",
       "discovered_at": "2026-12-28T23:09:52.569580Z",
-      "last_checked_at": "2026-12-28T23:09:52.569580Z",
+      "last_checked_at": "2026-12-28T23:23:31.629221Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
       ],
@@ -108555,7 +108587,7 @@
       "published_at": "2026-12-28T23:00:20.038000Z",
       "modified_at": "2026-12-28T23:00:20.272000Z",
       "discovered_at": "2026-12-28T23:08:26.004078Z",
-      "last_checked_at": "2026-12-28T23:08:26.004078Z",
+      "last_checked_at": "2026-12-28T23:21:51.071556Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
@@ -108575,7 +108607,7 @@
       "published_at": "2026-12-28T23:00:30Z",
       "modified_at": "2026-12-28T23:00:30Z",
       "discovered_at": "2026-12-28T23:06:36.567145Z",
-      "last_checked_at": "2026-12-28T23:06:36.567145Z",
+      "last_checked_at": "2026-12-28T23:19:36.891491Z",
       "discovery_route": [
         "official:https://www.joongang.co.kr/sitemap/latest-articles",
         "official:https://www.joongang.co.kr/sitemap/articles/2026/20261229"
@@ -108595,10 +108627,11 @@
       "published_at": "2026-12-28T23:02:17.147000Z",
       "modified_at": "2026-12-28T23:02:19.730000Z",
       "discovered_at": "2026-12-28T23:07:41.233059Z",
-      "last_checked_at": "2026-12-28T23:07:41.233059Z",
+      "last_checked_at": "2026-12-28T23:21:07.615603Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
-        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
+        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
+        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/entertainments/?outputType=xml"
       ],
       "full_body_status": "fetched",
       "body_hash": "246f37e605503c52cdf95dea6eb6f6f9c516add8060df0638d837c31c30e909f",
@@ -108615,7 +108648,7 @@
       "published_at": "2026-12-28T23:03:11.321000Z",
       "modified_at": "2026-12-28T23:03:11.625000Z",
       "discovered_at": "2026-12-28T23:09:49.488673Z",
-      "last_checked_at": "2026-12-28T23:09:49.488673Z",
+      "last_checked_at": "2026-12-28T23:23:23.044753Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
       ],
@@ -108634,10 +108667,11 @@
       "published_at": "2026-12-28T23:03:27.293000Z",
       "modified_at": "2026-12-28T23:03:30.340000Z",
       "discovered_at": "2026-12-28T23:07:33.046678Z",
-      "last_checked_at": "2026-12-28T23:07:33.046678Z",
+      "last_checked_at": "2026-12-28T23:20:59.682461Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
-        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
+        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
+        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/entertainments/?outputType=xml"
       ],
       "full_body_status": "fetched",
       "body_hash": "81641ef35a50a0528c9a1207bc9a0eddbf071dd59986b310a6bbd16a01ab92fd",
@@ -108654,17 +108688,491 @@
       "published_at": "2026-12-28T23:03:35.476000Z",
       "modified_at": "2026-12-28T23:03:38.097000Z",
       "discovered_at": "2026-12-28T23:07:36.914475Z",
-      "last_checked_at": "2026-12-28T23:07:36.914475Z",
+      "last_checked_at": "2026-12-28T23:21:03.636120Z",
       "discovery_route": [
         "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
         "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
-        "official:https://www.chosun.com/pf/api/v3/content/fetch/story-feed?query=%7B%22includeContentTypes%22%3A%22story%22%2C%22excludeContentTypes%22%3A%22gallery%2C%20video%22%2C%22includeSections%22%3A%22/economy%22%2C%22size%22%3A100%2C%22offset%22%3A0%7D&_website=chosun&filter=%7Bcontent_elements%7Bcanonical_url%2Cfirst_publish_date%2Cdisplay_date%2Clast_updated_date%2Cheadlines%7Bbasic%7D%7D%2Ccount%7D"
+        "official:https://www.chosun.com/pf/api/v3/content/fetch/story-feed?query=%7B%22includeContentTypes%22%3A%22story%22%2C%22excludeContentTypes%22%3A%22gallery%2C%20video%22%2C%22includeSections%22%3A%22/economy%22%2C%22size%22%3A100%2C%22offset%22%3A0%7D&_website=chosun&filter=%7Bcontent_elements%7Bcanonical_url%2Cfirst_publish_date%2Cdisplay_date%2Clast_updated_date%2Cheadlines%7Bbasic%7D%7D%2Ccount%7D",
+        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/economy/?outputType=xml"
       ],
       "full_body_status": "fetched",
       "body_hash": "a9ffda4337cd412f86ccc579338aefb20ad089f44bf7036fc91e80c657f8563f",
       "verification_grade": "A",
       "issue_id": null,
       "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "01eca9363aa6247cbc50ec2cdea2e601f0a4dc829d2a118ee8e9cc53b12e73ce",
+      "canonical_url": "https://www.chosun.com/english/market-money-en/2026/12/29/4KZA6FODFND7HANXWISGXUT7GQ",
+      "title": "National Growth Fund Allocates 34.7 Trillion Won in First Year",
+      "outlet": "chosun",
+      "reporter": "Lee Joon-woo",
+      "published_at": "2026-12-28T23:04:00.450000Z",
+      "modified_at": "2026-12-28T23:04:00.747000Z",
+      "discovered_at": "2026-12-28T23:23:19.600515Z",
+      "last_checked_at": "2026-12-28T23:23:19.600515Z",
+      "discovery_route": [
+        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "3ecb61a2249a45cd9947f959c2aed30f4be3a2b640d2e3c0f29ca5738548340d",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "df9e3a60fe924e4146b6c47a7fab38188dfc30b1598eb2ac393136082c6d59e8",
+      "canonical_url": "https://www.chosun.com/english/kpop-culture-en/2026/12/29/6BYUC2E6VFDQXJQYYQBJCMB4JY",
+      "title": "Comedian Kim Soo-yong Addresses '45 Billion Won Stock Rich' Rumors",
+      "outlet": "chosun",
+      "reporter": "Sports Chosun",
+      "published_at": "2026-12-28T23:04:28.307000Z",
+      "modified_at": "2026-12-28T23:04:28.550000Z",
+      "discovered_at": "2026-12-28T23:23:15.667954Z",
+      "last_checked_at": "2026-12-28T23:23:15.667954Z",
+      "discovery_route": [
+        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "65560556c0c6966d0d2a1ab59dd949b08adaabead60798704adab1538e3be26e",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "f36308bf3eccf030e5f128e88e87a53ff3decc221d18e1a1148f9a62927d876a",
+      "canonical_url": "https://www.chosun.com/english/market-money-en/2026/12/29/HROBDCDNNNGEJKQY7KR5MFF6UE",
+      "title": "IBK Securities Sets 10,000 Won Target for NICE Information & Telecommunication",
+      "outlet": "chosun",
+      "reporter": "Park Ji-young(ChosunBiz)",
+      "published_at": "2026-12-28T23:04:51.522000Z",
+      "modified_at": "2026-12-28T23:04:51.877000Z",
+      "discovered_at": "2026-12-28T23:23:07.622510Z",
+      "last_checked_at": "2026-12-28T23:23:07.622510Z",
+      "discovery_route": [
+        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "d8a277d08f59fd2466f4eab51725f0cf616881b0cf2176d2e8f6b5a55ee73428",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "a05b56f8ba3549d94e73405de1a7ef8f8bcbce3f7a8649b41f147dbdfe67027b",
+      "canonical_url": "https://www.chosun.com/entertainments/broadcast/2026/12/29/MRTDIMBYGMZTQNBXGMYTMOBTHA",
+      "title": "이영지 맞아? 13kg 감량에 눈밑지방재배치 효과 엄청나네…물오른 미모[핫피플]",
+      "outlet": "chosun",
+      "reporter": "OSEN",
+      "published_at": "2026-12-28T23:07:39.641000Z",
+      "modified_at": "2026-12-28T23:07:42.203000Z",
+      "discovered_at": "2026-12-28T23:20:44.306317Z",
+      "last_checked_at": "2026-12-28T23:20:44.306317Z",
+      "discovery_route": [
+        "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
+        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
+        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/entertainments/?outputType=xml"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "7e11d2d2c192191ee4eacbb358e0ad674fcd638e2bf895b5e1d17f0ce6919a0b",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "not_required"
+    },
+    {
+      "candidate_id": "cc387d81634e32cbc015cc4122d35585b182c087e5040893956789023abbc222",
+      "canonical_url": "https://www.chosun.com/economy/stock-finance/2026/12/29/5UW6VOTVFNEAZB2XORUKS7J2JU",
+      "title": "기업들 회사채 발행 33% 줄었다… 신용 낮은 기업일수록 자금 조달 위축",
+      "outlet": "chosun",
+      "reporter": "이준우 기자",
+      "published_at": "2026-12-28T23:08:53.437000Z",
+      "modified_at": "2026-12-28T23:13:36.399000Z",
+      "discovered_at": "2026-12-28T23:20:27.080072Z",
+      "last_checked_at": "2026-12-28T23:20:27.080072Z",
+      "discovery_route": [
+        "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
+        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
+        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/economy/?outputType=xml",
+        "official:https://www.chosun.com/pf/api/v3/content/fetch/story-feed?query=%7B%22includeContentTypes%22%3A%22story%22%2C%22excludeContentTypes%22%3A%22gallery%2C%20video%22%2C%22includeSections%22%3A%22/economy%22%2C%22size%22%3A100%2C%22offset%22%3A0%7D&_website=chosun&filter=%7Bcontent_elements%7Bcanonical_url%2Cfirst_publish_date%2Cdisplay_date%2Clast_updated_date%2Cheadlines%7Bbasic%7D%7D%2Ccount%7D"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "4ee6d99f5a9aeb8d1c9c7c90339f2df7fab9997e5d6d3b90554238b9d0903daf",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "a83f075258a8738f18d54145a7b23b6c8fd9deae77719afd6bcbbaf0a430be86",
+      "canonical_url": "https://www.chosun.com/english/kpop-culture-en/2026/12/29/WLFRSKJ4EVAGPAOT67PW57Z7CA",
+      "title": "Lee Young-ji's Transformed Look After 13kg Weight Loss and Under-Eye Fat Repositioning",
+      "outlet": "chosun",
+      "reporter": "OSEN",
+      "published_at": "2026-12-28T23:08:54.243000Z",
+      "modified_at": "2026-12-28T23:08:54.534000Z",
+      "discovered_at": "2026-12-28T23:22:59.059124Z",
+      "last_checked_at": "2026-12-28T23:22:59.059124Z",
+      "discovery_route": [
+        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "bb7b308f72db5afff564c4edd4c7765a0b863d1495a2786cf6d4922d8266d626",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "not_required"
+    },
+    {
+      "candidate_id": "7884314ad50e3a4254e7c25ad4c8b41076ea1d84133485d645487be7819d8024",
+      "canonical_url": "https://www.ohmynews.com/NWS_Web/Series/series_premium_pg.aspx?CNTN_CD=A0003298190",
+      "title": "[박순찬의 장도리 카툰] 너 죽고 나 살자",
+      "outlet": "ohmynews",
+      "reporter": "박순찬",
+      "published_at": "2026-12-28T23:10:00Z",
+      "modified_at": "2026-12-28T23:10:00Z",
+      "discovered_at": "2026-12-28T23:20:20.960630Z",
+      "last_checked_at": "2026-12-28T23:20:20.960630Z",
+      "discovery_route": [
+        "official:https://www.ohmynews.com/NWS_Web/View/latestnews.aspx"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "7f6f8300daf81959bcfe0483cd5c3d8bf4f09911eb9e30d3f0570fb6893ec3c3",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "not_required"
+    },
+    {
+      "candidate_id": "e4058c3adeaa1b05a0a7c0944354fc46b2749efdb09d014b0314900b133d2506",
+      "canonical_url": "https://www.chosun.com/entertainments/broadcast/2026/12/29/GA2WEMJSGJSTEOLFGZQTOMDCMU",
+      "title": "긱스 루이, 동국대 학생총회에 '밥값 선결제'…택시비까지 [핫피플]",
+      "outlet": "chosun",
+      "reporter": "OSEN",
+      "published_at": "2026-12-28T23:10:45.925000Z",
+      "modified_at": "2026-12-28T23:10:48.940000Z",
+      "discovered_at": "2026-12-28T23:20:39.655409Z",
+      "last_checked_at": "2026-12-28T23:20:39.655409Z",
+      "discovery_route": [
+        "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
+        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
+        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/entertainments/?outputType=xml"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "634ed69082ee4c286c213d0387ab84771634a0d1c579e42e18cf386315e99839",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "6b83c3acd8353791e7a84e14c3b6b7e0d9fcd098e4fe86cc85de5e9a185969e8",
+      "canonical_url": "https://www.chosun.com/english/market-money-en/2026/12/29/RYCVRSJISRG2TASJNGF2G6AITQ",
+      "title": "Corporate Bond Issuance Falls 33% as Lower-Rated Firms Struggle",
+      "outlet": "chosun",
+      "reporter": "Lee Joon-woo",
+      "published_at": "2026-12-28T23:11:13.568000Z",
+      "modified_at": "2026-12-28T23:14:48.383000Z",
+      "discovered_at": "2026-12-28T23:22:47.068977Z",
+      "last_checked_at": "2026-12-28T23:22:47.068977Z",
+      "discovery_route": [
+        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "e37e4df4c13e3dfa3e6a4f792668ba2844bf6667104f4616382c46fe459db12e",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "78330c73f5d2a11c6208a2b0bb8cbe074bade202f1b842871b1c23942253086d",
+      "canonical_url": "https://www.chosun.com/english/kpop-culture-en/2026/12/29/B5V2WZ7L2FHLDPTSN3YAZGLXPA",
+      "title": "Geeks' Louis Preps Student Meal Costs at Dongguk University Assembly",
+      "outlet": "chosun",
+      "reporter": "OSEN",
+      "published_at": "2026-12-28T23:11:44.163000Z",
+      "modified_at": "2026-12-28T23:11:44.563000Z",
+      "discovered_at": "2026-12-28T23:22:55.089575Z",
+      "last_checked_at": "2026-12-28T23:22:55.089575Z",
+      "discovery_route": [
+        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "cffc2139b4ccd18379dafd9577737e6e47f5c0cefc0cd7c26d489e83aa40ca26",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "not_required"
+    },
+    {
+      "candidate_id": "b7fd87aa5a61be49fbe106ad94763656338b36807f2988d47a0c3c2e96eac6dc",
+      "canonical_url": "https://www.chosun.com/sports/football/2026/12/29/GA2DIMJQMIZGGNTDMZRTQMRZGE",
+      "title": "[기고]대도시로 성장하는 젊은 도시, 파주를 위한 당부",
+      "outlet": "chosun",
+      "reporter": "스포츠조선",
+      "published_at": "2026-12-28T23:11:46.186000Z",
+      "modified_at": "2026-12-28T23:11:49.005000Z",
+      "discovered_at": "2026-12-28T23:20:35.132371Z",
+      "last_checked_at": "2026-12-28T23:20:35.132371Z",
+      "discovery_route": [
+        "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
+        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
+        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/sports/?outputType=xml"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "1c4abe79ac7762c408c1ab0caf4f200b1b482692e5a4b02b8f9a9a1d45f8b43e",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "2d8614d61cb1e186bac5a7caab1f4fddfc531389434a50bb5ce0fbbcb40f23b1",
+      "canonical_url": "https://www.chosun.com/sports/baseball/2026/12/29/G5QTKMTBMU2DQNTDG44WINBSME",
+      "title": "‘ERA 7.81’ NC 새 외인의 기막힌 야구 인생…WS 우승 반지 예약, 하지만 빅리그 생존은 불투명",
+      "outlet": "chosun",
+      "reporter": "OSEN",
+      "published_at": "2026-12-28T23:12:10.297000Z",
+      "modified_at": "2026-12-28T23:12:12.915000Z",
+      "discovered_at": "2026-12-28T23:20:31.085183Z",
+      "last_checked_at": "2026-12-28T23:20:31.085183Z",
+      "discovery_route": [
+        "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
+        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
+        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/sports/?outputType=xml"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "6f49ae6133a9e14e7cf479c11951acba229144e8fe352100b7ecb9914983927b",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "44b2590a6b87f76b2ff6b754c00d3f8aa2d7e2e2f4e2fe31d3d29883b217bfec",
+      "canonical_url": "https://www.chosun.com/english/sports-en/2026/12/29/ZSVB5IB2ZJBK7D6TJT5ROUECGY",
+      "title": "Paju Frontier FC Salary Arrears Spark Urgent Call for Resolution",
+      "outlet": "chosun",
+      "reporter": "Sports Chosun",
+      "published_at": "2026-12-28T23:12:36.347000Z",
+      "modified_at": "2026-12-28T23:12:36.617000Z",
+      "discovered_at": "2026-12-28T23:22:51.062635Z",
+      "last_checked_at": "2026-12-28T23:22:51.062635Z",
+      "discovery_route": [
+        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "ed73a622de5b0c815ed45b6be7e325af5fe911d557b25550b72b2cfab4cbfafa",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "not_required"
+    },
+    {
+      "candidate_id": "9953978c88a83429ec5670ae846769d2087ffbe9afcfd7432765b47e523912f6",
+      "canonical_url": "https://www.khan.co.kr/article/202612290813001",
+      "title": "군복 입고 나선 쿠바 대통령···“미국 공격도, 주권 포기도 안 할 것”",
+      "outlet": "khan",
+      "reporter": "백민정",
+      "published_at": "2026-12-28T23:13:00Z",
+      "modified_at": "2026-12-28T23:13:00Z",
+      "discovered_at": "2026-12-28T23:20:19.656628Z",
+      "last_checked_at": "2026-12-28T23:20:19.656628Z",
+      "discovery_route": [
+        "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "6ed6128d1460a48f5aad4235f53959d9403ffeb93f8dc259c0e63988ccf1f151",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "74d6683a40b0ce72e5ce913d647f169713c035f230f9225942c64349f139a894",
+      "canonical_url": "https://www.chosun.com/national/national_general/2026/12/29/GO33MYPCKZB2JHXCSNMFBNK6VM",
+      "title": "경찰, ‘관세사 수석’ 남편 수사... AI 부정행위 의혹",
+      "outlet": "chosun",
+      "reporter": "강혜진 기자",
+      "published_at": "2026-12-28T23:14:38.201000Z",
+      "modified_at": "2026-12-28T23:18:33.935000Z",
+      "discovered_at": "2026-12-28T23:20:20.945128Z",
+      "last_checked_at": "2026-12-28T23:20:20.945128Z",
+      "discovery_route": [
+        "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
+        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
+        "official:https://www.chosun.com/pf/api/v3/content/fetch/story-feed?query=%7B%22includeContentTypes%22%3A%22story%22%2C%22excludeContentTypes%22%3A%22gallery%2C%20video%22%2C%22includeSections%22%3A%22/national%22%2C%22size%22%3A100%2C%22offset%22%3A0%7D&_website=chosun&filter=%7Bcontent_elements%7Bcanonical_url%2Cfirst_publish_date%2Cdisplay_date%2Clast_updated_date%2Cheadlines%7Bbasic%7D%7D%2Ccount%7D"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "6f3c7d332985f166fdda7c540b30372a6ca9d748390c12826fc2caf236310e22",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "5f444c5d6619747b15117896655f6a724683422ce8c778f71db84403f804ad2f",
+      "canonical_url": "https://www.chosun.com/english/sports-en/2026/12/29/3HGHTR6OHBESJP6P65M2LNT6LA",
+      "title": "NC Dinos Sign Jake Woodford After World Series Ring Luck",
+      "outlet": "chosun",
+      "reporter": "OSEN",
+      "published_at": "2026-12-28T23:14:46.269000Z",
+      "modified_at": "2026-12-28T23:14:46.580000Z",
+      "discovered_at": "2026-12-28T23:22:43.048931Z",
+      "last_checked_at": "2026-12-28T23:22:43.048931Z",
+      "discovery_route": [
+        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "3c680080d596b16b02142939f5744b5e87484ae7e9c3b7008dd76a776019b420",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "not_required"
+    },
+    {
+      "candidate_id": "29734f94802ccd08e7a03109ee03b11cb318e8df862373f078456c914d240099",
+      "canonical_url": "https://www.donga.com/news/Society/article/all/20261229/135281014/1",
+      "title": "딸 이름 앞세워 수천만원 사기 친 장윤정 모친…대법원에 상고",
+      "outlet": "donga",
+      "reporter": null,
+      "published_at": "2026-12-28T23:15:12Z",
+      "modified_at": "2026-12-28T23:15:12Z",
+      "discovered_at": "2026-12-28T23:19:37.371217Z",
+      "last_checked_at": "2026-12-28T23:19:37.371217Z",
+      "discovery_route": [
+        "official:https://rss.donga.com/total.xml"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "f48cc4163bf0a02f670f9b32822a9d2994e96a546b5a79ec106cf5d9fcf12630",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "18b7ee23287afd3349569d9e40bf38eec2e194dd8f0e602c737be5e17c415825",
+      "canonical_url": "https://www.chosun.com/entertainments/broadcast/2026/12/29/GBQWGZJTGU4GKZBZGE3DSMBQGM",
+      "title": "클라라, 외동딸인데..아찔 루머 생길 뻔 \"오빠 두 명 있다던데..\"(솔로라서2)",
+      "outlet": "chosun",
+      "reporter": "OSEN",
+      "published_at": "2026-12-28T23:15:46.412000Z",
+      "modified_at": "2026-12-28T23:15:49.057000Z",
+      "discovered_at": "2026-12-28T23:20:23.109659Z",
+      "last_checked_at": "2026-12-28T23:20:23.109659Z",
+      "discovery_route": [
+        "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
+        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml",
+        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/category/entertainments/?outputType=xml"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "9888f75c0cc12217d78a1005ade9f5ef8e50b2ddd141fd6c4b024998ceddf699",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "not_required"
+    },
+    {
+      "candidate_id": "9efcbea9847eacd8b3c19d86531f46f1dc3b97c41a14e046d6ef51fb83844795",
+      "canonical_url": "https://www.hani.co.kr/arti/science/science_general/1294089.html",
+      "title": "출근길 영하권 추위…빙판길 주의해야",
+      "outlet": "hani",
+      "reporter": "최원형",
+      "published_at": "2026-12-28T23:16:00Z",
+      "modified_at": "2026-12-28T23:16:00Z",
+      "discovered_at": "2026-12-28T23:19:38.873085Z",
+      "last_checked_at": "2026-12-28T23:19:38.873085Z",
+      "discovery_route": [
+        "official:https://www.hani.co.kr/rss/",
+        "official:https://www.hani.co.kr/arti?page=1"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "8a222ec21e4a6149e419ed20cb2a0dcf9ceca161104d41da424ee728666b1d8c",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "not_required"
+    },
+    {
+      "candidate_id": "aabeff4556c3f163cce9888874a54bc3c7891c19c477755fd6dcf9107b8841c6",
+      "canonical_url": "https://www.chosun.com/english/national-en/2026/12/29/CSR6MQZHONBIZKO33G3ASV7DOI",
+      "title": "Police Investigate Husband of Top Customs Broker Scorer for AI Cheating",
+      "outlet": "chosun",
+      "reporter": "Kang Hye-jin",
+      "published_at": "2026-12-28T23:16:29.283000Z",
+      "modified_at": "2026-12-28T23:19:39.863000Z",
+      "discovered_at": "2026-12-28T23:22:39.048142Z",
+      "last_checked_at": "2026-12-28T23:22:39.048142Z",
+      "discovery_route": [
+        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "06695c3a6c82afa10926e83701fd99f25e498e9914d4ba4b0b6aad87934c2cd4",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "not_required"
+    },
+    {
+      "candidate_id": "eef62e74b77cbdb9529bf69dd534dee38737c9a48d6ae020ed49d6d9df9911a2",
+      "canonical_url": "https://www.chosun.com/jp/international-jp/2026/12/29/CQAPKWYVWJDP7E4LZJRB4EF6YA",
+      "title": "キューバ大統領「米国を攻撃しない」…自衛権行使の意思再確認",
+      "outlet": "chosun",
+      "reporter": "ミン・ヨンビン 記者(朝鮮Biz)",
+      "published_at": "2026-12-28T23:16:50.653000Z",
+      "modified_at": "2026-12-28T23:16:50.915000Z",
+      "discovered_at": "2026-12-28T23:21:39.603158Z",
+      "last_checked_at": "2026-12-28T23:21:39.603158Z",
+      "discovery_route": [
+        "official:https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
+        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "23efd84323e61cf9f8be1c37545f27a6f1616ff9aa1b74de47eab40f9b03032f",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "not_required"
+    },
+    {
+      "candidate_id": "748ecc4e3a88cd2ff02d258421c6af417b97dd03e6f8aea02708744126d16888",
+      "canonical_url": "https://www.chosun.com/english/kpop-culture-en/2026/12/29/OQ2WALDZP5E5ZCTZ6UR7M5VMYU",
+      "title": "Clara Clarifies Misunderstanding About Having Older Brothers",
+      "outlet": "chosun",
+      "reporter": "OSEN",
+      "published_at": "2026-12-28T23:17:37.633000Z",
+      "modified_at": "2026-12-28T23:17:37.895000Z",
+      "discovered_at": "2026-12-28T23:22:35.740728Z",
+      "last_checked_at": "2026-12-28T23:22:35.740728Z",
+      "discovery_route": [
+        "official:https://www.chosun.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "9e1e10153ff89e2b646f66f112c63a2beace4ca3c1f2134dd5db405e871306f8",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "not_required"
+    },
+    {
+      "candidate_id": "18cce7ccd202e89d0a4627f2f109f6bbed3439063b766783145418f16ef8511a",
+      "canonical_url": "https://www.khan.co.kr/article/202612290818001",
+      "title": "서울 마곡역에 처음 등장한 ‘제설로봇’···스스로 눈 쓸고 제설제 뿌렸다[서울25]",
+      "outlet": "khan",
+      "reporter": "류인하",
+      "published_at": "2026-12-28T23:18:00Z",
+      "modified_at": "2026-12-28T23:18:00Z",
+      "discovered_at": "2026-12-28T23:20:18.217875Z",
+      "last_checked_at": "2026-12-28T23:20:18.217875Z",
+      "discovery_route": [
+        "official:https://www.khan.co.kr/sitemap/latest-articles.xml"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "338205658ba3f61f3388ad1dd149628994bfc42980d491e3b5d6d6a32af75341",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "pending"
+    },
+    {
+      "candidate_id": "2f535ae0c9003e235451ff230f9f5fb1f0d16239e26f3fd684fa1a5536161891",
+      "canonical_url": "https://www.chosun.com/economy/stock-finance/2026/12/29/BQZGAPSZRNHOBIMSETICJRN7AQ",
+      "title": "한은 “국토부에 지방 이전 두 차례 반대 의견 전달”",
+      "outlet": "chosun",
+      "reporter": "이준우 기자",
+      "published_at": "2026-12-28T23:18:07.792000Z",
+      "modified_at": "2026-12-28T23:22:57.400000Z",
+      "discovered_at": "2026-12-28T23:24:27.679252Z",
+      "last_checked_at": "2026-12-28T23:24:27.679252Z",
+      "discovery_route": [
+        "official:https://www.chosun.com/pf/api/v3/content/fetch/story-feed?query=%7B%22includeContentTypes%22%3A%22story%22%2C%22excludeContentTypes%22%3A%22gallery%2C%20video%22%2C%22includeSections%22%3A%22/economy%22%2C%22size%22%3A100%2C%22offset%22%3A0%7D&_website=chosun&filter=%7Bcontent_elements%7Bcanonical_url%2Cfirst_publish_date%2Cdisplay_date%2Clast_updated_date%2Cheadlines%7Bbasic%7D%7D%2Ccount%7D"
+      ],
+      "full_body_status": "fetched",
+      "body_hash": "5d32ea070bf78518a54ab9fa9de06a6fbd0ea1d95bd856c56a6effea9defd3f8",
+      "verification_grade": "A",
+      "issue_id": null,
+      "primary_source_validation": "not_required"
     }
   ],
   "census": [
@@ -108804,21 +109312,21 @@
       },
       {
         "query": "장애인 정책",
-        "title": "<인사> 태안군, 2027년 상반기 정기인사",
-        "original_url": "http://www.breaknews.com/1264752",
-        "naver_url": "http://www.breaknews.com/1264752",
+        "title": "[특별기획 칼럼9탄] 심재국 평창군수, 끊임없는 노력으로 '2027 새로운 평...",
+        "original_url": "https://www.gukjenews.com/news/articleView.html?idxno=3794985",
+        "naver_url": "https://www.gukjenews.com/news/articleView.html?idxno=3794985",
         "published_at": "2026-12-28T14:26:00Z",
-        "description": "(직제개편) △복지증진과 장애인 복지팀장 박대일 △복지증진과 통합돌봄팀장 지양희 △복지증진과 생명존중팀장 김민석 △행복지원과 어르신행복팀장 박혜영 △행복지원과 충효예팀장 김선주 △행복지원과 성평등 정책 팀...",
+        "description": "심재국 군수는 이러한 현실적 간극을 메우기 위해 민선 8기 동안 다져온 기반 위에 2027년 정책 의... 복지·교육·청년·정주여건: 보훈 예우와 돌봄·노인· 장애인 복지 확대는 물론, 청소년 꿈키움 바우처 인상, 수학...",
         "matched_source": null,
         "in_deterministic_collection": null
       },
       {
         "query": "장애인 정책",
-        "title": "충북도, 소상공인육성자금 500억원 확대",
-        "original_url": "https://www.ccdailynews.com/news/articleView.html?idxno=2458820",
-        "naver_url": "https://www.ccdailynews.com/news/articleView.html?idxno=2458820",
+        "title": "<인사> 태안군, 2027년 상반기 정기인사",
+        "original_url": "http://www.breaknews.com/1264752",
+        "naver_url": "http://www.breaknews.com/1264752",
         "published_at": "2026-12-28T14:26:00Z",
-        "description": "소상공인육성자금은 충북도가 대출금리의 일부(연 2%p)를 지원하는 저리 정책 자금이다. 업체당 최대... 대표자가 65세 이상이거나 장애인 인 디지털 취약계층 지원자금을 제외한 회차별 자금은 소진 시까지 접수하며...",
+        "description": "(직제개편) △복지증진과 장애인 복지팀장 박대일 △복지증진과 통합돌봄팀장 지양희 △복지증진과 생명존중팀장 김민석 △행복지원과 어르신행복팀장 박혜영 △행복지원과 충효예팀장 김선주 △행복지원과 성평등 정책 팀...",
         "matched_source": null,
         "in_deterministic_collection": null
       },
@@ -108834,11 +109342,11 @@
       },
       {
         "query": "장애인 정책",
-        "title": "[특별기획 칼럼9탄] 심재국 평창군수, 끊임없는 노력으로 '2027 새로운 평...",
-        "original_url": "https://www.gukjenews.com/news/articleView.html?idxno=3794985",
-        "naver_url": "https://www.gukjenews.com/news/articleView.html?idxno=3794985",
+        "title": "충북도, 소상공인육성자금 500억원 확대",
+        "original_url": "https://www.ccdailynews.com/news/articleView.html?idxno=2458820",
+        "naver_url": "https://www.ccdailynews.com/news/articleView.html?idxno=2458820",
         "published_at": "2026-12-28T14:26:00Z",
-        "description": "심재국 군수는 이러한 현실적 간극을 메우기 위해 민선 8기 동안 다져온 기반 위에 2027년 정책 의... 복지·교육·청년·정주여건: 보훈 예우와 돌봄·노인· 장애인 복지 확대는 물론, 청소년 꿈키움 바우처 인상, 수학...",
+        "description": "소상공인육성자금은 충북도가 대출금리의 일부(연 2%p)를 지원하는 저리 정책 자금이다. 업체당 최대... 대표자가 65세 이상이거나 장애인 인 디지털 취약계층 지원자금을 제외한 회차별 자금은 소진 시까지 접수하며...",
         "matched_source": null,
         "in_deterministic_collection": null
       },
@@ -108984,16 +109492,6 @@
       },
       {
         "query": "장애인 정책",
-        "title": "정읍시, 2027년 1월 정기인사 승진 내정자 발표",
-        "original_url": "http://www.jeonmin.co.kr/news/articleView.html?idxno=453032",
-        "naver_url": "http://www.jeonmin.co.kr/news/articleView.html?idxno=453032",
-        "published_at": "2026-12-28T12:14:00Z",
-        "description": "노인 장애인 과 ▲김태진 문화예술과 ▲조형수 농업 정책 과 ▲박서정 건강증진과 ▲이정은 민원지적과 ▲류철웅 자원순환과 ◇8급 ▲박지은 인재양성과 ▲박은선 민원지적과 ▲유영은 교통과 ▲김상욱 축산과 ▲이정민...",
-        "matched_source": null,
-        "in_deterministic_collection": null
-      },
-      {
-        "query": "장애인 정책",
         "title": "[인사] 충북도",
         "original_url": "http://www.cctimes.kr/news/articleView.html?idxno=944537",
         "naver_url": "http://www.cctimes.kr/news/articleView.html?idxno=944537",
@@ -109004,11 +109502,11 @@
       },
       {
         "query": "장애인 정책",
-        "title": "[인사] 충남 서천군",
-        "original_url": "https://www.greened.kr/news/articleView.html?idxno=358842",
-        "naver_url": "https://www.greened.kr/news/articleView.html?idxno=358842",
-        "published_at": "2026-12-28T12:10:00Z",
-        "description": "통합돌봄과 장애인 복지팀장 임연정 △기본사회국 복지증진과 복지 정책 팀장 최미영 △기본사회국 복지증진과 통합조사관리팀장 임미영 △기본사회국 복지증진과 아동보육팀장 김자운 △기본사회국 복지증진과...",
+        "title": "정읍시, 2027년 1월 정기인사 승진 내정자 발표",
+        "original_url": "http://www.jeonmin.co.kr/news/articleView.html?idxno=453032",
+        "naver_url": "http://www.jeonmin.co.kr/news/articleView.html?idxno=453032",
+        "published_at": "2026-12-28T12:14:00Z",
+        "description": "노인 장애인 과 ▲김태진 문화예술과 ▲조형수 농업 정책 과 ▲박서정 건강증진과 ▲이정은 민원지적과 ▲류철웅 자원순환과 ◇8급 ▲박지은 인재양성과 ▲박은선 민원지적과 ▲유영은 교통과 ▲김상욱 축산과 ▲이정민...",
         "matched_source": null,
         "in_deterministic_collection": null
       },
@@ -109019,6 +109517,16 @@
         "naver_url": "http://www.cctimes.kr/news/articleView.html?idxno=944496",
         "published_at": "2026-12-28T12:10:00Z",
         "description": "청주베데스다의 집은 지적장애 등의 중증 장애인 들에게맞춤형 돌봄과 복지서비스를 제공해는 장애인 ... 충청리더스포럼은 지난 2015년 지역경제∙사회발전의 정책 대안을 제시하고 회원의 자기계발과 정보 교류를 통해...",
+        "matched_source": null,
+        "in_deterministic_collection": null
+      },
+      {
+        "query": "장애인 정책",
+        "title": "[인사] 충남 서천군",
+        "original_url": "https://www.greened.kr/news/articleView.html?idxno=358842",
+        "naver_url": "https://www.greened.kr/news/articleView.html?idxno=358842",
+        "published_at": "2026-12-28T12:10:00Z",
+        "description": "통합돌봄과 장애인 복지팀장 임연정 △기본사회국 복지증진과 복지 정책 팀장 최미영 △기본사회국 복지증진과 통합조사관리팀장 임미영 △기본사회국 복지증진과 아동보육팀장 김자운 △기본사회국 복지증진과...",
         "matched_source": null,
         "in_deterministic_collection": null
       },
@@ -109154,16 +109662,6 @@
       },
       {
         "query": "장애인 정책",
-        "title": "[인사] 은평구",
-        "original_url": "https://www.public25.com/news/articleView.html?idxno=61136",
-        "naver_url": "https://www.public25.com/news/articleView.html?idxno=61136",
-        "published_at": "2026-12-28T10:20:00Z",
-        "description": "복지 정책 과장 직무대리 김지운 △ 어르신복지과장 최해범 △ 장애인 복지과장 직무대리 임현주 △ 주택과장 직무대리 이신령 △ 보건위생과장 김영숙 △ 녹번동장 남순희 △ 불광제1동장 직무대리 이현수 △ 갈현제1동장...",
-        "matched_source": null,
-        "in_deterministic_collection": null
-      },
-      {
-        "query": "장애인 정책",
         "title": "[인사] 충북도",
         "original_url": "https://cc.newdaily.co.kr/site/data/html/2026/12/28/2026122850361.html",
         "naver_url": "https://cc.newdaily.co.kr/site/data/html/2026/12/28/2026122850361.html",
@@ -109179,6 +109677,16 @@
         "naver_url": "https://www.namdonews.com/news/articleView.html?idxno=933380",
         "published_at": "2026-12-28T10:20:00Z",
         "description": "위서정 ▲복지 정책 과장 홍송림 ▲행정지원과장 이세란 ▲세무2과장 송성천 ▲양동장 채봉길 ▲농성1동장... 김수진 ▲ 장애인 희망복지과 장애인 시설팀장 문지연 ▲치평동 맞춤형복지팀장 유성완 ▲상무1동 마을자치팀장...",
+        "matched_source": null,
+        "in_deterministic_collection": null
+      },
+      {
+        "query": "장애인 정책",
+        "title": "[인사] 은평구",
+        "original_url": "https://www.public25.com/news/articleView.html?idxno=61136",
+        "naver_url": "https://www.public25.com/news/articleView.html?idxno=61136",
+        "published_at": "2026-12-28T10:20:00Z",
+        "description": "복지 정책 과장 직무대리 김지운 △ 어르신복지과장 최해범 △ 장애인 복지과장 직무대리 임현주 △ 주택과장 직무대리 이신령 △ 보건위생과장 김영숙 △ 녹번동장 남순희 △ 불광제1동장 직무대리 이현수 △ 갈현제1동장...",
         "matched_source": null,
         "in_deterministic_collection": null
       },
@@ -109214,21 +109722,21 @@
       },
       {
         "query": "장애인 정책",
-        "title": "충북도, 내년 소상공인육성자금 2,500억 원으로 확대…가산금리 1.7%로 인...",
-        "original_url": "http://www.breaknews.com/1264696",
-        "naver_url": "http://www.breaknews.com/1264696",
-        "published_at": "2026-12-28T09:56:00Z",
-        "description": "소상공인육성자금은 도가 대출금리의 일부인 연 2%p를 보전해 주는 저리 정책 ... 대표자가 만 65세 이상이거나 장애인 인 디지털 취약 계층 지원 자금은 회차별 접수...",
-        "matched_source": null,
-        "in_deterministic_collection": null
-      },
-      {
-        "query": "장애인 정책",
         "title": "창원시, 2027년 1월 정기인사 135명 승진 내정… 4·5급 21명",
         "original_url": "https://www.newscj.com/news/articleView.html?idxno=3461345",
         "naver_url": "https://www.newscj.com/news/articleView.html?idxno=3461345",
         "published_at": "2026-12-28T09:56:00Z",
         "description": "디지털 정책 담당관 김영신 ▲복지여성보건국 사회복지과 이종호 ▲복지여성보건국 노인 장애인 과 조일제 ▲자치행정국 자치행정과 김수진 ▲도서관사업소 성산도서관과 김가현 ▲도서관사업소 성산도서관과 이은애...",
+        "matched_source": null,
+        "in_deterministic_collection": null
+      },
+      {
+        "query": "장애인 정책",
+        "title": "충북도, 내년 소상공인육성자금 2,500억 원으로 확대…가산금리 1.7%로 인...",
+        "original_url": "http://www.breaknews.com/1264696",
+        "naver_url": "http://www.breaknews.com/1264696",
+        "published_at": "2026-12-28T09:56:00Z",
+        "description": "소상공인육성자금은 도가 대출금리의 일부인 연 2%p를 보전해 주는 저리 정책 ... 대표자가 만 65세 이상이거나 장애인 인 디지털 취약 계층 지원 자금은 회차별 접수...",
         "matched_source": null,
         "in_deterministic_collection": null
       },
@@ -109474,16 +109982,6 @@
       },
       {
         "query": "장애인 정책",
-        "title": "[인사] 충청북도",
-        "original_url": "https://www.nocutnews.co.kr/news/6628140",
-        "naver_url": "https://n.news.naver.com/mnews/article/079/0004224628?sid=102",
-        "published_at": "2026-12-28T09:04:00Z",
-        "description": "안용옥 △ 장애인 복지과장 백준화 △ 인구 정책 과장 송병무 △ 바이오 정책 과장 강미경 △ 질병관리과장 김홍순 △ 문화예술산업과장 윤정수 △ 관광과장 최연규 △ 수자원관리과장 최상화 △ 균형발전과장 김민회...",
-        "matched_source": null,
-        "in_deterministic_collection": null
-      },
-      {
-        "query": "장애인 정책",
         "title": "[인사] 경남도",
         "original_url": "http://www.gnmaeil.com/news/articleView.html?idxno=601764",
         "naver_url": "http://www.gnmaeil.com/news/articleView.html?idxno=601764",
@@ -109494,51 +109992,11 @@
       },
       {
         "query": "장애인 정책",
-        "title": "[인사] 충북도청",
-        "original_url": "https://www.newscj.com/news/articleView.html?idxno=3461361",
-        "naver_url": "https://www.newscj.com/news/articleView.html?idxno=3461361",
-        "published_at": "2026-12-28T09:02:00Z",
-        "description": "안용옥 ▲ 장애인 복지과장 백준화 ▲바이오 정책 과장 강미경 ▲질병관리과장 김홍순 ▲문화예술산업과장 윤정수 ▲관광과장 최연규 ▲수자원관리과장 최상화 ▲균형발전과장 김민회 ▲충북도립대학교 사무국장 임영택...",
-        "matched_source": null,
-        "in_deterministic_collection": null
-      },
-      {
-        "query": "장애인 정책",
-        "title": "[인사] 은평구",
-        "original_url": "https://www.newspim.com/news/view/20261228001084",
-        "naver_url": "https://www.newspim.com/news/view/20261228001084",
-        "published_at": "2026-12-28T09:02:00Z",
-        "description": "김정남 ▲복지 정책 과장 직무대리 김지운 ▲어르신복지과장 최해범 ▲ 장애인 복지과장 직무대리 임현주 ▲주택과장 직무대리 이신령 ▲보건위생과장 김영숙 ▲녹번동장 남순희 ▲불광제1동장 직무대리 이현수...",
-        "matched_source": null,
-        "in_deterministic_collection": null
-      },
-      {
-        "query": "장애인 정책",
-        "title": "영암군, 새해 '생활요금' 줄줄이 인상…하수도 29.5% 올라",
-        "original_url": "https://www.geconomy.co.kr/news/article.html?no=327203",
-        "naver_url": "https://www.geconomy.co.kr/news/article.html?no=327203",
-        "published_at": "2026-12-28T09:00:00Z",
-        "description": "다만 영암군은 관련 조례에 따라 기초생활수급권자와 장애 정도가 심한 장애인 이 등록된 가구에 상... 농림축산식품부의 농기계 임대료 감면 정책 이 올해 말 종료됨에 따라 내년 1월 1일부터 기종별 임대료가 2,000...",
-        "matched_source": null,
-        "in_deterministic_collection": null
-      },
-      {
-        "query": "장애인 정책",
-        "title": "부산 북구, ‘정신 장애인 , 예술로 이웃이 되다’…문화 정책 최우수상",
-        "original_url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065599673367063",
-        "naver_url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065599673367063",
-        "published_at": "2026-12-28T08:58:00Z",
-        "description": "부산 북구(구청장 정명희)가 문화예술을 매개로 정신 장애인 과 지역 주민의 교류를 이끌어낸 마을공동체 조성 사업으로 전국 문화 정책 경진대회에서 최우수상을 받았다. 구는 지난 18일 최종 심사 결과가 발표된 ‘2026 전국...",
-        "matched_source": null,
-        "in_deterministic_collection": null
-      },
-      {
-        "query": "장애인 정책",
-        "title": "주택금융공사, 2027년 1월 보금자리론 금리 동결…최저 연 4.00%",
-        "original_url": "https://www.gokorea.kr/news/articleView.html?idxno=890796",
-        "naver_url": "https://www.gokorea.kr/news/articleView.html?idxno=890796",
-        "published_at": "2026-12-28T08:58:00Z",
-        "description": "저소득청년, 신혼가구, 사회적배려층( 장애인 ·한부모 가정 등) 및 전세사기피해자 등이 추가 우대금리... 공사는 별도의 엠바고 없이 28일 배포 즉시 발표했으며, 정책 금융처가 이번 금리 공시를 맡았다. 공사는 이번...",
+        "title": "[인사] 충청북도",
+        "original_url": "https://www.nocutnews.co.kr/news/6628140",
+        "naver_url": "https://n.news.naver.com/mnews/article/079/0004224628?sid=102",
+        "published_at": "2026-12-28T09:04:00Z",
+        "description": "안용옥 △ 장애인 복지과장 백준화 △ 인구 정책 과장 송병무 △ 바이오 정책 과장 강미경 △ 질병관리과장 김홍순 △ 문화예술산업과장 윤정수 △ 관광과장 최연규 △ 수자원관리과장 최상화 △ 균형발전과장 김민회...",
         "matched_source": null,
         "in_deterministic_collection": null
       },
@@ -110802,15 +111260,15 @@
     ]
   },
   "final_state": {
-    "status": "failed",
-    "checked_at": "2026-12-28T23:11:31.390081Z",
+    "status": "complete",
+    "checked_at": "2026-12-28T23:24:31.670905Z",
     "checks": [
       {
         "issue_title": "색동원 폐쇄 앞두고 피해자 활동지원 공백…공대위, 시설 전원 철회 요구",
-        "status": "failed",
+        "status": "complete",
         "progressive": true,
         "changed_after_draft": false,
-        "reason": "선정 기사 출처의 발행 직전 공식 재수집 실패: theindigo",
+        "reason": "초안·감사 뒤 공식 출처 재수집에서 더 새로운 최종상태 보도를 찾지 못함",
         "evidence_urls": []
       },
       {
@@ -110823,18 +111281,18 @@
       },
       {
         "issue_title": "장흥 세 남매 화재 참사에 부모연대, 장애인 가정 안전 실태조사 촉구",
-        "status": "failed",
+        "status": "complete",
         "progressive": true,
         "changed_after_draft": false,
-        "reason": "선정 기사 출처의 발행 직전 공식 재수집 실패: theindigo",
+        "reason": "초안·감사 뒤 공식 출처 재수집에서 더 새로운 최종상태 보도를 찾지 못함",
         "evidence_urls": []
       },
       {
         "issue_title": "장애인단체, 권리보장법 하위법령에 당사자 참여·국가 책임 명시 요구",
-        "status": "failed",
+        "status": "complete",
         "progressive": true,
         "changed_after_draft": false,
-        "reason": "선정 기사 출처의 발행 직전 공식 재수집 실패: theindigo",
+        "reason": "초안·감사 뒤 공식 출처 재수집에서 더 새로운 최종상태 보도를 찾지 못함",
         "evidence_urls": []
       },
       {

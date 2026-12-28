@@ -1,32 +1,11 @@
 {
   "schema_version": 1,
   "report_date": "2026-12-29",
-  "checked_at": "2026-12-28T23:14:03.422990Z",
-  "allowed": false,
-  "fatal_errors": [
-    "final-state revalidation이 COMPLETE가 아님"
-  ],
+  "checked_at": "2026-12-28T23:27:08.760609Z",
+  "allowed": true,
+  "fatal_errors": [],
   "degraded_warnings": [],
   "validator_fatal_errors": 0,
   "unclassified_failures": 0,
-  "reporting_items": [
-    {
-      "cause": "색동원 폐쇄 앞두고 피해자 활동지원 공백…공대위, 시설 전원 철회 요구: 선정 기사 출처의 발행 직전 공식 재수집 실패: theindigo",
-      "fallback": "초안의 현재상태 서술을 발행하지 않고 확인된 원문만 보존",
-      "result": "failed",
-      "next_action": "선정 출처를 공식 경로로 재수집하고 final-state를 다시 판정"
-    },
-    {
-      "cause": "장흥 세 남매 화재 참사에 부모연대, 장애인 가정 안전 실태조사 촉구: 선정 기사 출처의 발행 직전 공식 재수집 실패: theindigo",
-      "fallback": "초안의 현재상태 서술을 발행하지 않고 확인된 원문만 보존",
-      "result": "failed",
-      "next_action": "선정 출처를 공식 경로로 재수집하고 final-state를 다시 판정"
-    },
-    {
-      "cause": "장애인단체, 권리보장법 하위법령에 당사자 참여·국가 책임 명시 요구: 선정 기사 출처의 발행 직전 공식 재수집 실패: theindigo",
-      "fallback": "초안의 현재상태 서술을 발행하지 않고 확인된 원문만 보존",
-      "result": "failed",
-      "next_action": "선정 출처를 공식 경로로 재수집하고 final-state를 다시 판정"
-    }
-  ]
+  "reporting_items": []
 }
