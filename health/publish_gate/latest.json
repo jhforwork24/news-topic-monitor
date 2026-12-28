@@ -1,11 +1,26 @@
 {
   "schema_version": 1,
-  "report_date": "2026-12-26",
-  "checked_at": "2026-12-25T22:56:44.677897Z",
-  "allowed": true,
-  "fatal_errors": [],
+  "report_date": "2026-12-29",
+  "checked_at": "2026-12-28T23:04:39.317507Z",
+  "allowed": false,
+  "fatal_errors": [
+    "final-state revalidation이 COMPLETE가 아님"
+  ],
   "degraded_warnings": [],
   "validator_fatal_errors": 0,
   "unclassified_failures": 0,
-  "reporting_items": []
+  "reporting_items": [
+    {
+      "cause": "남원·순창·장수, 장애인 의무고용률 미달…혁신당 “실질 대책 필요”: 선정 기사 출처의 발행 직전 공식 재수집 실패: pressian",
+      "fallback": "초안의 현재상태 서술을 발행하지 않고 확인된 원문만 보존",
+      "result": "failed",
+      "next_action": "선정 출처를 공식 경로로 재수집하고 final-state를 다시 판정"
+    },
+    {
+      "cause": "삼성전자 연구원 자살 산재 불승인…유족·대책위 “삼성 주장 베껴”: 선정 기사 출처의 발행 직전 공식 재수집 실패: pressian",
+      "fallback": "초안의 현재상태 서술을 발행하지 않고 확인된 원문만 보존",
+      "result": "failed",
+      "next_action": "선정 출처를 공식 경로로 재수집하고 final-state를 다시 판정"
+    }
+  ]
 }
