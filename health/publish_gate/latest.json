@@ -1,11 +1,20 @@
 {
   "schema_version": 1,
-  "report_date": "2026-12-29",
-  "checked_at": "2026-12-28T23:27:08.760609Z",
+  "report_date": "2026-12-30",
+  "checked_at": "2026-12-29T23:31:04.204176Z",
   "allowed": true,
   "fatal_errors": [],
-  "degraded_warnings": [],
+  "degraded_warnings": [
+    "joongang: 대기열 생성 때 응답 시간초과로 빠진 출처의 관련 기사 7건이 편집·감사를 거치지 않음 (조선사 급식업체도 “원청 나와”…대화 대신 원성만 커진 1년 / 한국공항공사·세이브더칠드런, 야간돌봄교실 ‘포티야(夜)놀자’ 3기 마무리 / 장애 예술인 공연·강의…한빛예술단, 장애인 인식개선 앞장 외 4건)"
+  ],
   "validator_fatal_errors": 0,
   "unclassified_failures": 0,
-  "reporting_items": []
+  "reporting_items": [
+    {
+      "cause": "joongang: 대기열 생성 때 응답 시간초과로 빠진 출처의 관련 기사 7건이 편집·감사를 거치지 않음 (조선사 급식업체도 “원청 나와”…대화 대신 원성만 커진 1년 / 한국공항공사·세이브더칠드런, 야간돌봄교실 ‘포티야(夜)놀자’ 3기 마무리 / 장애 예술인 공연·강의…한빛예술단, 장애인 인식개선 앞장 외 4건)",
+      "fallback": "발행은 진행하되 해당 기사를 보고사항에 남김",
+      "result": "warning",
+      "next_action": "기사 원문을 확인해 필요하면 사후 보완하고 브리핑 정정 이력에 기록"
+    }
+  ]
 }

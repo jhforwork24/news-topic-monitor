@@ -2,116 +2,112 @@
   "version": 1,
   "sources": {
     "chosun": {
-      "last_run_at": "2026-12-29T22:40:47.892508Z",
+      "last_run_at": "2026-12-29T23:28:26.660775Z",
       "success": true,
-      "discovered": 1699,
+      "discovered": 1014,
       "errors": [],
-      "last_success_at": "2026-12-29T22:40:47.892508Z",
+      "last_success_at": "2026-12-29T23:28:26.660775Z",
       "discovery_status": "complete",
-      "last_complete_at": "2026-12-29T22:40:47.892508Z"
+      "last_complete_at": "2026-12-29T23:28:26.660775Z"
     },
     "joongang": {
-      "last_run_at": "2026-12-29T23:13:53.310288Z",
-      "success": false,
-      "discovered": 0,
-      "errors": [
-        "all discovery paths failed: https://www.joongang.co.kr/sitemap/latest-articles: GET failed after retries: https://www.joongang.co.kr/sitemap/latest-articles: timed out; https://www.joongang.co.kr/sitemap/articles/2026/20261228: GET failed after retries: https://www.joongang.co.kr/sitemap/articles/2026/20261228: timed out; https://www.joongang.co.kr/sitemap/articles/2026/20261229: GET failed after retries: https://www.joongang.co.kr/sitemap/articles/2026/20261229: timed out; https://www.joongang."
-      ],
-      "last_success_at": "2026-12-29T17:18:16.597227Z",
-      "discovery_status": "unavailable",
-      "last_complete_at": "2026-12-29T17:18:16.597227Z"
+      "last_run_at": "2026-12-29T23:30:54.111220Z",
+      "success": true,
+      "discovered": 787,
+      "errors": [],
+      "last_success_at": "2026-12-29T23:30:54.111220Z",
+      "discovery_status": "complete",
+      "last_complete_at": "2026-12-29T23:30:54.111220Z"
     },
     "donga": {
-      "last_run_at": "2026-12-29T22:39:58.835517Z",
+      "last_run_at": "2026-12-29T23:24:06.071578Z",
       "success": true,
-      "discovered": 577,
+      "discovered": 580,
       "errors": [],
-      "last_success_at": "2026-12-29T22:39:58.835517Z",
+      "last_success_at": "2026-12-29T23:24:06.071578Z",
       "discovery_status": "complete",
-      "last_complete_at": "2026-12-29T22:39:58.835517Z"
+      "last_complete_at": "2026-12-29T23:24:06.071578Z"
     },
     "hani": {
-      "last_run_at": "2026-12-29T22:40:04.790926Z",
+      "last_run_at": "2026-12-29T23:24:13.984080Z",
       "success": true,
-      "discovered": 390,
+      "discovered": 30,
       "errors": [],
-      "last_success_at": "2026-12-29T22:40:04.790926Z",
+      "last_success_at": "2026-12-29T23:24:13.984080Z",
       "discovery_status": "complete",
-      "last_complete_at": "2026-12-29T22:40:04.790926Z"
+      "last_complete_at": "2026-12-29T23:24:13.984080Z"
     },
     "khan": {
-      "last_run_at": "2026-12-29T22:40:54.967593Z",
+      "last_run_at": "2026-12-29T23:24:24.288984Z",
       "success": true,
-      "discovered": 256,
+      "discovered": 260,
       "errors": [],
-      "last_success_at": "2026-12-29T22:40:54.967593Z",
+      "last_success_at": "2026-12-29T23:24:24.288984Z",
       "discovery_status": "complete",
-      "last_complete_at": "2026-12-29T22:40:54.967593Z"
+      "last_complete_at": "2026-12-29T23:24:24.288984Z"
     },
     "ohmynews": {
-      "last_run_at": "2026-12-29T22:41:07.713210Z",
+      "last_run_at": "2026-12-29T23:24:22.435201Z",
       "success": true,
-      "discovered": 231,
+      "discovered": 232,
       "errors": [],
-      "last_success_at": "2026-12-29T22:41:07.713210Z",
+      "last_success_at": "2026-12-29T23:24:22.435201Z",
       "discovery_status": "complete",
-      "last_complete_at": "2026-12-29T22:41:07.713210Z"
+      "last_complete_at": "2026-12-29T23:24:22.435201Z"
     },
     "pressian": {
-      "last_run_at": "2026-12-29T22:41:47.488426Z",
+      "last_run_at": "2026-12-29T23:25:02.415908Z",
       "success": true,
-      "discovered": 480,
+      "discovered": 483,
       "errors": [],
-      "last_success_at": "2026-12-29T22:41:47.488426Z",
+      "last_success_at": "2026-12-29T23:25:02.415908Z",
       "discovery_status": "complete",
-      "last_complete_at": "2026-12-29T22:41:47.488426Z"
+      "last_complete_at": "2026-12-29T23:25:02.415908Z"
     },
     "newscham": {
-      "last_run_at": "2026-12-29T22:41:43.796769Z",
+      "last_run_at": "2026-12-29T23:24:29.331055Z",
       "success": true,
-      "discovered": 37,
+      "discovered": 29,
       "errors": [],
       "discovery_status": "complete",
-      "last_success_at": "2026-12-29T22:41:43.796769Z",
-      "last_complete_at": "2026-12-29T22:41:43.796769Z"
+      "last_success_at": "2026-12-29T23:24:29.331055Z",
+      "last_complete_at": "2026-12-29T23:24:29.331055Z"
     },
     "labortoday": {
-      "last_run_at": "2026-12-29T22:41:59.535048Z",
+      "last_run_at": "2026-12-29T23:25:15.111521Z",
       "success": true,
       "discovered": 100,
       "errors": [],
-      "last_success_at": "2026-12-29T22:41:59.535048Z",
+      "last_success_at": "2026-12-29T23:25:15.111521Z",
       "discovery_status": "complete",
-      "last_complete_at": "2026-12-29T22:41:59.535048Z"
+      "last_complete_at": "2026-12-29T23:25:15.111521Z"
     },
     "beminor": {
-      "last_run_at": "2026-12-29T22:42:04.431027Z",
+      "last_run_at": "2026-12-29T23:24:34.416667Z",
       "success": true,
       "discovered": 100,
       "errors": [],
-      "last_success_at": "2026-12-29T22:42:04.431027Z",
+      "last_success_at": "2026-12-29T23:24:34.416667Z",
       "discovery_status": "complete",
-      "last_complete_at": "2026-12-29T22:42:04.431027Z"
+      "last_complete_at": "2026-12-29T23:24:34.416667Z"
     },
     "ablenews": {
-      "last_run_at": "2026-12-29T22:42:51.783836Z",
+      "last_run_at": "2026-12-29T23:24:38.879392Z",
       "success": true,
       "discovered": 100,
       "errors": [],
-      "last_success_at": "2026-12-29T22:42:51.783836Z",
+      "last_success_at": "2026-12-29T23:24:38.879392Z",
       "discovery_status": "complete",
-      "last_complete_at": "2026-12-29T22:42:51.783836Z"
+      "last_complete_at": "2026-12-29T23:24:38.879392Z"
     },
     "theindigo": {
-      "last_run_at": "2026-12-29T22:42:01.694773Z",
-      "success": false,
-      "discovered": 0,
-      "errors": [
-        "all discovery paths failed: https://theindigo.co.kr/wp-json/wp/v2/posts?per_page=100&after=2026-12-27T20%3A00%3A00Z&before=2026-12-29T20%3A00%3A00Z&orderby=date&order=desc&_fields=id%2Cdate_gmt%2Cmodified_gmt%2Clink%2Ctitle%2Cexcerpt%2Ccategories: GET failed: https://theindigo.co.kr/wp-json/wp/v2/posts?per_page=100&after=2026-12-27T20%3A00%3A00Z&before=2026-12-29T20%3A00%3A00Z&orderby=date&order=desc&_fields=id%2Cdate_gmt%2Cmodified_gmt%2Clink%2Ctitle%2Cexcerpt%2Ccategories: HTTP 415"
-      ],
-      "last_success_at": "2026-12-29T17:18:48.222068Z",
-      "discovery_status": "unavailable",
-      "last_complete_at": "2026-12-29T17:18:48.222068Z"
+      "last_run_at": "2026-12-29T23:30:33.378949Z",
+      "success": true,
+      "discovered": 8,
+      "errors": [],
+      "last_success_at": "2026-12-29T23:30:33.378949Z",
+      "discovery_status": "complete",
+      "last_complete_at": "2026-12-29T23:30:33.378949Z"
     },
     "kbs": {
       "last_run_at": "2026-08-22T11:40:50.052534Z",
@@ -146,13 +142,13 @@
       "discovery_status": "complete"
     },
     "mediaus": {
-      "last_run_at": "2026-12-29T22:42:22.872743Z",
+      "last_run_at": "2026-12-29T23:24:31.677571Z",
       "success": true,
       "discovery_status": "complete",
       "discovered": 100,
       "errors": [],
-      "last_success_at": "2026-12-29T22:42:22.872743Z",
-      "last_complete_at": "2026-12-29T22:42:22.872743Z"
+      "last_success_at": "2026-12-29T23:24:31.677571Z",
+      "last_complete_at": "2026-12-29T23:24:31.677571Z"
     },
     "sisain": {
       "last_run_at": "2026-12-29T22:41:08.088065Z",
