@@ -74,7 +74,7 @@
     },
     "https://www.sisain.co.kr": {
       "robots_url": "https://www.sisain.co.kr/robots.txt",
-      "fetched_at": "2026-12-29T22:40:49.084789+00:00",
+      "fetched_at": "2026-12-29T23:42:16.722603+00:00",
       "text": "# robots.txt generated at http://www.adop.cc\r\n\r\nUser-agent: Mediapartners-Google\r\nDisallow: \r\n\r\nUser-agent: Daumoa-image\r\nDisallow: \r\n\r\nUser-agent: *\r\nDisallow: /admin/\r\nDisallow: /bbs/\r\nDisallow: /subscribe/\r\nDisallow: /*?*mod=bbs\r\nDisallow: /*?*mod=subscribe\r\n\r\nUser-agent: Googlebot\r\nDisallow: /bbs/\r\nDisallow: /subscribe/\r\nDisallow: /*?*mod=bbs\r\nDisallow: /*?*mod=subscribe\r\n\r\nUser-agent: Googlebot-News\r\nDisallow: /bbs/\r\nDisallow: /subscribe/\r\nDisallow: /*?*mod=bbs\r\nDisallow: /*?*mod=subscribe\r\n\r\nsitemap: https://www.sisain.co.kr/sitemap.xml"
     }
   }
