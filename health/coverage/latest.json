@@ -4,7 +4,7 @@
     "chosun": {
       "schema_version": 1,
       "scope": "chosun",
-      "generated_at": "2026-12-29T04:02:26.778719Z",
+      "generated_at": "2026-12-30T02:17:22.975021Z",
       "check_hours": 48.0,
       "targets": {
         "specialist": 1.0,
@@ -16,21 +16,26 @@
         "chosun": {
           "status": "pass",
           "target": 0.99,
-          "rate": 0.9986,
-          "listed": 695,
-          "captured": 694,
+          "rate": 0.9974,
+          "listed": 770,
+          "captured": 768,
           "undated": 0,
-          "judged_from": "2026-12-27T04:02:26.778719Z",
-          "judged_until": "2026-12-29T01:02:26.778719Z",
-          "paths_attempted": 23,
-          "paths_succeeded": 23,
+          "judged_from": "2026-12-28T02:17:22.975021Z",
+          "judged_until": "2026-12-29T23:17:22.975021Z",
+          "paths_attempted": 25,
+          "paths_succeeded": 25,
           "errors": [],
-          "missing_total": 1,
+          "missing_total": 2,
           "missing": [
             {
-              "url": "https://www.chosun.com/jp-entame/entame-topics/2026/12/29/X4Q4PWZDBNA75F2OCL26UTJBMU",
-              "title": "G-DRAGON サンタに変身…スタッフ全員に高級イヤホン「宣伝じゃないですよ」",
-              "published_at": "2026-12-28T23:34:00Z"
+              "url": "https://www.chosun.com/jp-entame/entame-topics/2026/12/29/R54SVPY5HRF37KX4FM2USS2UNY",
+              "title": "訃報：「死亡説」流れていた台湾の女優・林玉書さん 33歳…自宅で遺体発見",
+              "published_at": "2026-12-29T03:00:00Z"
+            },
+            {
+              "url": "https://www.chosun.com/jp-entame/entame-topics/2026/12/29/WCMMQ2HLBNE4JDPKB4TRIGR3LE",
+              "title": "「アカデミー賞女優」ユン・ヨジョン G-DRAGON、ソン・ガンホ、リュ・ジュンヨルらと同じ事務所に…ギャラクシーと専属契約",
+              "published_at": "2026-12-29T00:53:00Z"
             }
           ],
           "notes": []
