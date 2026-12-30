@@ -29,22 +29,22 @@
       "last_complete_at": "2026-12-30T22:38:20.978269Z"
     },
     "hani": {
-      "last_run_at": "2026-12-30T22:39:13.046684Z",
+      "last_run_at": "2026-12-30T22:52:11.393957Z",
       "success": true,
-      "discovered": 375,
+      "discovered": 30,
       "errors": [],
-      "last_success_at": "2026-12-30T22:39:13.046684Z",
+      "last_success_at": "2026-12-30T22:52:11.393957Z",
       "discovery_status": "complete",
-      "last_complete_at": "2026-12-30T22:39:13.046684Z"
+      "last_complete_at": "2026-12-30T22:52:11.393957Z"
     },
     "khan": {
-      "last_run_at": "2026-12-30T22:39:22.503121Z",
+      "last_run_at": "2026-12-30T22:52:14.234798Z",
       "success": true,
-      "discovered": 249,
+      "discovered": 251,
       "errors": [],
-      "last_success_at": "2026-12-30T22:39:22.503121Z",
+      "last_success_at": "2026-12-30T22:52:14.234798Z",
       "discovery_status": "complete",
-      "last_complete_at": "2026-12-30T22:39:22.503121Z"
+      "last_complete_at": "2026-12-30T22:52:14.234798Z"
     },
     "ohmynews": {
       "last_run_at": "2026-12-30T22:39:19.913266Z",
@@ -65,48 +65,50 @@
       "last_complete_at": "2026-12-30T22:40:13.646807Z"
     },
     "newscham": {
-      "last_run_at": "2026-12-30T22:39:43.331393Z",
+      "last_run_at": "2026-12-30T22:51:54.538404Z",
       "success": true,
-      "discovered": 36,
+      "discovered": 28,
       "errors": [],
       "discovery_status": "complete",
-      "last_success_at": "2026-12-30T22:39:43.331393Z",
-      "last_complete_at": "2026-12-30T22:39:43.331393Z"
+      "last_success_at": "2026-12-30T22:51:54.538404Z",
+      "last_complete_at": "2026-12-30T22:51:54.538404Z"
     },
     "labortoday": {
-      "last_run_at": "2026-12-30T22:40:30.383210Z",
+      "last_run_at": "2026-12-30T22:52:40.663303Z",
       "success": true,
       "discovered": 100,
       "errors": [],
-      "last_success_at": "2026-12-30T22:40:30.383210Z",
+      "last_success_at": "2026-12-30T22:52:40.663303Z",
       "discovery_status": "complete",
-      "last_complete_at": "2026-12-30T22:40:30.383210Z"
+      "last_complete_at": "2026-12-30T22:52:40.663303Z"
     },
     "beminor": {
-      "last_run_at": "2026-12-30T22:40:35.001943Z",
+      "last_run_at": "2026-12-30T22:51:57.117419Z",
       "success": true,
       "discovered": 100,
       "errors": [],
-      "last_success_at": "2026-12-30T22:40:35.001943Z",
+      "last_success_at": "2026-12-30T22:51:57.117419Z",
       "discovery_status": "complete",
-      "last_complete_at": "2026-12-30T22:40:35.001943Z"
+      "last_complete_at": "2026-12-30T22:51:57.117419Z"
     },
     "ablenews": {
-      "last_run_at": "2026-12-30T22:41:36.325726Z",
+      "last_run_at": "2026-12-30T22:52:01.513550Z",
       "success": true,
       "discovered": 100,
       "errors": [],
-      "last_success_at": "2026-12-30T22:41:36.325726Z",
+      "last_success_at": "2026-12-30T22:52:01.513550Z",
       "discovery_status": "complete",
-      "last_complete_at": "2026-12-30T22:41:36.325726Z"
+      "last_complete_at": "2026-12-30T22:52:01.513550Z"
     },
     "theindigo": {
-      "last_run_at": "2026-12-30T22:40:44.665681Z",
-      "success": true,
-      "discovered": 6,
-      "errors": [],
+      "last_run_at": "2026-12-30T22:52:03.672419Z",
+      "success": false,
+      "discovered": 0,
+      "errors": [
+        "all discovery paths failed: https://theindigo.co.kr/wp-json/wp/v2/posts?per_page=100&after=2026-12-30T20%3A00%3A00Z&before=2026-12-30T22%3A51%3A38Z&orderby=date&order=desc&_fields=id%2Cdate_gmt%2Cmodified_gmt%2Clink%2Ctitle%2Cexcerpt%2Ccategories: GET failed: https://theindigo.co.kr/wp-json/wp/v2/posts?per_page=100&after=2026-12-30T20%3A00%3A00Z&before=2026-12-30T22%3A51%3A38Z&orderby=date&order=desc&_fields=id%2Cdate_gmt%2Cmodified_gmt%2Clink%2Ctitle%2Cexcerpt%2Ccategories: HTTP 415"
+      ],
       "last_success_at": "2026-12-30T22:40:44.665681Z",
-      "discovery_status": "complete",
+      "discovery_status": "unavailable",
       "last_complete_at": "2026-12-30T22:40:44.665681Z"
     },
     "kbs": {

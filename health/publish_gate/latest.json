@@ -1,20 +1,32 @@
 {
   "schema_version": 1,
-  "report_date": "2026-12-30",
-  "checked_at": "2026-12-29T23:31:04.204176Z",
-  "allowed": true,
-  "fatal_errors": [],
-  "degraded_warnings": [
-    "joongang: 대기열 생성 때 응답 시간초과로 빠진 출처의 관련 기사 7건이 편집·감사를 거치지 않음 (조선사 급식업체도 “원청 나와”…대화 대신 원성만 커진 1년 / 한국공항공사·세이브더칠드런, 야간돌봄교실 ‘포티야(夜)놀자’ 3기 마무리 / 장애 예술인 공연·강의…한빛예술단, 장애인 인식개선 앞장 외 4건)"
+  "report_date": "2026-12-31",
+  "checked_at": "2026-12-30T22:54:48.955031Z",
+  "allowed": false,
+  "fatal_errors": [
+    "final-state revalidation이 COMPLETE가 아님"
   ],
+  "degraded_warnings": [],
   "validator_fatal_errors": 0,
   "unclassified_failures": 0,
   "reporting_items": [
     {
-      "cause": "joongang: 대기열 생성 때 응답 시간초과로 빠진 출처의 관련 기사 7건이 편집·감사를 거치지 않음 (조선사 급식업체도 “원청 나와”…대화 대신 원성만 커진 1년 / 한국공항공사·세이브더칠드런, 야간돌봄교실 ‘포티야(夜)놀자’ 3기 마무리 / 장애 예술인 공연·강의…한빛예술단, 장애인 인식개선 앞장 외 4건)",
-      "fallback": "발행은 진행하되 해당 기사를 보고사항에 남김",
-      "result": "warning",
-      "next_action": "기사 원문을 확인해 필요하면 사후 보완하고 브리핑 정정 이력에 기록"
+      "cause": "장흥 세 남매 화재 참사에 상법 732조 폐지·장애인 재난안전 개편 요구: 선정 기사 출처의 발행 직전 공식 재수집 실패: theindigo",
+      "fallback": "초안의 현재상태 서술을 발행하지 않고 확인된 원문만 보존",
+      "result": "failed",
+      "next_action": "선정 출처를 공식 경로로 재수집하고 final-state를 다시 판정"
+    },
+    {
+      "cause": "장애인 차별소송에 패소비용 청구…장추련, 법무장관에 제도개선 촉구: 선정 기사 출처의 발행 직전 공식 재수집 실패: theindigo",
+      "fallback": "초안의 현재상태 서술을 발행하지 않고 확인된 원문만 보존",
+      "result": "failed",
+      "next_action": "선정 출처를 공식 경로로 재수집하고 final-state를 다시 판정"
+    },
+    {
+      "cause": "심리사회적 장애인 동료지원인 첫 전국대회…안정적 고용·법제화 요구: 선정 기사 출처의 발행 직전 공식 재수집 실패: theindigo",
+      "fallback": "초안의 현재상태 서술을 발행하지 않고 확인된 원문만 보존",
+      "result": "failed",
+      "next_action": "선정 출처를 공식 경로로 재수집하고 final-state를 다시 판정"
     }
   ]
 }

@@ -1,24 +1,23 @@
 {
   "prompt_version": 1,
-  "report_date": "2026-12-30",
-  "status": "completed",
+  "report_date": "2026-12-31",
+  "status": "blocked_by_publish_gate",
   "model": "connected_claude_editor",
   "auditor_model": "connected_claude_independent_auditor",
   "candidate_count": 180,
   "included_after_first_pass": 0,
-  "published_issue_count": 11,
+  "published_issue_count": 14,
   "validator_fatal_errors": 0,
   "phase_durations_seconds": {
-    "api_preflight": 1.529,
+    "api_preflight": 1.116,
     "assurance": 0.002,
-    "bridge_import_validation": 5.643,
-    "census_retry": 16.765,
-    "final_state_recrawl": 300.305,
-    "gap_reverse_search": 92.145,
-    "late_recovered_sources": 30.567,
-    "render_briefing": 23.78,
-    "total": 494.401
+    "bridge_import_validation": 5.71,
+    "census_retry": 0.0,
+    "final_state_recrawl": 62.21,
+    "gap_reverse_search": 113.045,
+    "late_recovered_sources": 0.0,
+    "total": 202.426
   },
-  "error": null,
-  "completed_at": "2026-12-29T23:31:34.687114Z"
+  "error": "publish gate blocked publication: final-state revalidation이 COMPLETE가 아님",
+  "completed_at": "2026-12-30T22:54:54.722287Z"
 }
