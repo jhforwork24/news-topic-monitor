@@ -180,3 +180,12 @@ def test_issue_placement_layers_are_shared_by_editor_and_auditor() -> None:
     assert "같은 층위 안에서는 비중" in editorial
     assert "인사 소식(기관장 임명 등)은 맨 뒤" in editorial
     assert "이슈 배치 기준" in _doc("claude-auditor-task.md")
+
+
+def test_presidential_disability_items_are_shared_by_editor_auditor_and_prompt() -> None:
+    # 2026-12-31 사용자 결정: 대통령의 장애 관련 행보는 사소해 보여도 싣는다.
+    assert "대통령의 장애 관련 행보는 사소해 보여도 싣는다" in _doc(
+        "claude-editorial-instructions.md"
+    )
+    assert "대통령(부부 동행 포함)의 장애인·장애 의제 관련" in _doc("claude-auditor-task.md")
+    assert "대통령의 장애 관련" in _planning_prompt()
