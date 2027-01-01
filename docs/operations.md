@@ -487,6 +487,7 @@ python3 scripts/subagent_token_report.py --since {UTC ISO-8601}
 | 2026-12-30 | 180 | 309,919 | 263,029 | 0 | 572,948 | 감사 1회(fatal 0, warning 3). finalize 1회 성공. 큐 run 직접 실행(중앙일보 시간초과 재시도로 약 38분). 중앙일보·더인디고 당일 후보 누락 |
 | 2026-12-31 | 180 | 344,760 | 214,492 | 0 | 559,252 | 감사 1회(fatal 0, warning 4). finalize 2회(1회차 더인디고 기사 API HTTP 415로 final-state 미완료, 2회차 성공). 큐 run 직접 실행 |
 | 2027-01-01 | 180 | 308,600 | 194,573 | 0 | 503,173 | 감사 1회(fatal 1, warning 4). fatal(부산 한정이 아닌 수치를 제목이 부산 값으로 귀속)을 메인 세션이 최소 수정 후 재감사 없이 발행. finalize 2회(1회차 pressian robots 시간초과로 final-state 미완료, 2회차 성공). 큐 run 직접 실행 |
+| 2027-01-02 | 177 | 244,481 | 248,190 | 0 | 492,671 | 감사 1회(fatal 0, warning 1). finalize 1회 성공. 큐 run 직접 실행 |
 
 ### 토큰 절감 장치 (2026-10-16)
 
