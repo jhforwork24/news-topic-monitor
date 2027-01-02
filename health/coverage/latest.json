@@ -4,7 +4,7 @@
     "chosun": {
       "schema_version": 1,
       "scope": "chosun",
-      "generated_at": "2027-01-01T02:12:55.935112Z",
+      "generated_at": "2027-01-02T02:16:06.090710Z",
       "check_hours": 48.0,
       "targets": {
         "specialist": 1.0,
@@ -16,23 +16,17 @@
         "chosun": {
           "status": "pass",
           "target": 0.99,
-          "rate": 0.9986,
-          "listed": 716,
-          "captured": 715,
+          "rate": 1.0,
+          "listed": 466,
+          "captured": 466,
           "undated": 0,
-          "judged_from": "2026-12-30T02:12:55.935112Z",
-          "judged_until": "2026-12-31T23:12:55.935112Z",
-          "paths_attempted": 23,
-          "paths_succeeded": 23,
+          "judged_from": "2026-12-31T02:16:06.090710Z",
+          "judged_until": "2027-01-01T23:16:06.090710Z",
+          "paths_attempted": 21,
+          "paths_succeeded": 21,
           "errors": [],
-          "missing_total": 1,
-          "missing": [
-            {
-              "url": "https://www.chosun.com/national/welfare-medical/2026/12/28/RCQUZGGT55ETDB732Z4XVUXWL4",
-              "title": "70대에 20대 복근 가진 의사의 비밀… 몸속 ‘천연 약국’을 깨워라",
-              "published_at": "2026-12-30T18:00:00.943000Z"
-            }
-          ],
+          "missing_total": 0,
+          "missing": [],
           "notes": []
         }
       }
